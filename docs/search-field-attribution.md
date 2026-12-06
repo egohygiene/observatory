@@ -138,13 +138,14 @@ and table counts are recorded in the
 [contract descriptor](../contracts/repository-intelligence-search-fields.v1.json).
 The [Unicode license](../contracts/UNICODE-LICENSE.txt) is included in both
 standalone helpers and distributed separately. No runtime data fetch or adjacent
-data file is needed. Cross-runtime execution qualification remains deferred.
+data file is needed. The shared vectors now qualify Python and portable
+JavaScript execution; see the [source acceptance receipt](reviews/2026-12-06-search-field-attribution-acceptance.md).
 UTF-16 browser offsets and Python code-point offsets give
 the same field participation when each implementation consistently uses its own
 normalized-string units. Both helpers reject lone surrogate values so malformed
 half-character queries cannot produce different substring results across runtimes.
 
-## Relay handoff and deferred acceptance
+## Relay handoff and acceptance boundary
 
 Relay should pin the exact owner revision, Python helper, JavaScript reference,
 schemas and contract descriptor. Older native collector runtime pins and receipts
@@ -159,16 +160,30 @@ explicit unavailable label, and an empty query gets no match-field claim.
 Escaping, public visibility filtering and source authority remain the renderer's
 responsibility before it passes a record to the owner matching API.
 
-This implementation was prepared from Observatory main
+The original source preparation was based on Observatory main
 `f49b691deaa68a2bc9a79ef65b32d25b7aea20af`. Source/syntax/schema inspection and
-independent source review are the permitted validation boundary. The user
-deferred tests, fixture additions/regeneration, builds, native execution, CI,
-browser review and deployment. Existing default golden artifacts remain unchanged.
-Before acceptance, add and run canonical examples for all five fields,
-multi-field/cross-field/repeated and overlapping matches, no match, empty query,
-null title, hostile text, whitespace/Unicode, partial adoption and malformed
-metadata. Qualify generated artifact determinism, accessibility and live behavior
-separately. Neither Observatory #24 nor Relay #102 is closed by source preparation.
+independent source review were its validation boundary; tests, fixture changes,
+native execution, CI, browser review and deployment were deferred at that time.
+
+The December 6 source acceptance checkpoint adds the required canonical vectors,
+executes both owner references, validates opted-in repository/fleet/query output,
+and proves local consumption by Relay's existing immutable owner pin. Run:
+
+```bash
+python -m unittest discover --start-directory tests --pattern 'test_*.py' --verbose
+node tests/javascript/search-fields.test.mjs
+python scripts/verify_fixtures.py
+python scripts/verify_health_fixtures.py
+# Optional cross-repository proof against a clean, explicitly selected Relay checkout:
+python scripts/qualify_relay_search.py --relay-root /path/to/relay
+```
+
+The [receipt](reviews/2026-12-06-search-field-attribution-acceptance.md) maps all
+Observatory #24 criteria to executable evidence. Existing default golden artifacts
+remain unchanged; only an explicitly attributed Search golden is added. The
+extension remains opt-in and alpha. Source qualification does not establish a
+release, live publication, fleet adoption or a human ADR disposition. Relay #102
+retains its own full browser/accessibility, bundle and product-acceptance gates.
 
 ADR disposition: implement the existing proposed ADR-0004 read-model design and
 record proposed ADR-0005 for this optional versioned extension. Their human

@@ -30,6 +30,9 @@ def main() -> int:
         "egohygiene--observatory.repository.json": snapshots[0],
         "egohygiene--relay.repository.json": snapshots[1],
         "fleet.json": build_fleet_snapshot(snapshots),
+        "search/observatory.search.json": extract_view(
+            build_repository_snapshot(projections[0], search_attribution=True), "search"
+        ),
     }
     for path in sorted((fixtures / "coverage").glob("*.json")):
         snapshot = build_repository_snapshot(load_projection(path))

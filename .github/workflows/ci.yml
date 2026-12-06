@@ -31,8 +31,16 @@ jobs:
       - name: Install Observatory
         run: python -m pip install --editable ".[test]"
 
+      - name: Set up Node for portable Search contract qualification
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: "24"
+
       - name: Run contract and query tests
         run: python -m unittest discover --start-directory tests --pattern "test_*.py" --verbose
+
+      - name: Verify the portable JavaScript Search contract against owner vectors
+        run: node tests/javascript/search-fields.test.mjs
 
       - name: Verify checked-in fixture snapshots
         run: |
