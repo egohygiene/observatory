@@ -1,0 +1,429 @@
+{
+  "contract_version": "1.0.0-alpha.2",
+  "data": {
+    "collection_coverage": {
+      "checks": {
+        "collection": "unavailable",
+        "freshness": "unknown",
+        "observed_at": null,
+        "reason": "legacy_unspecified"
+      },
+      "decisions": {
+        "collection": "unavailable",
+        "freshness": "unknown",
+        "observed_at": null,
+        "reason": "legacy_unspecified"
+      },
+      "deployments": {
+        "collection": "unavailable",
+        "freshness": "unknown",
+        "observed_at": null,
+        "reason": "legacy_unspecified"
+      },
+      "git": {
+        "collection": "unavailable",
+        "freshness": "unknown",
+        "observed_at": null,
+        "reason": "legacy_unspecified"
+      },
+      "history": {
+        "collection": "unavailable",
+        "freshness": "unknown",
+        "observed_at": null,
+        "reason": "legacy_unspecified"
+      },
+      "issues": {
+        "collection": "unavailable",
+        "freshness": "unknown",
+        "observed_at": null,
+        "reason": "legacy_unspecified"
+      },
+      "pull_requests": {
+        "collection": "unavailable",
+        "freshness": "unknown",
+        "observed_at": null,
+        "reason": "legacy_unspecified"
+      },
+      "releases": {
+        "collection": "unavailable",
+        "freshness": "unknown",
+        "observed_at": null,
+        "reason": "legacy_unspecified"
+      },
+      "roadmap": {
+        "collection": "unavailable",
+        "freshness": "unknown",
+        "observed_at": null,
+        "reason": "legacy_unspecified"
+      }
+    },
+    "records": [
+      {
+        "assertion": "authoritative",
+        "canonical_url": "https://github.com/egohygiene/hygiene",
+        "confidence": "authoritative",
+        "freshness": "current",
+        "id": "ri:egohygiene/hygiene:repository:egohygiene/hygiene",
+        "key": "egohygiene/hygiene",
+        "kind": "repository",
+        "repository": "egohygiene/hygiene",
+        "search_fields": {
+          "contract_version": "1.0.0-alpha.1",
+          "fields": [
+            {
+              "field": "title",
+              "text": "hygiene"
+            },
+            {
+              "field": "key",
+              "text": "egohygiene/hygiene"
+            },
+            {
+              "field": "kind",
+              "text": "repository"
+            },
+            {
+              "field": "state",
+              "text": "active"
+            },
+            {
+              "field": "repository",
+              "text": "egohygiene/hygiene"
+            }
+          ],
+          "schema": "egohygiene.observatory.repository-intelligence-search-fields/v1"
+        },
+        "search_text": "hygiene egohygiene/hygiene repository active egohygiene/hygiene",
+        "state": "active",
+        "title": "Hygiene",
+        "visibility": "public"
+      },
+      {
+        "assertion": "authoritative",
+        "canonical_url": "https://github.com/egohygiene/observatory/actions/runs/901",
+        "confidence": "authoritative",
+        "freshness": "current",
+        "id": "ri:egohygiene/observatory:check:contracts-901",
+        "key": "contracts-901",
+        "kind": "check",
+        "repository": "egohygiene/observatory",
+        "search_fields": {
+          "contract_version": "1.0.0-alpha.1",
+          "fields": [
+            {
+              "field": "title",
+              "text": "repository intelligence contract tests"
+            },
+            {
+              "field": "key",
+              "text": "contracts-901"
+            },
+            {
+              "field": "kind",
+              "text": "check"
+            },
+            {
+              "field": "state",
+              "text": "failure"
+            },
+            {
+              "field": "repository",
+              "text": "egohygiene/observatory"
+            }
+          ],
+          "schema": "egohygiene.observatory.repository-intelligence-search-fields/v1"
+        },
+        "search_text": "repository intelligence contract tests contracts-901 check failure egohygiene/observatory",
+        "state": "failure",
+        "title": "Repository Intelligence contract tests",
+        "visibility": "public"
+      },
+      {
+        "assertion": "authoritative",
+        "canonical_url": "https://github.com/egohygiene/observatory/issues/1",
+        "confidence": "authoritative",
+        "freshness": "stale",
+        "id": "ri:egohygiene/observatory:issue:1",
+        "key": "1",
+        "kind": "issue",
+        "repository": "egohygiene/observatory",
+        "search_fields": {
+          "contract_version": "1.0.0-alpha.1",
+          "fields": [
+            {
+              "field": "title",
+              "text": "ingest the catalog and report repository maturity and conformance"
+            },
+            {
+              "field": "key",
+              "text": "1"
+            },
+            {
+              "field": "kind",
+              "text": "issue"
+            },
+            {
+              "field": "state",
+              "text": "open"
+            },
+            {
+              "field": "repository",
+              "text": "egohygiene/observatory"
+            }
+          ],
+          "schema": "egohygiene.observatory.repository-intelligence-search-fields/v1"
+        },
+        "search_text": "ingest the catalog and report repository maturity and conformance 1 issue open egohygiene/observatory",
+        "state": "open",
+        "title": "Ingest the catalog and report repository maturity and conformance",
+        "visibility": "public"
+      },
+      {
+        "assertion": "authoritative",
+        "canonical_url": "https://github.com/egohygiene/observatory/issues/5",
+        "confidence": "authoritative",
+        "freshness": "current",
+        "id": "ri:egohygiene/observatory:issue:5",
+        "key": "5",
+        "kind": "issue",
+        "repository": "egohygiene/observatory",
+        "search_fields": {
+          "contract_version": "1.0.0-alpha.1",
+          "fields": [
+            {
+              "field": "title",
+              "text": "publish a hygiene conformance dashboard for every repository"
+            },
+            {
+              "field": "key",
+              "text": "5"
+            },
+            {
+              "field": "kind",
+              "text": "issue"
+            },
+            {
+              "field": "state",
+              "text": "open"
+            },
+            {
+              "field": "repository",
+              "text": "egohygiene/observatory"
+            }
+          ],
+          "schema": "egohygiene.observatory.repository-intelligence-search-fields/v1"
+        },
+        "search_text": "publish a hygiene conformance dashboard for every repository 5 issue open egohygiene/observatory",
+        "state": "open",
+        "title": "Publish a Hygiene conformance dashboard for every repository",
+        "visibility": "public"
+      },
+      {
+        "assertion": "authoritative",
+        "canonical_url": "https://github.com/egohygiene/observatory/issues/7",
+        "confidence": "authoritative",
+        "freshness": "current",
+        "id": "ri:egohygiene/observatory:issue:7",
+        "key": "7",
+        "kind": "issue",
+        "repository": "egohygiene/observatory",
+        "search_fields": {
+          "contract_version": "1.0.0-alpha.1",
+          "fields": [
+            {
+              "field": "title",
+              "text": "build the normalized repository intelligence graph and query snapshots"
+            },
+            {
+              "field": "key",
+              "text": "7"
+            },
+            {
+              "field": "kind",
+              "text": "issue"
+            },
+            {
+              "field": "state",
+              "text": "open"
+            },
+            {
+              "field": "repository",
+              "text": "egohygiene/observatory"
+            }
+          ],
+          "schema": "egohygiene.observatory.repository-intelligence-search-fields/v1"
+        },
+        "search_text": "build the normalized repository intelligence graph and query snapshots 7 issue open egohygiene/observatory",
+        "state": "open",
+        "title": "Build the normalized Repository Intelligence graph and query snapshots",
+        "visibility": "public"
+      },
+      {
+        "assertion": "authoritative",
+        "canonical_url": "https://github.com/egohygiene/observatory",
+        "confidence": "authoritative",
+        "freshness": "current",
+        "id": "ri:egohygiene/observatory:repository:egohygiene/observatory",
+        "key": "egohygiene/observatory",
+        "kind": "repository",
+        "repository": "egohygiene/observatory",
+        "search_fields": {
+          "contract_version": "1.0.0-alpha.1",
+          "fields": [
+            {
+              "field": "title",
+              "text": "observatory"
+            },
+            {
+              "field": "key",
+              "text": "egohygiene/observatory"
+            },
+            {
+              "field": "kind",
+              "text": "repository"
+            },
+            {
+              "field": "state",
+              "text": "active"
+            },
+            {
+              "field": "repository",
+              "text": "egohygiene/observatory"
+            }
+          ],
+          "schema": "egohygiene.observatory.repository-intelligence-search-fields/v1"
+        },
+        "search_text": "observatory egohygiene/observatory repository active egohygiene/observatory",
+        "state": "active",
+        "title": "Observatory",
+        "visibility": "public"
+      },
+      {
+        "assertion": "authoritative",
+        "canonical_url": "https://github.com/egohygiene/observatory/blob/cccccccccccccccccccccccccccccccccccccccc/ROADMAP.md#obs-q01",
+        "confidence": "authoritative",
+        "freshness": "current",
+        "id": "ri:egohygiene/observatory:roadmap-step:OBS-Q01",
+        "key": "OBS-Q01",
+        "kind": "roadmap_step",
+        "repository": "egohygiene/observatory",
+        "search_fields": {
+          "contract_version": "1.0.0-alpha.1",
+          "fields": [
+            {
+              "field": "title",
+              "text": "define the observability architecture"
+            },
+            {
+              "field": "key",
+              "text": "obs-q01"
+            },
+            {
+              "field": "kind",
+              "text": "roadmap_step"
+            },
+            {
+              "field": "state",
+              "text": "complete"
+            },
+            {
+              "field": "repository",
+              "text": "egohygiene/observatory"
+            }
+          ],
+          "schema": "egohygiene.observatory.repository-intelligence-search-fields/v1"
+        },
+        "search_text": "define the observability architecture obs-q01 roadmap_step complete egohygiene/observatory",
+        "state": "complete",
+        "title": "Define the observability architecture",
+        "visibility": "public"
+      },
+      {
+        "assertion": "authoritative",
+        "canonical_url": "https://github.com/egohygiene/observatory/blob/cccccccccccccccccccccccccccccccccccccccc/ROADMAP.md#obs-q02",
+        "confidence": "authoritative",
+        "freshness": "current",
+        "id": "ri:egohygiene/observatory:roadmap-step:OBS-Q02",
+        "key": "OBS-Q02",
+        "kind": "roadmap_step",
+        "repository": "egohygiene/observatory",
+        "search_fields": {
+          "contract_version": "1.0.0-alpha.1",
+          "fields": [
+            {
+              "field": "title",
+              "text": "build the executable foundation"
+            },
+            {
+              "field": "key",
+              "text": "obs-q02"
+            },
+            {
+              "field": "kind",
+              "text": "roadmap_step"
+            },
+            {
+              "field": "state",
+              "text": "active"
+            },
+            {
+              "field": "repository",
+              "text": "egohygiene/observatory"
+            }
+          ],
+          "schema": "egohygiene.observatory.repository-intelligence-search-fields/v1"
+        },
+        "search_text": "build the executable foundation obs-q02 roadmap_step active egohygiene/observatory",
+        "state": "active",
+        "title": "Build the executable foundation",
+        "visibility": "public"
+      },
+      {
+        "assertion": "authoritative",
+        "canonical_url": "https://github.com/egohygiene/observatory/blob/cccccccccccccccccccccccccccccccccccccccc/ROADMAP.md#obs-q03",
+        "confidence": "authoritative",
+        "freshness": "unknown",
+        "id": "ri:egohygiene/observatory:roadmap-step:OBS-Q03",
+        "key": "OBS-Q03",
+        "kind": "roadmap_step",
+        "repository": "egohygiene/observatory",
+        "search_fields": {
+          "contract_version": "1.0.0-alpha.1",
+          "fields": [
+            {
+              "field": "title",
+              "text": "ingest live github evidence safely"
+            },
+            {
+              "field": "key",
+              "text": "obs-q03"
+            },
+            {
+              "field": "kind",
+              "text": "roadmap_step"
+            },
+            {
+              "field": "state",
+              "text": "planned"
+            },
+            {
+              "field": "repository",
+              "text": "egohygiene/observatory"
+            }
+          ],
+          "schema": "egohygiene.observatory.repository-intelligence-search-fields/v1"
+        },
+        "search_text": "ingest live github evidence safely obs-q03 roadmap_step planned egohygiene/observatory",
+        "state": "planned",
+        "title": "Ingest live GitHub evidence safely",
+        "visibility": "public"
+      }
+    ]
+  },
+  "schema": "egohygiene.observatory.repository-intelligence-view/v1",
+  "scope": "repository",
+  "snapshot_id": "egohygiene/observatory@cccccccccccccccccccccccccccccccccccccccc",
+  "subject": "egohygiene/observatory",
+  "view": "search",
+  "visibility": "public"
+}
