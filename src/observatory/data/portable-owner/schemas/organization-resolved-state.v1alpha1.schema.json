@@ -1,0 +1,290 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/egohygiene/hygiene/schemas/organization-resolved-state.v1alpha1.schema.json",
+  "title": "Organization Resolved State (proposed)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "profile",
+    "distribution",
+    "generated",
+    "repositories",
+    "rollback",
+    "evidence"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "egohygiene.organization-resolved-state/v1"
+    },
+    "profile": {
+      "$ref": "#/$defs/binding"
+    },
+    "distribution": {
+      "$ref": "#/$defs/binding"
+    },
+    "generated": {
+      "const": true
+    },
+    "repositories": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "repository",
+          "capabilities",
+          "native_state",
+          "ownership",
+          "exceptions"
+        ],
+        "properties": {
+          "repository": {
+            "$ref": "#/$defs/repository"
+          },
+          "capabilities": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "artifact_sha256",
+                "status",
+                "evidence"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "pattern": "^[a-z][a-z0-9]*(?:[.-][a-z0-9]+)*$",
+                  "maxLength": 128
+                },
+                "artifact_sha256": {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{64}$"
+                },
+                "status": {
+                  "enum": [
+                    "adopted",
+                    "planned",
+                    "unavailable",
+                    "unknown",
+                    "excepted"
+                  ]
+                },
+                "evidence": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/$defs/artifact"
+                  },
+                  "maxItems": 256
+                }
+              }
+            },
+            "maxItems": 256
+          },
+          "native_state": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "producer",
+                "consumer_id",
+                "repository",
+                "profile_sha256",
+                "distribution_sha256",
+                "capability_id",
+                "artifact_sha256",
+                "manifest",
+                "report"
+              ],
+              "properties": {
+                "producer": {
+                  "$ref": "#/$defs/repository"
+                },
+                "consumer_id": {
+                  "type": "string",
+                  "pattern": "^[a-z][a-z0-9]*(?:[.-][a-z0-9]+)*$",
+                  "maxLength": 128
+                },
+                "repository": {
+                  "$ref": "#/$defs/repository"
+                },
+                "profile_sha256": {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{64}$"
+                },
+                "distribution_sha256": {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{64}$"
+                },
+                "capability_id": {
+                  "type": "string",
+                  "pattern": "^[a-z][a-z0-9]*(?:[.-][a-z0-9]+)*$",
+                  "maxLength": 128
+                },
+                "artifact_sha256": {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{64}$"
+                },
+                "manifest": {
+                  "$ref": "#/$defs/artifact"
+                },
+                "report": {
+                  "$ref": "#/$defs/artifact"
+                }
+              }
+            },
+            "maxItems": 256
+          },
+          "ownership": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/artifact"
+            },
+            "maxItems": 256
+          },
+          "exceptions": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9]*(?:[.-][a-z0-9]+)*$",
+              "maxLength": 128
+            },
+            "maxItems": 256,
+            "uniqueItems": true
+          }
+        }
+      },
+      "maxItems": 256
+    },
+    "rollback": {
+      "anyOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "profile",
+            "distribution",
+            "evidence"
+          ],
+          "properties": {
+            "profile": {
+              "$ref": "#/$defs/binding"
+            },
+            "distribution": {
+              "$ref": "#/$defs/binding"
+            },
+            "evidence": {
+              "$ref": "#/$defs/artifact"
+            }
+          }
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/artifact"
+      },
+      "maxItems": 256
+    }
+  },
+  "$defs": {
+    "artifact": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "type",
+        "uri",
+        "revision",
+        "sha256",
+        "visibility"
+      ],
+      "properties": {
+        "type": {
+          "enum": [
+            "schema",
+            "package",
+            "oci",
+            "workflow",
+            "cli",
+            "release",
+            "catalog",
+            "source-contract",
+            "evidence"
+          ]
+        },
+        "uri": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^(?:https://|urn:sha256:[a-f0-9]{64}$)",
+          "maxLength": 2048
+        },
+        "revision": {
+          "type": "string",
+          "pattern": "^(?:[a-f0-9]{40}|[0-9]+\\.[0-9]+\\.[0-9]+(?:-[0-9A-Za-z.-]+)?)$"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "visibility": {
+          "enum": [
+            "public",
+            "private",
+            "internal"
+          ]
+        }
+      }
+    },
+    "binding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "version",
+        "sha256"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9]*(?:[.-][a-z0-9]+)*$",
+          "maxLength": 128
+        },
+        "version": {
+          "type": "string",
+          "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(?:-[0-9A-Za-z.-]+)?$",
+          "maxLength": 80
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      }
+    },
+    "repository": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "provider",
+        "name"
+      ],
+      "properties": {
+        "provider": {
+          "enum": [
+            "github"
+          ]
+        },
+        "name": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$"
+        }
+      }
+    }
+  }
+}

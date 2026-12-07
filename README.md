@@ -40,6 +40,12 @@ repository mutation. See the
 
 ## Repository Intelligence alpha
 
+An optional [single-consumer organization adapter](docs/organization-namespaces.md)
+binds portable Hygiene profiles and exact catalog/native evidence around these
+existing engines. It supports local/private source snapshots and preserves the
+legacy commands and fixtures. Portfolio aggregation and real adopter
+qualification remain separate acceptance gates.
+
 The first executable slice consumes the pinned Hygiene `egohygiene.repository-intelligence/v1` projection and produces:
 
 - a self-contained repository graph/read model;

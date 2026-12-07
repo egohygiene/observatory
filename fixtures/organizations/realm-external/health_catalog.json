@@ -1,0 +1,35 @@
+{
+  "architecture_release": "architecture-v0.1.0",
+  "observed_at": "2026-12-07",
+  "organization": "example-consumer",
+  "repositories": [
+    {
+      "full_name": "example-consumer/shared",
+      "lifecycle": "unknown",
+      "maturity": "unknown",
+      "name": "shared",
+      "plane": "unknown",
+      "source_url": "https://github.com/example-consumer/shared",
+      "visibility": "public"
+    },
+    {
+      "full_name": "example-consumer/private",
+      "lifecycle": "unknown",
+      "maturity": "unknown",
+      "name": "private",
+      "plane": "unknown",
+      "source_url": "https://github.com/example-consumer/private",
+      "visibility": "private"
+    },
+    {
+      "full_name": "example-consumer/unavailable",
+      "lifecycle": "unknown",
+      "maturity": "unknown",
+      "name": "unavailable",
+      "plane": "unknown",
+      "source_url": "https://github.com/example-consumer/unavailable",
+      "visibility": "private"
+    }
+  ],
+  "schema_version": "1.0.0"
+}

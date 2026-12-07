@@ -1,0 +1,256 @@
+{
+  "capabilities": [
+    {
+      "id": "repository-foundation",
+      "overrides": [],
+      "profile": "minimal",
+      "selection": "required"
+    }
+  ],
+  "capability_defaults": [
+    "repository-foundation"
+  ],
+  "control_repository": {
+    "name": "egohygiene/.github",
+    "provider": "github"
+  },
+  "display_name": "Synthetic egohygiene source qualification",
+  "distribution": {
+    "id": "example.foundation",
+    "sha256": "0b85bd7ff72cc67458db3001176b3be9ae137bc67df5ed55e34878d834bb9c91",
+    "version": "1.0.0-alpha.1"
+  },
+  "exceptions": [],
+  "id": "egohygiene",
+  "kind": "Organization",
+  "policy_selections": [],
+  "privacy": {
+    "private_knowledge": "consumer-owned",
+    "publication": "deny",
+    "visibility": "public"
+  },
+  "provider": {
+    "kind": "Organization",
+    "login": "egohygiene",
+    "provider": "github"
+  },
+  "repository_catalog": {
+    "revision": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "sha256": "6cd684dca08c7cca5db882a34a296bd843dee40a97c00632cc6a295caf5f20a4",
+    "type": "catalog",
+    "uri": "https://example.invalid/observatory-fixtures/egohygiene/catalog.json",
+    "visibility": "public"
+  },
+  "repository_selections": [
+    {
+      "exclude": [],
+      "include": [],
+      "repository": {
+        "name": "egohygiene/.github",
+        "provider": "github"
+      }
+    },
+    {
+      "exclude": [],
+      "include": [],
+      "repository": {
+        "name": "egohygiene/aether",
+        "provider": "github"
+      }
+    },
+    {
+      "exclude": [],
+      "include": [],
+      "repository": {
+        "name": "egohygiene/holon",
+        "provider": "github"
+      }
+    },
+    {
+      "exclude": [],
+      "include": [],
+      "repository": {
+        "name": "egohygiene/hygiene",
+        "provider": "github"
+      }
+    },
+    {
+      "exclude": [],
+      "include": [],
+      "repository": {
+        "name": "egohygiene/observatory",
+        "provider": "github"
+      }
+    },
+    {
+      "exclude": [],
+      "include": [],
+      "repository": {
+        "name": "egohygiene/pace",
+        "provider": "github"
+      }
+    },
+    {
+      "exclude": [],
+      "include": [],
+      "repository": {
+        "name": "egohygiene/sanctuary",
+        "provider": "github"
+      }
+    },
+    {
+      "exclude": [],
+      "include": [],
+      "repository": {
+        "name": "egohygiene/egolint",
+        "provider": "github"
+      }
+    },
+    {
+      "exclude": [],
+      "include": [],
+      "repository": {
+        "name": "egohygiene/empathy",
+        "provider": "github"
+      }
+    },
+    {
+      "exclude": [],
+      "include": [],
+      "repository": {
+        "name": "egohygiene/mantle",
+        "provider": "github"
+      }
+    },
+    {
+      "exclude": [],
+      "include": [],
+      "repository": {
+        "name": "egohygiene/realm",
+        "provider": "github"
+      }
+    },
+    {
+      "exclude": [],
+      "include": [],
+      "repository": {
+        "name": "egohygiene/relay",
+        "provider": "github"
+      }
+    },
+    {
+      "exclude": [],
+      "include": [],
+      "repository": {
+        "name": "egohygiene/filament",
+        "provider": "github"
+      }
+    },
+    {
+      "exclude": [],
+      "include": [],
+      "repository": {
+        "name": "egohygiene/aniflow",
+        "provider": "github"
+      }
+    },
+    {
+      "exclude": [],
+      "include": [],
+      "repository": {
+        "name": "egohygiene/beacon",
+        "provider": "github"
+      }
+    },
+    {
+      "exclude": [],
+      "include": [],
+      "repository": {
+        "name": "egohygiene/flow",
+        "provider": "github"
+      }
+    },
+    {
+      "exclude": [],
+      "include": [],
+      "repository": {
+        "name": "egohygiene/optiflow",
+        "provider": "github"
+      }
+    },
+    {
+      "exclude": [],
+      "include": [],
+      "repository": {
+        "name": "egohygiene/renderflow",
+        "provider": "github"
+      }
+    },
+    {
+      "exclude": [],
+      "include": [],
+      "repository": {
+        "name": "egohygiene/akashic",
+        "provider": "github"
+      }
+    },
+    {
+      "exclude": [],
+      "include": [],
+      "repository": {
+        "name": "egohygiene/athena",
+        "provider": "github"
+      }
+    },
+    {
+      "exclude": [],
+      "include": [],
+      "repository": {
+        "name": "egohygiene/mindcap",
+        "provider": "github"
+      }
+    },
+    {
+      "exclude": [],
+      "include": [],
+      "repository": {
+        "name": "egohygiene/mindgarden",
+        "provider": "github"
+      }
+    },
+    {
+      "exclude": [],
+      "include": [],
+      "repository": {
+        "name": "egohygiene/reflector",
+        "provider": "github"
+      }
+    },
+    {
+      "exclude": [],
+      "include": [],
+      "repository": {
+        "name": "egohygiene/identity",
+        "provider": "github"
+      }
+    },
+    {
+      "exclude": [],
+      "include": [],
+      "repository": {
+        "name": "egohygiene/store",
+        "provider": "github"
+      }
+    },
+    {
+      "exclude": [],
+      "include": [],
+      "repository": {
+        "name": "egohygiene/website",
+        "provider": "github"
+      }
+    }
+  ],
+  "schema_version": "egohygiene.organization-consumer/v1",
+  "version": "1.0.0-alpha.1"
+}

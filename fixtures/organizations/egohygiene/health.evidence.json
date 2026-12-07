@@ -1,0 +1,79 @@
+{
+  "context": {
+    "catalog_sha256": "6cd684dca08c7cca5db882a34a296bd843dee40a97c00632cc6a295caf5f20a4",
+    "consumer_id": "egohygiene",
+    "distribution": {
+      "id": "example.foundation",
+      "sha256": "0b85bd7ff72cc67458db3001176b3be9ae137bc67df5ed55e34878d834bb9c91",
+      "version": "1.0.0-alpha.1"
+    },
+    "profile": {
+      "id": "egohygiene",
+      "sha256": "0ea7cb7e8ba7fbb7fd24c68a74e058bb5b994f1d36be4779f6c076690dbc51ef",
+      "version": "1.0.0-alpha.1"
+    },
+    "state_sha256": "5ef9ba1aa96c705bacdfb1e74df479d7f5e8d2a01fd5b4bf6956c82f151644fa"
+  },
+  "kind": "health",
+  "payload": {
+    "checks": [
+      {
+        "assesses": [
+          "conformance",
+          "maturity"
+        ],
+        "contract": {
+          "id": "egohygiene.repository-intelligence/v1",
+          "url": "https://github.com/egohygiene/hygiene/blob/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/schemas/repository-intelligence.v1.schema.json",
+          "version": "1.0.0-alpha.1"
+        },
+        "domain": "foundation",
+        "evidence": [
+          "https://github.com/egohygiene/observatory/actions/runs/1"
+        ],
+        "id": "repository-intelligence-alpha",
+        "severity": "required",
+        "status": "partial",
+        "title": "Deterministic Repository Intelligence foundation"
+      },
+      {
+        "assesses": [
+          "conformance"
+        ],
+        "contract": {
+          "id": "observatory.documentation/v1",
+          "url": "https://github.com/egohygiene/hygiene/blob/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/schemas/repository-intelligence.v1.schema.json",
+          "version": "0.1.0"
+        },
+        "domain": "documentation",
+        "evidence": [
+          "https://github.com/egohygiene/observatory/actions/runs/1"
+        ],
+        "id": "read-model-documentation",
+        "severity": "advisory",
+        "status": "pass",
+        "title": "Deterministic read-model documentation"
+      }
+    ],
+    "contract_version": "1.0.0-alpha.1",
+    "observed_at": "2026-12-06T12:00:00Z",
+    "producer": {
+      "name": "egohygiene/observatory-fixture",
+      "url": "https://github.com/egohygiene/observatory",
+      "version": "0.1.0"
+    },
+    "repository": "egohygiene/observatory",
+    "represented_commit": "cccccccccccccccccccccccccccccccccccccccc",
+    "schema": "egohygiene.observatory.repository-evidence/v1",
+    "source": {
+      "kind": "reviewed-test-evidence",
+      "sha256": null,
+      "url": "https://github.com/egohygiene/observatory/actions/runs/1"
+    },
+    "valid_until": "2026-12-08T12:00:00Z"
+  },
+  "repository": "egohygiene/observatory",
+  "represented_commit": "cccccccccccccccccccccccccccccccccccccccc",
+  "schema_version": "egohygiene.observatory.organization-evidence/v1alpha1",
+  "visibility": "public"
+}

@@ -1,0 +1,169 @@
+{
+  "as_of": "2026-12-07T00:00:00Z",
+  "consumer_id": "egohygiene",
+  "inputs": {
+    "catalog": {
+      "schema_uri": "https://egohygiene.io/schemas/hygiene/repository-catalog.v1.schema.json",
+      "sha256": "6cd684dca08c7cca5db882a34a296bd843dee40a97c00632cc6a295caf5f20a4",
+      "visibility": "public"
+    },
+    "distribution": {
+      "sha256": "83317a6b05f6c5009c5c090c8e0c62448ba3017bbe6fc6ccf5e22a495cc67449",
+      "visibility": "public"
+    },
+    "evidence": [
+      {
+        "sha256": "502f4ee315d2c12e10773100ef0f46da1f9d8b5c684720455a29e7b4a2a40241",
+        "visibility": "public"
+      },
+      {
+        "sha256": "1e0e07544ac3dbdc0acc86dd31fa5b958917dec957e9a76a06307c652369e0d8",
+        "visibility": "public"
+      }
+    ],
+    "profile": {
+      "sha256": "b913b2dbd07673cc8202371f7d41a8969d6ca0a99002741977e9329ce066c1c3",
+      "visibility": "public"
+    },
+    "state": {
+      "sha256": "5b174f001b7bcd8672e34902f2d0089b239f16ea3fa25989f359d3baafc29aa1",
+      "visibility": "public"
+    }
+  },
+  "repositories": [
+    {
+      "repository": "egohygiene/.github",
+      "represented_commit": "cccccccccccccccccccccccccccccccccccccccc"
+    },
+    {
+      "repository": "egohygiene/aether",
+      "represented_commit": "cccccccccccccccccccccccccccccccccccccccc"
+    },
+    {
+      "repository": "egohygiene/akashic",
+      "represented_commit": "cccccccccccccccccccccccccccccccccccccccc"
+    },
+    {
+      "repository": "egohygiene/aniflow",
+      "represented_commit": "cccccccccccccccccccccccccccccccccccccccc"
+    },
+    {
+      "repository": "egohygiene/athena",
+      "represented_commit": "cccccccccccccccccccccccccccccccccccccccc"
+    },
+    {
+      "repository": "egohygiene/beacon",
+      "represented_commit": "cccccccccccccccccccccccccccccccccccccccc"
+    },
+    {
+      "repository": "egohygiene/egolint",
+      "represented_commit": "cccccccccccccccccccccccccccccccccccccccc"
+    },
+    {
+      "repository": "egohygiene/empathy",
+      "represented_commit": "cccccccccccccccccccccccccccccccccccccccc"
+    },
+    {
+      "repository": "egohygiene/filament",
+      "represented_commit": "cccccccccccccccccccccccccccccccccccccccc"
+    },
+    {
+      "repository": "egohygiene/flow",
+      "represented_commit": "cccccccccccccccccccccccccccccccccccccccc"
+    },
+    {
+      "repository": "egohygiene/holon",
+      "represented_commit": "cccccccccccccccccccccccccccccccccccccccc"
+    },
+    {
+      "repository": "egohygiene/hygiene",
+      "represented_commit": "cccccccccccccccccccccccccccccccccccccccc"
+    },
+    {
+      "repository": "egohygiene/identity",
+      "represented_commit": "cccccccccccccccccccccccccccccccccccccccc"
+    },
+    {
+      "repository": "egohygiene/mantle",
+      "represented_commit": "cccccccccccccccccccccccccccccccccccccccc"
+    },
+    {
+      "repository": "egohygiene/mindcap",
+      "represented_commit": "cccccccccccccccccccccccccccccccccccccccc"
+    },
+    {
+      "repository": "egohygiene/mindgarden",
+      "represented_commit": "cccccccccccccccccccccccccccccccccccccccc"
+    },
+    {
+      "repository": "egohygiene/observatory",
+      "represented_commit": "cccccccccccccccccccccccccccccccccccccccc"
+    },
+    {
+      "repository": "egohygiene/optiflow",
+      "represented_commit": "cccccccccccccccccccccccccccccccccccccccc"
+    },
+    {
+      "repository": "egohygiene/pace",
+      "represented_commit": "cccccccccccccccccccccccccccccccccccccccc"
+    },
+    {
+      "repository": "egohygiene/realm",
+      "represented_commit": "cccccccccccccccccccccccccccccccccccccccc"
+    },
+    {
+      "repository": "egohygiene/reflector",
+      "represented_commit": "cccccccccccccccccccccccccccccccccccccccc"
+    },
+    {
+      "repository": "egohygiene/relay",
+      "represented_commit": "cccccccccccccccccccccccccccccccccccccccc"
+    },
+    {
+      "repository": "egohygiene/renderflow",
+      "represented_commit": "cccccccccccccccccccccccccccccccccccccccc"
+    },
+    {
+      "repository": "egohygiene/sanctuary",
+      "represented_commit": "cccccccccccccccccccccccccccccccccccccccc"
+    },
+    {
+      "repository": "egohygiene/store",
+      "represented_commit": "cccccccccccccccccccccccccccccccccccccccc"
+    },
+    {
+      "repository": "egohygiene/website",
+      "represented_commit": "cccccccccccccccccccccccccccccccccccccccc"
+    }
+  ],
+  "schema_version": "egohygiene.observatory.organization-selection/v1alpha1",
+  "source_repositories": [
+    "egohygiene/.github",
+    "egohygiene/aether",
+    "egohygiene/akashic",
+    "egohygiene/aniflow",
+    "egohygiene/athena",
+    "egohygiene/beacon",
+    "egohygiene/egolint",
+    "egohygiene/empathy",
+    "egohygiene/filament",
+    "egohygiene/flow",
+    "egohygiene/holon",
+    "egohygiene/hygiene",
+    "egohygiene/identity",
+    "egohygiene/mantle",
+    "egohygiene/mindcap",
+    "egohygiene/mindgarden",
+    "egohygiene/observatory",
+    "egohygiene/optiflow",
+    "egohygiene/pace",
+    "egohygiene/realm",
+    "egohygiene/reflector",
+    "egohygiene/relay",
+    "egohygiene/renderflow",
+    "egohygiene/sanctuary",
+    "egohygiene/store",
+    "egohygiene/website"
+  ],
+  "visibility": "public"
+}

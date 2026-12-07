@@ -1,0 +1,1378 @@
+{
+  "authority": {
+    "adoption_authorized": false,
+    "native_conformance": "not-verified",
+    "provider_writes_authorized": false,
+    "publication_authorized": false,
+    "read_only": true,
+    "source_authenticity": "not-verified"
+  },
+  "context": {
+    "as_of": "2026-12-07T00:00:00Z",
+    "catalog": {
+      "admission": "realm-consumer-workspace-catalog-v1",
+      "artifact": {
+        "revision": "1.0.0-alpha.1",
+        "sha256": "62aa0c78958d496fffb20d803a63f3a5d2f22a69cf4d72d6fe3a12d723878fa8",
+        "type": "catalog",
+        "uri": "urn:sha256:62aa0c78958d496fffb20d803a63f3a5d2f22a69cf4d72d6fe3a12d723878fa8",
+        "visibility": "private"
+      },
+      "native_conformance": "not-verified",
+      "schema_uri": "https://schemas.egohygiene.io/realm/consumer-workspace-catalog.v1.schema.json"
+    },
+    "consumer": {
+      "id": "example.personal",
+      "kind": "User",
+      "provider": {
+        "kind": "User",
+        "login": "example-person",
+        "provider": "github"
+      }
+    },
+    "distribution": {
+      "id": "egohygiene.foundation-source",
+      "sha256": "ad1dc880eadf1ca14c691d95134174c47805a405514c98d8968c8e370dcc2ae4",
+      "version": "1.0.0-alpha.1"
+    },
+    "health_catalog": {
+      "admission": "observatory-health-index-fields-only",
+      "native_conformance": "not-verified",
+      "revision": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "schema_uri": "https://egohygiene.io/schemas/hygiene/repository-catalog.v1.schema.json",
+      "sha256": "48ba6105a8085347a9ee0b4bc4d0fcb5fe6f2033d25743ee58b65cd954027e5f",
+      "uri": "https://example.invalid/observatory-fixtures/realm-personal/health-catalog.json",
+      "visibility": "private"
+    },
+    "profile": {
+      "id": "example.personal",
+      "sha256": "421b0966f4e3dd1d3e9a536041e183190769b3adfe2ab1e30038bf09883dd10c",
+      "version": "1.0.0-alpha.1"
+    },
+    "source_authorization": {
+      "basis": "caller-declared",
+      "publication_authorized": false,
+      "repositories": [
+        "egohygiene/hygiene",
+        "egohygiene/observatory",
+        "example-person/private",
+        "example-person/shared",
+        "example-person/unavailable"
+      ]
+    },
+    "state_sha256": "2b73d552011a42a6eb4c1b6fdbf52361070a5b417ade0b188313830254b9a60d",
+    "visibility": "private"
+  },
+  "declarations": {
+    "adoption_authorized": false,
+    "artifact_integrity": "not-verified",
+    "authority": "declarations-only",
+    "diagnostics": [
+      "PF-NATIVE-QUALIFICATION-PENDING",
+      "PF-SOURCE-PREVIEW",
+      "PF-UNAVAILABLE"
+    ],
+    "native_conformance": "not-verified",
+    "publication_authorized": false,
+    "readiness": "gated",
+    "schema_version": "egohygiene.portable-foundation-check/v1alpha1",
+    "valid": true
+  },
+  "health": {
+    "as_of": "2026-12-07T00:00:00Z",
+    "contract_version": "1.0.0-alpha.1",
+    "generator": {
+      "name": "egohygiene/observatory:organization-health",
+      "version": "0.1.0"
+    },
+    "organization": "example-person",
+    "repositories": [
+      {
+        "assessment": {
+          "conformance": {
+            "check_ids": [],
+            "counts": {
+              "blocked": 0,
+              "fail": 0,
+              "not_applicable": 0,
+              "partial": 0,
+              "pass": 0,
+              "stale": 0,
+              "unknown": 0
+            },
+            "reason": "no required evidence assesses this dimension",
+            "rule": "required checks only; precedence is fail, blocked, stale, unknown, partial, pass, not_applicable; no numeric score",
+            "status": "unknown"
+          },
+          "maturity": {
+            "check_ids": [],
+            "counts": {
+              "blocked": 0,
+              "fail": 0,
+              "not_applicable": 0,
+              "partial": 0,
+              "pass": 0,
+              "stale": 0,
+              "unknown": 0
+            },
+            "reason": "no required evidence assesses this dimension",
+            "rule": "required checks only; precedence is fail, blocked, stale, unknown, partial, pass, not_applicable; no numeric score",
+            "status": "unknown"
+          }
+        },
+        "declared": {
+          "lifecycle": "unknown",
+          "maturity": "unknown",
+          "source": "Hygiene repository catalog"
+        },
+        "evidence": {
+          "check_count": 0,
+          "checks": [],
+          "earliest_observed_at": null,
+          "freshness": "unknown",
+          "latest_observed_at": null,
+          "producers": [],
+          "record_count": 0,
+          "represented_commits": []
+        },
+        "repository": {
+          "full_name": "example-person/private",
+          "name": "private",
+          "plane": "unknown",
+          "url": "https://github.com/example-person/private",
+          "visibility": "private"
+        }
+      },
+      {
+        "assessment": {
+          "conformance": {
+            "check_ids": [
+              "egohygiene/observatory-fixture:repository-intelligence-alpha"
+            ],
+            "counts": {
+              "blocked": 0,
+              "fail": 0,
+              "not_applicable": 0,
+              "partial": 1,
+              "pass": 0,
+              "stale": 0,
+              "unknown": 0
+            },
+            "reason": "at least one required check has partial coverage",
+            "rule": "required checks only; precedence is fail, blocked, stale, unknown, partial, pass, not_applicable; no numeric score",
+            "status": "partial"
+          },
+          "maturity": {
+            "check_ids": [
+              "egohygiene/observatory-fixture:repository-intelligence-alpha"
+            ],
+            "counts": {
+              "blocked": 0,
+              "fail": 0,
+              "not_applicable": 0,
+              "partial": 1,
+              "pass": 0,
+              "stale": 0,
+              "unknown": 0
+            },
+            "reason": "at least one required check has partial coverage",
+            "rule": "required checks only; precedence is fail, blocked, stale, unknown, partial, pass, not_applicable; no numeric score",
+            "status": "partial"
+          }
+        },
+        "declared": {
+          "lifecycle": "unknown",
+          "maturity": "unknown",
+          "source": "Hygiene repository catalog"
+        },
+        "evidence": {
+          "check_count": 2,
+          "checks": [
+            {
+              "assesses": [
+                "conformance"
+              ],
+              "contract": {
+                "id": "observatory.documentation/v1",
+                "url": "https://github.com/egohygiene/hygiene/blob/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/schemas/repository-intelligence.v1.schema.json",
+                "version": "0.1.0"
+              },
+              "domain": "documentation",
+              "evidence": [
+                "https://github.com/example-person/shared/actions/runs/1"
+              ],
+              "freshness": "current",
+              "id": "read-model-documentation",
+              "key": "egohygiene/observatory-fixture:read-model-documentation",
+              "observation": {
+                "observed_at": "2026-12-06T12:00:00Z",
+                "producer": {
+                  "name": "egohygiene/observatory-fixture",
+                  "url": "https://github.com/egohygiene/observatory",
+                  "version": "0.1.0"
+                },
+                "represented_commit": "cccccccccccccccccccccccccccccccccccccccc",
+                "source": {
+                  "kind": "reviewed-test-evidence",
+                  "sha256": null,
+                  "url": "https://github.com/example-person/shared/actions/runs/1"
+                },
+                "valid_until": "2026-12-08T12:00:00Z"
+              },
+              "reported_status": "pass",
+              "severity": "advisory",
+              "status": "pass",
+              "title": "Deterministic read-model documentation"
+            },
+            {
+              "assesses": [
+                "conformance",
+                "maturity"
+              ],
+              "contract": {
+                "id": "egohygiene.repository-intelligence/v1",
+                "url": "https://github.com/egohygiene/hygiene/blob/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/schemas/repository-intelligence.v1.schema.json",
+                "version": "1.0.0-alpha.1"
+              },
+              "domain": "foundation",
+              "evidence": [
+                "https://github.com/example-person/shared/actions/runs/1"
+              ],
+              "freshness": "current",
+              "id": "repository-intelligence-alpha",
+              "key": "egohygiene/observatory-fixture:repository-intelligence-alpha",
+              "observation": {
+                "observed_at": "2026-12-06T12:00:00Z",
+                "producer": {
+                  "name": "egohygiene/observatory-fixture",
+                  "url": "https://github.com/egohygiene/observatory",
+                  "version": "0.1.0"
+                },
+                "represented_commit": "cccccccccccccccccccccccccccccccccccccccc",
+                "source": {
+                  "kind": "reviewed-test-evidence",
+                  "sha256": null,
+                  "url": "https://github.com/example-person/shared/actions/runs/1"
+                },
+                "valid_until": "2026-12-08T12:00:00Z"
+              },
+              "reported_status": "partial",
+              "severity": "required",
+              "status": "partial",
+              "title": "Deterministic Repository Intelligence foundation"
+            }
+          ],
+          "earliest_observed_at": "2026-12-06T12:00:00Z",
+          "freshness": "current",
+          "latest_observed_at": "2026-12-06T12:00:00Z",
+          "producers": [
+            "egohygiene/observatory-fixture"
+          ],
+          "record_count": 1,
+          "represented_commits": [
+            "cccccccccccccccccccccccccccccccccccccccc"
+          ]
+        },
+        "repository": {
+          "full_name": "example-person/shared",
+          "name": "shared",
+          "plane": "unknown",
+          "url": "https://github.com/example-person/shared",
+          "visibility": "public"
+        }
+      },
+      {
+        "assessment": {
+          "conformance": {
+            "check_ids": [],
+            "counts": {
+              "blocked": 0,
+              "fail": 0,
+              "not_applicable": 0,
+              "partial": 0,
+              "pass": 0,
+              "stale": 0,
+              "unknown": 0
+            },
+            "reason": "no required evidence assesses this dimension",
+            "rule": "required checks only; precedence is fail, blocked, stale, unknown, partial, pass, not_applicable; no numeric score",
+            "status": "unknown"
+          },
+          "maturity": {
+            "check_ids": [],
+            "counts": {
+              "blocked": 0,
+              "fail": 0,
+              "not_applicable": 0,
+              "partial": 0,
+              "pass": 0,
+              "stale": 0,
+              "unknown": 0
+            },
+            "reason": "no required evidence assesses this dimension",
+            "rule": "required checks only; precedence is fail, blocked, stale, unknown, partial, pass, not_applicable; no numeric score",
+            "status": "unknown"
+          }
+        },
+        "declared": {
+          "lifecycle": "unknown",
+          "maturity": "unknown",
+          "source": "Hygiene repository catalog"
+        },
+        "evidence": {
+          "check_count": 0,
+          "checks": [],
+          "earliest_observed_at": null,
+          "freshness": "unknown",
+          "latest_observed_at": null,
+          "producers": [],
+          "record_count": 0,
+          "represented_commits": []
+        },
+        "repository": {
+          "full_name": "example-person/unavailable",
+          "name": "unavailable",
+          "plane": "unknown",
+          "url": "https://github.com/example-person/unavailable",
+          "visibility": "private"
+        }
+      }
+    ],
+    "schema": "egohygiene.observatory.organization-health/v1",
+    "snapshot_id": "organization-health:sha256:61a020cd1162e9774df8db9b1ffc4163bfa737e3550c3ee53eb15fc85186bc54",
+    "sources": {
+      "catalog": {
+        "architecture_release": "architecture-v0.1.0",
+        "commit": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "freshness": "unknown",
+        "freshness_reason": "the catalog contract does not declare a validity window",
+        "observed_at": "2026-12-07",
+        "schema_version": "1.0.0",
+        "sha256": "48ba6105a8085347a9ee0b4bc4d0fcb5fe6f2033d25743ee58b65cd954027e5f",
+        "url": "https://example.invalid/observatory-fixtures/realm-personal/health-catalog.json"
+      },
+      "evidence_digests": [
+        "sha256:ccb0f1c271f17214b6504a9d0ea50683578443cf17fd9bf0a9963edad419f8b9"
+      ],
+      "evidence_record_count": 1
+    },
+    "summary": {
+      "assessed_repository_count": 1,
+      "conformance": {
+        "partial": 1,
+        "unknown": 2
+      },
+      "maturity_evidence": {
+        "partial": 1,
+        "unknown": 2
+      },
+      "repository_count": 3,
+      "unknown_repository_count": 2
+    }
+  },
+  "intelligence": {
+    "native_fleet": {
+      "contract_version": "1.0.0-alpha.2",
+      "coverage": {
+        "record_states": {
+          "current": 1
+        },
+        "repositories": 1
+      },
+      "extensions": {},
+      "generator": {
+        "name": "egohygiene/observatory:repository-intelligence",
+        "version": "0.1.0"
+      },
+      "observation_window": {
+        "earliest": "2026-12-06T12:00:00Z",
+        "latest": "2026-12-06T12:00:00Z"
+      },
+      "repositories": [
+        {
+          "coverage": {
+            "assertions": {
+              "authoritative": 2
+            },
+            "counts": {
+              "entities": 1,
+              "events": 0,
+              "redactions": 0,
+              "relationships": 0,
+              "sources": 1
+            },
+            "domains": {
+              "checks": {
+                "collection": "unavailable",
+                "freshness": "unknown",
+                "observed_at": null,
+                "reason": "legacy_unspecified"
+              },
+              "decisions": {
+                "collection": "unavailable",
+                "freshness": "unknown",
+                "observed_at": null,
+                "reason": "legacy_unspecified"
+              },
+              "deployments": {
+                "collection": "unavailable",
+                "freshness": "unknown",
+                "observed_at": null,
+                "reason": "legacy_unspecified"
+              },
+              "git": {
+                "collection": "unavailable",
+                "freshness": "unknown",
+                "observed_at": null,
+                "reason": "legacy_unspecified"
+              },
+              "history": {
+                "collection": "unavailable",
+                "freshness": "unknown",
+                "observed_at": null,
+                "reason": "legacy_unspecified"
+              },
+              "issues": {
+                "collection": "unavailable",
+                "freshness": "unknown",
+                "observed_at": null,
+                "reason": "legacy_unspecified"
+              },
+              "pull_requests": {
+                "collection": "unavailable",
+                "freshness": "unknown",
+                "observed_at": null,
+                "reason": "legacy_unspecified"
+              },
+              "releases": {
+                "collection": "unavailable",
+                "freshness": "unknown",
+                "observed_at": null,
+                "reason": "legacy_unspecified"
+              },
+              "roadmap": {
+                "collection": "unavailable",
+                "freshness": "unknown",
+                "observed_at": null,
+                "reason": "legacy_unspecified"
+              }
+            },
+            "freshness": {
+              "current": 2
+            },
+            "record_status": "current"
+          },
+          "observed_at": "2026-12-06T12:00:00Z",
+          "repository": {
+            "assertion": "authoritative",
+            "canonical_url": "https://github.com/example-person/shared",
+            "confidence": "authoritative",
+            "freshness": "current",
+            "id": "ri:example-person/shared:repository:example-person/shared",
+            "key": "example-person/shared",
+            "kind": "repository",
+            "repository": "example-person/shared",
+            "state": "active",
+            "title": "Synthetic external shared repository",
+            "visibility": "private"
+          },
+          "represented_commit": "cccccccccccccccccccccccccccccccccccccccc",
+          "snapshot_digest": "sha256:fdce00e10fb80c1b59d0390721e37c383cf68a5cd3184e0f590becb2e4c4e22b",
+          "snapshot_id": "example-person/shared@cccccccccccccccccccccccccccccccccccccccc"
+        }
+      ],
+      "schema": "egohygiene.observatory.repository-intelligence-fleet/v1",
+      "snapshot_id": "sha256:690ae94f21374e07f58270dc3501318c0a5837894aeae783f035706210ab36db",
+      "views": {
+        "decisions": {
+          "repositories": [
+            {
+              "data": {
+                "collection_coverage": {
+                  "decisions": {
+                    "collection": "unavailable",
+                    "freshness": "unknown",
+                    "observed_at": null,
+                    "reason": "legacy_unspecified"
+                  }
+                },
+                "decisions": []
+              },
+              "repository": "example-person/shared"
+            }
+          ]
+        },
+        "dependencies": {
+          "repositories": [
+            {
+              "data": {
+                "collection_coverage": {
+                  "checks": {
+                    "collection": "unavailable",
+                    "freshness": "unknown",
+                    "observed_at": null,
+                    "reason": "legacy_unspecified"
+                  },
+                  "decisions": {
+                    "collection": "unavailable",
+                    "freshness": "unknown",
+                    "observed_at": null,
+                    "reason": "legacy_unspecified"
+                  },
+                  "deployments": {
+                    "collection": "unavailable",
+                    "freshness": "unknown",
+                    "observed_at": null,
+                    "reason": "legacy_unspecified"
+                  },
+                  "git": {
+                    "collection": "unavailable",
+                    "freshness": "unknown",
+                    "observed_at": null,
+                    "reason": "legacy_unspecified"
+                  },
+                  "history": {
+                    "collection": "unavailable",
+                    "freshness": "unknown",
+                    "observed_at": null,
+                    "reason": "legacy_unspecified"
+                  },
+                  "issues": {
+                    "collection": "unavailable",
+                    "freshness": "unknown",
+                    "observed_at": null,
+                    "reason": "legacy_unspecified"
+                  },
+                  "pull_requests": {
+                    "collection": "unavailable",
+                    "freshness": "unknown",
+                    "observed_at": null,
+                    "reason": "legacy_unspecified"
+                  },
+                  "releases": {
+                    "collection": "unavailable",
+                    "freshness": "unknown",
+                    "observed_at": null,
+                    "reason": "legacy_unspecified"
+                  },
+                  "roadmap": {
+                    "collection": "unavailable",
+                    "freshness": "unknown",
+                    "observed_at": null,
+                    "reason": "legacy_unspecified"
+                  }
+                },
+                "external_repositories": [],
+                "relationships": []
+              },
+              "repository": "example-person/shared"
+            }
+          ]
+        },
+        "health": {
+          "repositories": [
+            {
+              "data": {
+                "assertions": {
+                  "authoritative": 2
+                },
+                "check_states": {},
+                "checks": [],
+                "collection_coverage": {
+                  "checks": {
+                    "collection": "unavailable",
+                    "freshness": "unknown",
+                    "observed_at": null,
+                    "reason": "legacy_unspecified"
+                  }
+                },
+                "freshness": {
+                  "current": 2
+                },
+                "score": null,
+                "score_reason": "Observatory preserves evidence states instead of manufacturing a roll-up score.",
+                "stale_ids": [],
+                "unknown_ids": []
+              },
+              "repository": "example-person/shared"
+            }
+          ]
+        },
+        "journey": {
+          "repositories": [
+            {
+              "data": {
+                "chapters": [],
+                "collection_coverage": {
+                  "history": {
+                    "collection": "unavailable",
+                    "freshness": "unknown",
+                    "observed_at": null,
+                    "reason": "legacy_unspecified"
+                  }
+                },
+                "events": []
+              },
+              "repository": "example-person/shared"
+            }
+          ]
+        },
+        "now": {
+          "repositories": [
+            {
+              "data": {
+                "blockers": [],
+                "collection_coverage": {
+                  "checks": {
+                    "collection": "unavailable",
+                    "freshness": "unknown",
+                    "observed_at": null,
+                    "reason": "legacy_unspecified"
+                  },
+                  "decisions": {
+                    "collection": "unavailable",
+                    "freshness": "unknown",
+                    "observed_at": null,
+                    "reason": "legacy_unspecified"
+                  },
+                  "deployments": {
+                    "collection": "unavailable",
+                    "freshness": "unknown",
+                    "observed_at": null,
+                    "reason": "legacy_unspecified"
+                  },
+                  "git": {
+                    "collection": "unavailable",
+                    "freshness": "unknown",
+                    "observed_at": null,
+                    "reason": "legacy_unspecified"
+                  },
+                  "history": {
+                    "collection": "unavailable",
+                    "freshness": "unknown",
+                    "observed_at": null,
+                    "reason": "legacy_unspecified"
+                  },
+                  "issues": {
+                    "collection": "unavailable",
+                    "freshness": "unknown",
+                    "observed_at": null,
+                    "reason": "legacy_unspecified"
+                  },
+                  "pull_requests": {
+                    "collection": "unavailable",
+                    "freshness": "unknown",
+                    "observed_at": null,
+                    "reason": "legacy_unspecified"
+                  },
+                  "releases": {
+                    "collection": "unavailable",
+                    "freshness": "unknown",
+                    "observed_at": null,
+                    "reason": "legacy_unspecified"
+                  },
+                  "roadmap": {
+                    "collection": "unavailable",
+                    "freshness": "unknown",
+                    "observed_at": null,
+                    "reason": "legacy_unspecified"
+                  }
+                },
+                "current_focus": [],
+                "next_ready": [],
+                "recent_events": [],
+                "record_freshness_status": "current"
+              },
+              "repository": "example-person/shared"
+            }
+          ]
+        },
+        "releases": {
+          "repositories": [
+            {
+              "data": {
+                "collection_coverage": {
+                  "deployments": {
+                    "collection": "unavailable",
+                    "freshness": "unknown",
+                    "observed_at": null,
+                    "reason": "legacy_unspecified"
+                  },
+                  "releases": {
+                    "collection": "unavailable",
+                    "freshness": "unknown",
+                    "observed_at": null,
+                    "reason": "legacy_unspecified"
+                  }
+                },
+                "releases": []
+              },
+              "repository": "example-person/shared"
+            }
+          ]
+        },
+        "roadmap": {
+          "repositories": [
+            {
+              "data": {
+                "collection_coverage": {
+                  "roadmap": {
+                    "collection": "unavailable",
+                    "freshness": "unknown",
+                    "observed_at": null,
+                    "reason": "legacy_unspecified"
+                  }
+                },
+                "roots": [],
+                "steps": []
+              },
+              "repository": "example-person/shared"
+            }
+          ]
+        },
+        "search": {
+          "collection_coverage": [
+            {
+              "domains": {
+                "checks": {
+                  "collection": "unavailable",
+                  "freshness": "unknown",
+                  "observed_at": null,
+                  "reason": "legacy_unspecified"
+                },
+                "decisions": {
+                  "collection": "unavailable",
+                  "freshness": "unknown",
+                  "observed_at": null,
+                  "reason": "legacy_unspecified"
+                },
+                "deployments": {
+                  "collection": "unavailable",
+                  "freshness": "unknown",
+                  "observed_at": null,
+                  "reason": "legacy_unspecified"
+                },
+                "git": {
+                  "collection": "unavailable",
+                  "freshness": "unknown",
+                  "observed_at": null,
+                  "reason": "legacy_unspecified"
+                },
+                "history": {
+                  "collection": "unavailable",
+                  "freshness": "unknown",
+                  "observed_at": null,
+                  "reason": "legacy_unspecified"
+                },
+                "issues": {
+                  "collection": "unavailable",
+                  "freshness": "unknown",
+                  "observed_at": null,
+                  "reason": "legacy_unspecified"
+                },
+                "pull_requests": {
+                  "collection": "unavailable",
+                  "freshness": "unknown",
+                  "observed_at": null,
+                  "reason": "legacy_unspecified"
+                },
+                "releases": {
+                  "collection": "unavailable",
+                  "freshness": "unknown",
+                  "observed_at": null,
+                  "reason": "legacy_unspecified"
+                },
+                "roadmap": {
+                  "collection": "unavailable",
+                  "freshness": "unknown",
+                  "observed_at": null,
+                  "reason": "legacy_unspecified"
+                }
+              },
+              "repository": "example-person/shared"
+            }
+          ],
+          "records": [
+            {
+              "assertion": "authoritative",
+              "canonical_url": "https://github.com/example-person/shared",
+              "confidence": "authoritative",
+              "freshness": "current",
+              "id": "ri:example-person/shared:repository:example-person/shared",
+              "key": "example-person/shared",
+              "kind": "repository",
+              "repository": "example-person/shared",
+              "search_text": "synthetic external shared repository example-person/shared repository active example-person/shared",
+              "state": "active",
+              "title": "Synthetic external shared repository",
+              "visibility": "private"
+            }
+          ]
+        },
+        "work": {
+          "repositories": [
+            {
+              "data": {
+                "collection_coverage": {
+                  "issues": {
+                    "collection": "unavailable",
+                    "freshness": "unknown",
+                    "observed_at": null,
+                    "reason": "legacy_unspecified"
+                  },
+                  "pull_requests": {
+                    "collection": "unavailable",
+                    "freshness": "unknown",
+                    "observed_at": null,
+                    "reason": "legacy_unspecified"
+                  },
+                  "roadmap": {
+                    "collection": "unavailable",
+                    "freshness": "unknown",
+                    "observed_at": null,
+                    "reason": "legacy_unspecified"
+                  }
+                },
+                "open_issues": [],
+                "open_pull_requests": [],
+                "roadmap_queues": {
+                  "active": [],
+                  "blocked": [],
+                  "ready": [],
+                  "unknown": [],
+                  "waiting": []
+                }
+              },
+              "repository": "example-person/shared"
+            }
+          ]
+        }
+      },
+      "visibility": "private"
+    },
+    "native_repositories": [
+      {
+        "contract_version": "1.0.0-alpha.2",
+        "coverage": {
+          "assertions": {
+            "authoritative": 2
+          },
+          "counts": {
+            "entities": 1,
+            "events": 0,
+            "redactions": 0,
+            "relationships": 0,
+            "sources": 1
+          },
+          "domains": {
+            "checks": {
+              "collection": "unavailable",
+              "freshness": "unknown",
+              "observed_at": null,
+              "reason": "legacy_unspecified"
+            },
+            "decisions": {
+              "collection": "unavailable",
+              "freshness": "unknown",
+              "observed_at": null,
+              "reason": "legacy_unspecified"
+            },
+            "deployments": {
+              "collection": "unavailable",
+              "freshness": "unknown",
+              "observed_at": null,
+              "reason": "legacy_unspecified"
+            },
+            "git": {
+              "collection": "unavailable",
+              "freshness": "unknown",
+              "observed_at": null,
+              "reason": "legacy_unspecified"
+            },
+            "history": {
+              "collection": "unavailable",
+              "freshness": "unknown",
+              "observed_at": null,
+              "reason": "legacy_unspecified"
+            },
+            "issues": {
+              "collection": "unavailable",
+              "freshness": "unknown",
+              "observed_at": null,
+              "reason": "legacy_unspecified"
+            },
+            "pull_requests": {
+              "collection": "unavailable",
+              "freshness": "unknown",
+              "observed_at": null,
+              "reason": "legacy_unspecified"
+            },
+            "releases": {
+              "collection": "unavailable",
+              "freshness": "unknown",
+              "observed_at": null,
+              "reason": "legacy_unspecified"
+            },
+            "roadmap": {
+              "collection": "unavailable",
+              "freshness": "unknown",
+              "observed_at": null,
+              "reason": "legacy_unspecified"
+            }
+          },
+          "freshness": {
+            "current": 2
+          },
+          "record_status": "current"
+        },
+        "extensions": {},
+        "generator": {
+          "name": "egohygiene/observatory:repository-intelligence",
+          "version": "0.1.0"
+        },
+        "graph": {
+          "entities": [
+            {
+              "attributes": {
+                "default_branch": "main",
+                "lifecycle": "active"
+              },
+              "canonical_url": "https://github.com/example-person/shared",
+              "extensions": {},
+              "freshness": "current",
+              "id": "ri:example-person/shared:repository:example-person/shared",
+              "key": "example-person/shared",
+              "kind": "repository",
+              "provenance": [
+                "source:catalog"
+              ],
+              "repository": "example-person/shared",
+              "state": {
+                "assertion": "authoritative",
+                "value": "active"
+              },
+              "title": "Synthetic external shared repository",
+              "visibility": "private"
+            }
+          ],
+          "events": [],
+          "extensions": {},
+          "redactions": [],
+          "relationships": [],
+          "sources": [
+            {
+              "assertion": "authoritative",
+              "freshness": "current",
+              "id": "source:catalog",
+              "kind": "manual",
+              "observed_at": "2026-12-06T12:00:00Z",
+              "repository": "example-person/shared",
+              "revision": "cccccccccccccccccccccccccccccccccccccccc",
+              "url": "https://github.com/example-person/shared/tree/cccccccccccccccccccccccccccccccccccccccc",
+              "visibility": "private"
+            }
+          ]
+        },
+        "observed_at": "2026-12-06T12:00:00Z",
+        "repository": {
+          "assertion": "authoritative",
+          "canonical_url": "https://github.com/example-person/shared",
+          "confidence": "authoritative",
+          "freshness": "current",
+          "id": "ri:example-person/shared:repository:example-person/shared",
+          "key": "example-person/shared",
+          "kind": "repository",
+          "repository": "example-person/shared",
+          "state": "active",
+          "title": "Synthetic external shared repository",
+          "visibility": "private"
+        },
+        "represented_commit": "cccccccccccccccccccccccccccccccccccccccc",
+        "schema": "egohygiene.observatory.repository-intelligence-read-model/v1",
+        "snapshot_id": "example-person/shared@cccccccccccccccccccccccccccccccccccccccc",
+        "upstream": {
+          "contract_version": "1.0.0-alpha.1",
+          "digest": "sha256:579cc5fad04746f7d0f7ae096fc6e4a83d390cf2fd82a2ec9e2ac22ef264b843",
+          "projection_id": "example-person/shared@cccccccccccccccccccccccccccccccccccccccc",
+          "schema": "egohygiene.repository-intelligence/v1"
+        },
+        "views": {
+          "decisions": {
+            "collection_coverage": {
+              "decisions": {
+                "collection": "unavailable",
+                "freshness": "unknown",
+                "observed_at": null,
+                "reason": "legacy_unspecified"
+              }
+            },
+            "decisions": []
+          },
+          "dependencies": {
+            "collection_coverage": {
+              "checks": {
+                "collection": "unavailable",
+                "freshness": "unknown",
+                "observed_at": null,
+                "reason": "legacy_unspecified"
+              },
+              "decisions": {
+                "collection": "unavailable",
+                "freshness": "unknown",
+                "observed_at": null,
+                "reason": "legacy_unspecified"
+              },
+              "deployments": {
+                "collection": "unavailable",
+                "freshness": "unknown",
+                "observed_at": null,
+                "reason": "legacy_unspecified"
+              },
+              "git": {
+                "collection": "unavailable",
+                "freshness": "unknown",
+                "observed_at": null,
+                "reason": "legacy_unspecified"
+              },
+              "history": {
+                "collection": "unavailable",
+                "freshness": "unknown",
+                "observed_at": null,
+                "reason": "legacy_unspecified"
+              },
+              "issues": {
+                "collection": "unavailable",
+                "freshness": "unknown",
+                "observed_at": null,
+                "reason": "legacy_unspecified"
+              },
+              "pull_requests": {
+                "collection": "unavailable",
+                "freshness": "unknown",
+                "observed_at": null,
+                "reason": "legacy_unspecified"
+              },
+              "releases": {
+                "collection": "unavailable",
+                "freshness": "unknown",
+                "observed_at": null,
+                "reason": "legacy_unspecified"
+              },
+              "roadmap": {
+                "collection": "unavailable",
+                "freshness": "unknown",
+                "observed_at": null,
+                "reason": "legacy_unspecified"
+              }
+            },
+            "external_repositories": [],
+            "relationships": []
+          },
+          "health": {
+            "assertions": {
+              "authoritative": 2
+            },
+            "check_states": {},
+            "checks": [],
+            "collection_coverage": {
+              "checks": {
+                "collection": "unavailable",
+                "freshness": "unknown",
+                "observed_at": null,
+                "reason": "legacy_unspecified"
+              }
+            },
+            "freshness": {
+              "current": 2
+            },
+            "score": null,
+            "score_reason": "Observatory preserves evidence states instead of manufacturing a roll-up score.",
+            "stale_ids": [],
+            "unknown_ids": []
+          },
+          "journey": {
+            "chapters": [],
+            "collection_coverage": {
+              "history": {
+                "collection": "unavailable",
+                "freshness": "unknown",
+                "observed_at": null,
+                "reason": "legacy_unspecified"
+              }
+            },
+            "events": []
+          },
+          "now": {
+            "blockers": [],
+            "collection_coverage": {
+              "checks": {
+                "collection": "unavailable",
+                "freshness": "unknown",
+                "observed_at": null,
+                "reason": "legacy_unspecified"
+              },
+              "decisions": {
+                "collection": "unavailable",
+                "freshness": "unknown",
+                "observed_at": null,
+                "reason": "legacy_unspecified"
+              },
+              "deployments": {
+                "collection": "unavailable",
+                "freshness": "unknown",
+                "observed_at": null,
+                "reason": "legacy_unspecified"
+              },
+              "git": {
+                "collection": "unavailable",
+                "freshness": "unknown",
+                "observed_at": null,
+                "reason": "legacy_unspecified"
+              },
+              "history": {
+                "collection": "unavailable",
+                "freshness": "unknown",
+                "observed_at": null,
+                "reason": "legacy_unspecified"
+              },
+              "issues": {
+                "collection": "unavailable",
+                "freshness": "unknown",
+                "observed_at": null,
+                "reason": "legacy_unspecified"
+              },
+              "pull_requests": {
+                "collection": "unavailable",
+                "freshness": "unknown",
+                "observed_at": null,
+                "reason": "legacy_unspecified"
+              },
+              "releases": {
+                "collection": "unavailable",
+                "freshness": "unknown",
+                "observed_at": null,
+                "reason": "legacy_unspecified"
+              },
+              "roadmap": {
+                "collection": "unavailable",
+                "freshness": "unknown",
+                "observed_at": null,
+                "reason": "legacy_unspecified"
+              }
+            },
+            "current_focus": [],
+            "next_ready": [],
+            "recent_events": [],
+            "record_freshness_status": "current"
+          },
+          "releases": {
+            "collection_coverage": {
+              "deployments": {
+                "collection": "unavailable",
+                "freshness": "unknown",
+                "observed_at": null,
+                "reason": "legacy_unspecified"
+              },
+              "releases": {
+                "collection": "unavailable",
+                "freshness": "unknown",
+                "observed_at": null,
+                "reason": "legacy_unspecified"
+              }
+            },
+            "releases": []
+          },
+          "roadmap": {
+            "collection_coverage": {
+              "roadmap": {
+                "collection": "unavailable",
+                "freshness": "unknown",
+                "observed_at": null,
+                "reason": "legacy_unspecified"
+              }
+            },
+            "roots": [],
+            "steps": []
+          },
+          "search": {
+            "collection_coverage": {
+              "checks": {
+                "collection": "unavailable",
+                "freshness": "unknown",
+                "observed_at": null,
+                "reason": "legacy_unspecified"
+              },
+              "decisions": {
+                "collection": "unavailable",
+                "freshness": "unknown",
+                "observed_at": null,
+                "reason": "legacy_unspecified"
+              },
+              "deployments": {
+                "collection": "unavailable",
+                "freshness": "unknown",
+                "observed_at": null,
+                "reason": "legacy_unspecified"
+              },
+              "git": {
+                "collection": "unavailable",
+                "freshness": "unknown",
+                "observed_at": null,
+                "reason": "legacy_unspecified"
+              },
+              "history": {
+                "collection": "unavailable",
+                "freshness": "unknown",
+                "observed_at": null,
+                "reason": "legacy_unspecified"
+              },
+              "issues": {
+                "collection": "unavailable",
+                "freshness": "unknown",
+                "observed_at": null,
+                "reason": "legacy_unspecified"
+              },
+              "pull_requests": {
+                "collection": "unavailable",
+                "freshness": "unknown",
+                "observed_at": null,
+                "reason": "legacy_unspecified"
+              },
+              "releases": {
+                "collection": "unavailable",
+                "freshness": "unknown",
+                "observed_at": null,
+                "reason": "legacy_unspecified"
+              },
+              "roadmap": {
+                "collection": "unavailable",
+                "freshness": "unknown",
+                "observed_at": null,
+                "reason": "legacy_unspecified"
+              }
+            },
+            "records": [
+              {
+                "assertion": "authoritative",
+                "canonical_url": "https://github.com/example-person/shared",
+                "confidence": "authoritative",
+                "freshness": "current",
+                "id": "ri:example-person/shared:repository:example-person/shared",
+                "key": "example-person/shared",
+                "kind": "repository",
+                "repository": "example-person/shared",
+                "search_text": "synthetic external shared repository example-person/shared repository active example-person/shared",
+                "state": "active",
+                "title": "Synthetic external shared repository",
+                "visibility": "private"
+              }
+            ]
+          },
+          "work": {
+            "collection_coverage": {
+              "issues": {
+                "collection": "unavailable",
+                "freshness": "unknown",
+                "observed_at": null,
+                "reason": "legacy_unspecified"
+              },
+              "pull_requests": {
+                "collection": "unavailable",
+                "freshness": "unknown",
+                "observed_at": null,
+                "reason": "legacy_unspecified"
+              },
+              "roadmap": {
+                "collection": "unavailable",
+                "freshness": "unknown",
+                "observed_at": null,
+                "reason": "legacy_unspecified"
+              }
+            },
+            "open_issues": [],
+            "open_pull_requests": [],
+            "roadmap_queues": {
+              "active": [],
+              "blocked": [],
+              "ready": [],
+              "unknown": [],
+              "waiting": []
+            }
+          }
+        },
+        "visibility": "private"
+      }
+    ],
+    "state": "partial"
+  },
+  "repositories": [
+    {
+      "consumer_id": "example.personal",
+      "id": "example.personal::example-person%2Fprivate",
+      "intelligence": "unavailable",
+      "repository": "example-person/private",
+      "represented_commit": "cccccccccccccccccccccccccccccccccccccccc"
+    },
+    {
+      "consumer_id": "example.personal",
+      "id": "example.personal::example-person%2Fshared",
+      "intelligence": "available",
+      "repository": "example-person/shared",
+      "represented_commit": "cccccccccccccccccccccccccccccccccccccccc"
+    },
+    {
+      "consumer_id": "example.personal",
+      "id": "example.personal::example-person%2Funavailable",
+      "intelligence": "unavailable",
+      "repository": "example-person/unavailable",
+      "represented_commit": "cccccccccccccccccccccccccccccccccccccccc"
+    }
+  ],
+  "schema_version": "egohygiene.observatory.organization-snapshot/v1alpha1",
+  "snapshot_id": "organization:070fb7d4bc3f8b8ef88e6132a52bc85daf345037306ec492251db799dc07017c",
+  "source_owner": {
+    "files_sha256": "c77dfb2ae642d5f2f0b6b8ab49add12348b059d8664dc45bb303a11557897e59",
+    "repository": "egohygiene/hygiene",
+    "revision": "567ec67757feb259a932a8967af75efc7c6ac681"
+  },
+  "sources": {
+    "input_sha256": {
+      "catalog": {
+        "schema_uri": "https://schemas.egohygiene.io/realm/consumer-workspace-catalog.v1.schema.json",
+        "sha256": "62aa0c78958d496fffb20d803a63f3a5d2f22a69cf4d72d6fe3a12d723878fa8",
+        "visibility": "private"
+      },
+      "distribution": {
+        "sha256": "f23059c9e4b08cb68a76fd1764d8902d94910641d969c9ffc72493db0351ce49",
+        "visibility": "private"
+      },
+      "evidence": [
+        {
+          "sha256": "5e8205b2a7421e812d240de769f8abc4d11268e032b2f756f2ab55a2c68d6b28",
+          "visibility": "private"
+        },
+        {
+          "sha256": "0477ab61a7c9b7e1514f44211fb2660590f694881fdd39f5a7d9717e6b545f0e",
+          "visibility": "private"
+        }
+      ],
+      "health_catalog": {
+        "revision": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "schema_uri": "https://egohygiene.io/schemas/hygiene/repository-catalog.v1.schema.json",
+        "sha256": "48ba6105a8085347a9ee0b4bc4d0fcb5fe6f2033d25743ee58b65cd954027e5f",
+        "uri": "https://example.invalid/observatory-fixtures/realm-personal/health-catalog.json",
+        "visibility": "private"
+      },
+      "profile": {
+        "sha256": "04e6d198c62b946e9a86899770279465e91ce26db6c7926dc091f9fffbe4df19",
+        "visibility": "private"
+      },
+      "state": {
+        "sha256": "6882d1bebf91c29203125bc396cc4b838d12f54a71ba555989fe0e457c9a6045",
+        "visibility": "private"
+      }
+    },
+    "selection_sha256": "aea42001e92a751af3b2cbd973913ce1e8878aefc2d0e78c38468effb1da8613"
+  },
+  "visibility": "private"
+}
