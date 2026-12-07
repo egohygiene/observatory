@@ -1,0 +1,51 @@
+{
+  "as_of": "2026-12-07T00:00:00Z",
+  "consumer_id": "example.person",
+  "inputs": {
+    "catalog": {
+      "schema_uri": "https://egohygiene.io/schemas/hygiene/repository-catalog.v1.schema.json",
+      "sha256": "309dc6349fcd7779285f3285c4c15428ee2ce055fd87aeadb3229323b6c65bb2",
+      "visibility": "public"
+    },
+    "distribution": {
+      "sha256": "83317a6b05f6c5009c5c090c8e0c62448ba3017bbe6fc6ccf5e22a495cc67449",
+      "visibility": "public"
+    },
+    "evidence": [
+      {
+        "sha256": "ad5d0039c8495d056db039d51ef879df412e53aa04720b5cb90b96ae62fd5551",
+        "visibility": "public"
+      },
+      {
+        "sha256": "000c1ddb5433535323d7a670549d03e543294d1e57ac48a9425952e810b49cda",
+        "visibility": "public"
+      }
+    ],
+    "profile": {
+      "sha256": "6e5e033492d0a84cbf42499ecd5335c180c48e68b6b4a43962f5e3101baa42fd",
+      "visibility": "public"
+    },
+    "state": {
+      "sha256": "1199f5a14108e0e81c46e00d95eb10d20f01036022720e87694fa95724478302",
+      "visibility": "public"
+    }
+  },
+  "repositories": [
+    {
+      "repository": "example-person/.github",
+      "represented_commit": "cccccccccccccccccccccccccccccccccccccccc"
+    },
+    {
+      "repository": "example-person/shared",
+      "represented_commit": "cccccccccccccccccccccccccccccccccccccccc"
+    }
+  ],
+  "schema_version": "egohygiene.observatory.organization-selection/v1alpha1",
+  "source_repositories": [
+    "egohygiene/hygiene",
+    "egohygiene/observatory",
+    "example-person/.github",
+    "example-person/shared"
+  ],
+  "visibility": "public"
+}

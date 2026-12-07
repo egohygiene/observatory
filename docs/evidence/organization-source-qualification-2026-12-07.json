@@ -1,0 +1,148 @@
+{
+  "schema_version": "observatory.organization-source-qualification/v1alpha1",
+  "observed_at": "2026-12-07T19:55:29Z",
+  "scope": "Single-consumer source/package checkpoint; issue17 remains open for full acceptance",
+  "base_revision": "485c12bc8d0f829b9bdbe7ca2bab194476876faa",
+  "candidate_revision": null,
+  "source_files": {
+    "src/observatory/organizations.py": "cc4f9e8e1a502fadc22be3c2e5c034bda4dd6043448efd0f24cd8eabb048dca4",
+    "src/observatory/organizations_cli.py": "15332987d9694ade67104a5e0820789b4fdb162f40670ad1ef722b7166857490",
+    "schemas/organization-snapshot.v1alpha1.schema.json": "45dd0cbf2a5c8a0ffd6c7fc3554545a0a491f29ad2248b4dd4a4f4b6a74789b5"
+  },
+  "hygiene_owner_revision": "567ec67757feb259a932a8967af75efc7c6ac681",
+  "hygiene_runtime": "Explicit external pinned four-file source; not packaged executable",
+  "realm_catalog_owner": {
+    "schema_version": "observatory.realm-catalog-pin/v1alpha1",
+    "schema_uri": "https://schemas.egohygiene.io/realm/consumer-workspace-catalog.v1.schema.json",
+    "source_repository": "egohygiene/realm",
+    "source_revision": "4079c0b5c6a4d696bc900a03f47021421df48ce3",
+    "source_path": "schemas/consumer-workspace-catalog.v1.schema.json",
+    "sha256": "e9e6c70261e331cfe4eeffecf0762039be208e12bc2f5ec56467d71a1db92372",
+    "source_state": "proposed-source-schema; not a released adapter",
+    "retained_path": "src/observatory/data/realm.consumer-workspace-catalog.v1.schema.json"
+  },
+  "checks": [
+    {
+      "command": "PYTHONPATH=src python -m unittest discover -s tests -v",
+      "outcome": "passed",
+      "tests": 128,
+      "focused": 32,
+      "failures": 0,
+      "skips": 0,
+      "runtime": "Exact test-only four-file owner fixture; excluded from distributions"
+    },
+    {
+      "command": "python scripts/verify_fixtures.py",
+      "outcome": "passed",
+      "snapshots": 16,
+      "legacy_bytes": "unchanged"
+    },
+    {
+      "command": "python scripts/verify_health_fixtures.py",
+      "outcome": "passed",
+      "legacy_json_markdown": "unchanged"
+    },
+    {
+      "command": "python scripts/verify_organization_fixtures.py --hygiene-source EXACT_PINNED_OWNER",
+      "outcome": "passed",
+      "source_fixture_families": 5,
+      "runtime": "Actual exact external Hygiene567ec source"
+    },
+    {
+      "command": "uv run --no-project --with build==1.3.0 python -m build --sdist --wheel",
+      "outcome": "passed",
+      "executable_owner_checker_packaged": false,
+      "test_owner_fixture_packaged": false
+    },
+    {
+      "command": "Independent root: actual external owner four-consumer queries and review-dist archive inspection",
+      "outcome": "passed",
+      "module_sha256": "cc4f9e8e",
+      "scope": "Source/package qualification; no release or actual private fleet acceptance"
+    }
+  ],
+  "package": {
+    "wheel_sha256": "ffbbe415130b0e802e4f474cb2fc6c6683bc8c9485e6d45aea19f935235598d7",
+    "sdist_sha256": "c6ea725ffcb177ec9d113f1f3bb0e8310f59e8ce41018afc863d2b7c2f463138",
+    "release_publication": "not-performed"
+  },
+  "common_bundle": {
+    "fixture": "fixtures/organizations/realm-external",
+    "profile_sha256": "c1a78092f65efc70144ecedd766ad5306632c1122a00f7cf6fb98ef5c36acb07",
+    "distribution_sha256": "ad1dc880eadf1ca14c691d95134174c47805a405514c98d8968c8e370dcc2ae4",
+    "state_sha256": "60cff4619315c515ed487ee1e1a9a43cc37798a0fb10b2a58525dd4d667a16af",
+    "catalog_raw_sha256": "a1b7e0d977f45951af5a17efaaddc8af1abdef7fb60c87f0a5a3127a925028c0",
+    "native_health_catalog_raw_sha256": "beeb5091c8c8cfbc86a93e1082bfa8a28148b51fd7a0fff0bf5d91714bcaaa74",
+    "snapshot_id": "organization:a6fb9a92af28b5b57972f562eca0f619c004ccf79d4ba130bc5d90bc3e69d9b3",
+    "scope": "Synthetic shared source bundle; no actual private pilot"
+  },
+  "acceptance_matrix": [
+    {
+      "criterion": 1,
+      "status": "source-qualified",
+      "evidence": "Stable consumer identity and represented canonical profile/distribution, state and raw catalog bindings."
+    },
+    {
+      "criterion": 2,
+      "status": "source-qualified",
+      "evidence": "Consumer-scoped encoded repository IDs; overlapping provider coordinates across separate consumers remain distinct."
+    },
+    {
+      "criterion": 3,
+      "status": "partial",
+      "evidence": "Two recognized dialects only; Realm identity carrier requires separately authored native health context. Arbitrary opaque catalogs and providerless/noncanonical variants remain unsupported."
+    },
+    {
+      "criterion": 4,
+      "status": "source-qualified",
+      "evidence": "Synthetic private local Organization/User snapshots with exclusive0600 output and no publication step."
+    },
+    {
+      "criterion": 5,
+      "status": "partial",
+      "evidence": "Existing native states and source availability diagnostics retained; unsupported/incompatible input rejects rather than inventing results."
+    },
+    {
+      "criterion": 6,
+      "status": "deferred",
+      "evidence": "Explicit cross-consumer portfolio not implemented in this bounded slice."
+    },
+    {
+      "criterion": 7,
+      "status": "deferred",
+      "evidence": "Single-consumer exact provenance exists; cross-consumer comparisons need separate portfolio contract."
+    },
+    {
+      "criterion": 8,
+      "status": "source-qualified",
+      "evidence": "Public headers admitted before payload I/O; restricted rows/references reject with one public diagnostic. Source authenticity/publication remain unverified/false."
+    },
+    {
+      "criterion": 9,
+      "status": "source-qualified",
+      "evidence": "Existing16RI/view/fleet and healthJSON/Markdown goldens unchanged."
+    },
+    {
+      "criterion": 10,
+      "status": "partial",
+      "evidence": "External/User fixtures and independent overlapping-name builds pass; portfolio proof deferred."
+    },
+    {
+      "criterion": 11,
+      "status": "not-run",
+      "evidence": "No actual private Incompris inventory/evidence read; real canary remains required."
+    },
+    {
+      "criterion": 12,
+      "status": "source-interface-qualified",
+      "evidence": "Pace24 consumes the exact common Realm/Hygiene bundle and separate bound native health source; independent downstream receipt retained by batch owner."
+    }
+  ],
+  "remaining_gates": [
+    "Optional explicitly authorized cross-consumer portfolio/comparisons",
+    "Real private Incompris evidence canary",
+    "Additional catalog/profile dialect qualification",
+    "Released adapters and actual native adoption/authenticity"
+  ],
+  "all_mutation_authority": false
+}

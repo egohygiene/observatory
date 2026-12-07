@@ -1,0 +1,815 @@
+{
+  "architecture_release": "architecture-v0.1.0",
+  "canonical_repository": "hygiene",
+  "observed_at": "2026-08-21",
+  "organization": "egohygiene",
+  "planes": [
+    {
+      "id": "architecture-control",
+      "title": "Architecture and control"
+    },
+    {
+      "id": "developer-runtime",
+      "title": "Developer and runtime platform"
+    },
+    {
+      "id": "infrastructure-deployment",
+      "title": "Infrastructure and deployment"
+    },
+    {
+      "id": "content-publishing",
+      "title": "Content transformation and publishing"
+    },
+    {
+      "id": "knowledge-research",
+      "title": "Knowledge and research"
+    },
+    {
+      "id": "identity-product-experience",
+      "title": "Identity, product, and experience"
+    }
+  ],
+  "proposed_repositories": [
+    {
+      "consumes": [
+        "filament modules and stack contracts",
+        "realm images",
+        "application and publication artifacts"
+      ],
+      "create_after": "realm-and-filament-artifact-contracts-stable",
+      "domains": [],
+      "excludes": [
+        "reusable infrastructure modules and provider adapters",
+        "developer image construction",
+        "shell configuration",
+        "repository fleet automation"
+      ],
+      "name": "firmament",
+      "outputs": [],
+      "owns": [
+        "organization-operated infrastructure compositions",
+        "cloud and local deployment topology",
+        "networking",
+        "clusters",
+        "deployment environments",
+        "operational infrastructure state and lifecycle"
+      ],
+      "plane": "infrastructure-deployment",
+      "status": "deferred",
+      "target_full_name": "egohygiene/firmament"
+    }
+  ],
+  "repositories": [
+    {
+      "consumes": [],
+      "domains": [],
+      "excludes": [
+        "reusable CI workflows",
+        "lint policy"
+      ],
+      "full_name": "egohygiene/.github",
+      "lifecycle": "incubating",
+      "maturity": "light-foundation",
+      "name": ".github",
+      "outputs": [
+        "organization-facing defaults"
+      ],
+      "owns": [
+        "organization profile",
+        "funding",
+        "public defaults",
+        "default community health"
+      ],
+      "plane": "architecture-control",
+      "source_url": "https://github.com/egohygiene/.github",
+      "visibility": "public"
+    },
+    {
+      "consumes": [],
+      "domains": [],
+      "excludes": [
+        "general repository policy",
+        "environment provisioning",
+        "CI orchestration"
+      ],
+      "full_name": "egohygiene/aether",
+      "lifecycle": "active",
+      "maturity": "active",
+      "name": "aether",
+      "outputs": [
+        "versioned AI artifact distributions",
+        "provenance catalogs"
+      ],
+      "owns": [
+        "first-party AI specifications",
+        "skills",
+        "agents",
+        "catalogs",
+        "validators",
+        "release projections"
+      ],
+      "plane": "architecture-control",
+      "source_url": "https://github.com/egohygiene/aether",
+      "visibility": "public"
+    },
+    {
+      "consumes": [
+        "hygiene architecture release",
+        "aether projections"
+      ],
+      "domains": [],
+      "excludes": [
+        "ongoing fleet reconciliation"
+      ],
+      "full_name": "egohygiene/holon",
+      "lifecycle": "seed",
+      "maturity": "seed",
+      "name": "holon",
+      "outputs": [
+        "generated repository trees",
+        "bootstrap provenance"
+      ],
+      "owns": [
+        "repository and organization bootstrap",
+        "versioned blueprints"
+      ],
+      "plane": "architecture-control",
+      "source_url": "https://github.com/egohygiene/holon",
+      "visibility": "public"
+    },
+    {
+      "consumes": [],
+      "domains": [],
+      "excludes": [
+        "tool implementations",
+        "reusable workflows",
+        "product domain logic"
+      ],
+      "full_name": "egohygiene/hygiene",
+      "lifecycle": "seed",
+      "maturity": "seed",
+      "name": "hygiene",
+      "outputs": [
+        "architecture releases",
+        "repository context projections",
+        "policy schemas"
+      ],
+      "owns": [
+        "ecosystem architecture",
+        "repository registry",
+        "platform policy",
+        "cross-repository ADRs",
+        "maturity model",
+        "migration ledger"
+      ],
+      "plane": "architecture-control",
+      "source_url": "https://github.com/egohygiene/hygiene",
+      "visibility": "public"
+    },
+    {
+      "consumes": [
+        "hygiene registry",
+        "relay evidence",
+        "egolint reports"
+      ],
+      "domains": [],
+      "excludes": [
+        "policy definition",
+        "silent remediation"
+      ],
+      "full_name": "egohygiene/observatory",
+      "lifecycle": "seed",
+      "maturity": "seed",
+      "name": "observatory",
+      "outputs": [
+        "dashboards",
+        "maturity reports",
+        "dependency maps"
+      ],
+      "owns": [
+        "portfolio inventory",
+        "maturity tracking",
+        "dependency visibility",
+        "conformance evidence",
+        "telemetry"
+      ],
+      "plane": "architecture-control",
+      "source_url": "https://github.com/egohygiene/observatory",
+      "visibility": "public"
+    },
+    {
+      "consumes": [
+        "hygiene registry",
+        "holon blueprints",
+        "aether projections"
+      ],
+      "domains": [],
+      "excludes": [
+        "new repository bootstrap",
+        "direct default-branch mutation",
+        "CI primitives"
+      ],
+      "full_name": "egohygiene/pace",
+      "lifecycle": "seed",
+      "maturity": "seed",
+      "name": "pace",
+      "outputs": [
+        "projection diffs",
+        "upgrade pull requests",
+        "migration evidence"
+      ],
+      "owns": [
+        "fleet adoption",
+        "migrations",
+        "reconciliation",
+        "synchronization",
+        "pull request generation"
+      ],
+      "plane": "architecture-control",
+      "source_url": "https://github.com/egohygiene/pace",
+      "visibility": "public"
+    },
+    {
+      "consumes": [
+        "hygiene architecture release",
+        "organization issue intake"
+      ],
+      "domains": [],
+      "excludes": [
+        "canonical repository templates",
+        "organization-wide policy and canonical lifecycle semantics",
+        "durable specialist implementations after ownership decisions",
+        "stable repository dependencies",
+        "credentials, private data, production state, and generic artifact archives"
+      ],
+      "full_name": "egohygiene/sanctuary",
+      "lifecycle": "incubating",
+      "maturity": "provisional-contract",
+      "name": "sanctuary",
+      "outputs": [
+        "provisional incubation manifests",
+        "provenance and lifecycle records",
+        "reviewed ownership-decision evidence"
+      ],
+      "owns": [
+        "bounded incubation of unfinished or ownerless public work",
+        "incubation provenance and lifecycle evidence",
+        "graduation, archival, and rejection proposals"
+      ],
+      "plane": "architecture-control",
+      "source_url": "https://github.com/egohygiene/sanctuary",
+      "visibility": "public"
+    },
+    {
+      "consumes": [],
+      "domains": [],
+      "excludes": [
+        "workflow fleet distribution",
+        "unrelated project templates"
+      ],
+      "full_name": "egohygiene/egolint",
+      "lifecycle": "incubating",
+      "maturity": "early-implementation",
+      "name": "egolint",
+      "outputs": [
+        "quality reports",
+        "SARIF",
+        "bounded autofix patches"
+      ],
+      "owns": [
+        "lint CLI",
+        "lint profiles",
+        "rules",
+        "MegaLinter integration",
+        "report normalization",
+        "safe autofix policy"
+      ],
+      "plane": "developer-runtime",
+      "source_url": "https://github.com/egohygiene/egolint",
+      "visibility": "public"
+    },
+    {
+      "consumes": [
+        "realm environments",
+        "mantle runtime",
+        "relay workflows",
+        "egolint profiles"
+      ],
+      "domains": [],
+      "excludes": [
+        "permanent sibling component source",
+        "untracked staging",
+        "general incubation"
+      ],
+      "full_name": "egohygiene/empathy",
+      "lifecycle": "transition",
+      "maturity": "transition",
+      "name": "empathy",
+      "outputs": [
+        "integration evidence",
+        "reference-consumer feedback"
+      ],
+      "owns": [
+        "golden consumer",
+        "integration testbed",
+        "humane repository reference",
+        "strict baseline composition"
+      ],
+      "plane": "developer-runtime",
+      "source_url": "https://github.com/egohygiene/empathy",
+      "visibility": "public"
+    },
+    {
+      "consumes": [],
+      "domains": [],
+      "excludes": [
+        "OS image lifecycle",
+        "Dev Container metadata",
+        "cloud infrastructure"
+      ],
+      "full_name": "egohygiene/mantle",
+      "lifecycle": "active",
+      "maturity": "active",
+      "name": "mantle",
+      "outputs": [
+        "checksummed release bundle",
+        "installer",
+        "compatibility evidence"
+      ],
+      "owns": [
+        "portable shell framework",
+        "startup integration",
+        "environment management",
+        "tool installers",
+        "shell compatibility tests"
+      ],
+      "plane": "developer-runtime",
+      "source_url": "https://github.com/egohygiene/mantle",
+      "visibility": "public"
+    },
+    {
+      "consumes": [
+        "mantle release"
+      ],
+      "domains": [],
+      "excludes": [
+        "shell semantics",
+        "CI workflows",
+        "cloud resource provisioning"
+      ],
+      "full_name": "egohygiene/realm",
+      "lifecycle": "seed",
+      "maturity": "seed-with-staged-source",
+      "name": "realm",
+      "outputs": [
+        "OCI images",
+        "SBOMs",
+        "provenance",
+        "Nix flake",
+        "Dev Container artifacts",
+        "capability manifest"
+      ],
+      "owns": [
+        "OCI image family",
+        "Dev Container templates and features",
+        "Nix modules and profiles",
+        "workstation projections",
+        "optional local runtime profiles"
+      ],
+      "plane": "developer-runtime",
+      "source_url": "https://github.com/egohygiene/realm",
+      "visibility": "public"
+    },
+    {
+      "consumes": [
+        "egolint CLI and profiles"
+      ],
+      "domains": [],
+      "excludes": [
+        "lint semantics",
+        "ecosystem architecture",
+        "product release policy"
+      ],
+      "full_name": "egohygiene/relay",
+      "lifecycle": "seed",
+      "maturity": "seed",
+      "name": "relay",
+      "outputs": [
+        "reusable workflow contracts",
+        "run evidence"
+      ],
+      "owns": [
+        "reusable GitHub workflows",
+        "composite actions",
+        "CI and release mechanics"
+      ],
+      "plane": "developer-runtime",
+      "source_url": "https://github.com/egohygiene/relay",
+      "visibility": "public"
+    },
+    {
+      "consumes": [
+        "hygiene architecture release",
+        "realm environments",
+        "relay workflows"
+      ],
+      "domains": [],
+      "excludes": [
+        "product-specific deployment intent",
+        "credentials and secret custody",
+        "deployment approvals and budgets",
+        "production state backends",
+        "developer environment projections",
+        "CI and release workflow orchestration"
+      ],
+      "full_name": "egohygiene/filament",
+      "lifecycle": "architecture-first",
+      "maturity": "provisional-architecture",
+      "name": "filament",
+      "outputs": [
+        "versioned infrastructure modules",
+        "stack contracts",
+        "provider adapters",
+        "validation and compatibility evidence"
+      ],
+      "owns": [
+        "reusable infrastructure-as-code modules",
+        "reusable infrastructure stack contracts",
+        "infrastructure module metadata and schemas",
+        "provider and engine adapters",
+        "infrastructure validation semantics and examples"
+      ],
+      "plane": "infrastructure-deployment",
+      "source_url": "https://github.com/egohygiene/filament",
+      "visibility": "public"
+    },
+    {
+      "consumes": [],
+      "domains": [],
+      "excludes": [
+        "collection optimization",
+        "document transforms",
+        "suite-wide orchestration"
+      ],
+      "full_name": "egohygiene/aniflow",
+      "lifecycle": "active",
+      "maturity": "active",
+      "name": "aniflow",
+      "outputs": [
+        "standalone CLI and library",
+        "capability contract",
+        "run evidence"
+      ],
+      "owns": [
+        "temporal video decomposition",
+        "ordered media processing",
+        "reconstruction",
+        "checkpoints",
+        "temporal validation"
+      ],
+      "plane": "content-publishing",
+      "source_url": "https://github.com/egohygiene/aniflow",
+      "visibility": "public"
+    },
+    {
+      "consumes": [
+        "renderflow or flow artifact manifests",
+        "identity packages"
+      ],
+      "domains": [],
+      "excludes": [
+        "rendering engines",
+        "knowledge storage"
+      ],
+      "full_name": "egohygiene/beacon",
+      "lifecycle": "seed",
+      "maturity": "seed",
+      "name": "beacon",
+      "outputs": [
+        "publication manifests",
+        "distributed releases",
+        "channel receipts"
+      ],
+      "owns": [
+        "release assembly",
+        "validation",
+        "packaging",
+        "channel adapters",
+        "publication",
+        "distribution"
+      ],
+      "plane": "content-publishing",
+      "source_url": "https://github.com/egohygiene/beacon",
+      "visibility": "public"
+    },
+    {
+      "consumes": [
+        "aniflow contract",
+        "optiflow contract",
+        "renderflow contract"
+      ],
+      "domains": [],
+      "excludes": [
+        "specialized engine reimplementation"
+      ],
+      "full_name": "egohygiene/flow",
+      "lifecycle": "architecture-first",
+      "maturity": "architecture-first",
+      "name": "flow",
+      "outputs": [
+        "suite plans",
+        "execution manifests",
+        "diagnostics",
+        "provenance"
+      ],
+      "owns": [
+        "cross-holon planning",
+        "compatibility",
+        "execution state",
+        "provenance",
+        "validation",
+        "recovery",
+        "progress",
+        "suite experience"
+      ],
+      "plane": "content-publishing",
+      "source_url": "https://github.com/egohygiene/flow",
+      "visibility": "public"
+    },
+    {
+      "consumes": [],
+      "domains": [
+        "optiflow.egohygiene.io"
+      ],
+      "excludes": [
+        "temporal reconstruction",
+        "transform graphs",
+        "suite-wide orchestration"
+      ],
+      "full_name": "egohygiene/optiflow",
+      "lifecycle": "active",
+      "maturity": "active-read-only",
+      "name": "optiflow",
+      "outputs": [
+        "standalone CLI and library",
+        "plan schema",
+        "inventory evidence"
+      ],
+      "owns": [
+        "safe inventory",
+        "evidence-backed media relationships",
+        "immutable optimization plans",
+        "collection normalization"
+      ],
+      "plane": "content-publishing",
+      "source_url": "https://github.com/egohygiene/optiflow",
+      "visibility": "public"
+    },
+    {
+      "consumes": [],
+      "domains": [],
+      "excludes": [
+        "collection policy",
+        "temporal reconstruction",
+        "release distribution"
+      ],
+      "full_name": "egohygiene/renderflow",
+      "lifecycle": "active",
+      "maturity": "active",
+      "name": "renderflow",
+      "outputs": [
+        "standalone CLI and library",
+        "derivative manifests",
+        "rendered artifacts"
+      ],
+      "owns": [
+        "spec-driven transform graphs",
+        "document derivatives",
+        "image derivatives",
+        "audio derivatives"
+      ],
+      "plane": "content-publishing",
+      "source_url": "https://github.com/egohygiene/renderflow",
+      "visibility": "public"
+    },
+    {
+      "consumes": [],
+      "domains": [],
+      "excludes": [
+        "raw archives",
+        "private personal knowledge"
+      ],
+      "full_name": "egohygiene/akashic",
+      "lifecycle": "active",
+      "maturity": "active",
+      "name": "akashic",
+      "outputs": [
+        "curated datasets",
+        "public knowledge site"
+      ],
+      "owns": [
+        "curated public knowledge lists",
+        "collection exploration site"
+      ],
+      "plane": "knowledge-research",
+      "source_url": "https://github.com/egohygiene/akashic",
+      "visibility": "public"
+    },
+    {
+      "consumes": [],
+      "domains": [],
+      "excludes": [
+        "canonical architecture",
+        "runtime dependencies",
+        "opinionated knowledge products"
+      ],
+      "full_name": "egohygiene/athena",
+      "lifecycle": "active",
+      "maturity": "active-collection",
+      "name": "athena",
+      "outputs": [
+        "inventoried archives",
+        "provenance and licensing metadata"
+      ],
+      "owns": [
+        "preserved assets",
+        "raw references",
+        "external resources",
+        "large archival collections"
+      ],
+      "plane": "knowledge-research",
+      "source_url": "https://github.com/egohygiene/athena",
+      "visibility": "public"
+    },
+    {
+      "consumes": [],
+      "domains": [],
+      "excludes": [
+        "semantic knowledge modeling",
+        "publication"
+      ],
+      "full_name": "egohygiene/mindcap",
+      "lifecycle": "active",
+      "maturity": "active",
+      "name": "mindcap",
+      "outputs": [
+        "capture manifest",
+        "verified source archive"
+      ],
+      "owns": [
+        "capture plugins",
+        "verified archives",
+        "canonical ingestion records",
+        "capture provenance"
+      ],
+      "plane": "knowledge-research",
+      "source_url": "https://github.com/egohygiene/mindcap",
+      "visibility": "public"
+    },
+    {
+      "consumes": [
+        "mindcap capture manifest"
+      ],
+      "domains": [],
+      "excludes": [
+        "source capture mechanics",
+        "raw archival storage"
+      ],
+      "full_name": "egohygiene/mindgarden",
+      "lifecycle": "seed",
+      "maturity": "seed",
+      "name": "mindgarden",
+      "outputs": [
+        "knowledge graph or store",
+        "query and export contracts"
+      ],
+      "owns": [
+        "versioned semantic knowledge",
+        "relationships",
+        "query",
+        "curation",
+        "second-brain workflows"
+      ],
+      "plane": "knowledge-research",
+      "source_url": "https://github.com/egohygiene/mindgarden",
+      "visibility": "public"
+    },
+    {
+      "consumes": [],
+      "domains": [],
+      "excludes": [
+        "generic fleet reconciliation",
+        "canonical platform policy"
+      ],
+      "full_name": "egohygiene/reflector",
+      "lifecycle": "active",
+      "maturity": "active",
+      "name": "reflector",
+      "outputs": [
+        "research publications",
+        "synchronization evidence",
+        "CLI releases"
+      ],
+      "owns": [
+        "reflective synchronization research",
+        "recursive engineering CLI",
+        "research publication evidence"
+      ],
+      "plane": "knowledge-research",
+      "source_url": "https://github.com/egohygiene/reflector",
+      "visibility": "public"
+    },
+    {
+      "consumes": [],
+      "domains": [],
+      "excludes": [
+        "product UI implementation",
+        "raw asset archives"
+      ],
+      "full_name": "egohygiene/identity",
+      "lifecycle": "seed",
+      "maturity": "seed",
+      "name": "identity",
+      "outputs": [
+        "token packages",
+        "brand assets",
+        "metadata and voice packages"
+      ],
+      "owns": [
+        "brand systems",
+        "design tokens",
+        "voice",
+        "public metadata",
+        "generated creative assets"
+      ],
+      "plane": "identity-product-experience",
+      "source_url": "https://github.com/egohygiene/identity",
+      "visibility": "public"
+    },
+    {
+      "consumes": [
+        "identity packages",
+        "commerce provider API"
+      ],
+      "domains": [
+        "egohygiene.io/store"
+      ],
+      "excludes": [
+        "main website content",
+        "fulfillment",
+        "manufacturing",
+        "hosted checkout"
+      ],
+      "full_name": "egohygiene/store",
+      "lifecycle": "active",
+      "maturity": "active",
+      "name": "store",
+      "outputs": [
+        "storefront application",
+        "route and deployment contract"
+      ],
+      "owns": [
+        "provider-neutral storefront",
+        "commerce ports and adapters",
+        "store deployment"
+      ],
+      "plane": "identity-product-experience",
+      "source_url": "https://github.com/egohygiene/store",
+      "visibility": "public"
+    },
+    {
+      "consumes": [
+        "identity packages",
+        "store route and deployment contract"
+      ],
+      "domains": [
+        "egohygiene.io"
+      ],
+      "excludes": [
+        "store commerce logic",
+        "generic publishing engine"
+      ],
+      "full_name": "egohygiene/website",
+      "lifecycle": "transition",
+      "maturity": "active-rename-pending",
+      "name": "website",
+      "outputs": [
+        "public website",
+        "documentation site",
+        "shared web packages"
+      ],
+      "owns": [
+        "public website",
+        "documentation application",
+        "playground",
+        "shared web packages"
+      ],
+      "plane": "identity-product-experience",
+      "source_url": "https://github.com/egohygiene/website",
+      "target_name": "egohygiene.io",
+      "visibility": "public"
+    }
+  ],
+  "repository_count": 26,
+  "schema_version": "1.0.0"
+}

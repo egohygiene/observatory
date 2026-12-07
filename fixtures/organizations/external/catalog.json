@@ -1,0 +1,85 @@
+{
+  "architecture_release": "architecture-v0.1.0",
+  "canonical_repository": ".github",
+  "observed_at": "2026-08-21",
+  "organization": "example-consumer",
+  "planes": [
+    {
+      "id": "architecture-control",
+      "title": "Architecture and control"
+    },
+    {
+      "id": "developer-runtime",
+      "title": "Developer and runtime platform"
+    },
+    {
+      "id": "infrastructure-deployment",
+      "title": "Infrastructure and deployment"
+    },
+    {
+      "id": "content-publishing",
+      "title": "Content transformation and publishing"
+    },
+    {
+      "id": "knowledge-research",
+      "title": "Knowledge and research"
+    },
+    {
+      "id": "identity-product-experience",
+      "title": "Identity, product, and experience"
+    }
+  ],
+  "proposed_repositories": [],
+  "repositories": [
+    {
+      "consumes": [],
+      "domains": [],
+      "excludes": [
+        "reusable CI workflows",
+        "lint policy"
+      ],
+      "full_name": "example-consumer/.github",
+      "lifecycle": "incubating",
+      "maturity": "light-foundation",
+      "name": ".github",
+      "outputs": [
+        "organization-facing defaults"
+      ],
+      "owns": [
+        "organization profile",
+        "funding",
+        "public defaults",
+        "default community health"
+      ],
+      "plane": "architecture-control",
+      "source_url": "https://github.com/example-consumer/.github",
+      "visibility": "public"
+    },
+    {
+      "consumes": [],
+      "domains": [],
+      "excludes": [
+        "reusable CI workflows",
+        "lint policy"
+      ],
+      "full_name": "example-consumer/shared",
+      "lifecycle": "incubating",
+      "maturity": "light-foundation",
+      "name": "shared",
+      "outputs": [
+        "organization-facing defaults"
+      ],
+      "owns": [
+        "organization profile",
+        "funding",
+        "public defaults",
+        "default community health"
+      ],
+      "plane": "architecture-control",
+      "source_url": "https://github.com/example-consumer/shared",
+      "visibility": "public"
+    }
+  ],
+  "repository_count": 2,
+  "schema_version": "1.0.0"
+}

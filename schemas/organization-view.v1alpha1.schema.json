@@ -1,0 +1,313 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.egohygiene.io/observatory/organization-view.v1alpha1.schema.json",
+  "title": "Observatory organization-view proposed single-consumer source contract",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "subject",
+    "context",
+    "snapshot_id",
+    "view",
+    "state",
+    "data"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "egohygiene.observatory.organization-view/v1alpha1"
+    },
+    "subject": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*(?:[.-][a-z0-9]+)*$"
+    },
+    "context": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "consumer",
+        "profile",
+        "distribution",
+        "state_sha256",
+        "catalog",
+        "as_of",
+        "visibility",
+        "source_authorization"
+      ],
+      "properties": {
+        "consumer": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "kind",
+            "provider"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9]*(?:[.-][a-z0-9]+)*$"
+            },
+            "kind": {
+              "enum": [
+                "Organization",
+                "User"
+              ]
+            },
+            "provider": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "provider",
+                "login",
+                "kind"
+              ],
+              "properties": {
+                "provider": {
+                  "const": "github"
+                },
+                "login": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "kind": {
+                  "enum": [
+                    "Organization",
+                    "User"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "profile": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "version",
+            "sha256"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9]*(?:[.-][a-z0-9]+)*$"
+            },
+            "version": {
+              "type": "string",
+              "minLength": 1
+            },
+            "sha256": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            }
+          }
+        },
+        "distribution": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "version",
+            "sha256"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9]*(?:[.-][a-z0-9]+)*$"
+            },
+            "version": {
+              "type": "string",
+              "minLength": 1
+            },
+            "sha256": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            }
+          }
+        },
+        "state_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "catalog": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "artifact",
+            "schema_uri",
+            "admission",
+            "native_conformance"
+          ],
+          "properties": {
+            "artifact": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "type",
+                "uri",
+                "revision",
+                "sha256",
+                "visibility"
+              ],
+              "properties": {
+                "type": {
+                  "const": "catalog"
+                },
+                "uri": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "revision": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "sha256": {
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{64}$"
+                },
+                "visibility": {
+                  "enum": [
+                    "public",
+                    "private",
+                    "internal"
+                  ]
+                }
+              }
+            },
+            "schema_uri": {
+              "enum": [
+                "https://egohygiene.io/schemas/hygiene/repository-catalog.v1.schema.json",
+                "https://schemas.egohygiene.io/realm/consumer-workspace-catalog.v1.schema.json"
+              ]
+            },
+            "admission": {
+              "enum": [
+                "observatory-health-index-fields-only",
+                "realm-consumer-workspace-catalog-v1"
+              ]
+            },
+            "native_conformance": {
+              "const": "not-verified"
+            }
+          }
+        },
+        "health_catalog": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "sha256",
+            "visibility",
+            "schema_uri",
+            "uri",
+            "revision",
+            "admission",
+            "native_conformance"
+          ],
+          "properties": {
+            "sha256": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "visibility": {
+              "enum": [
+                "public",
+                "private",
+                "internal"
+              ]
+            },
+            "schema_uri": {
+              "const": "https://egohygiene.io/schemas/hygiene/repository-catalog.v1.schema.json"
+            },
+            "uri": {
+              "type": "string",
+              "format": "uri"
+            },
+            "revision": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{40}$"
+            },
+            "admission": {
+              "const": "observatory-health-index-fields-only"
+            },
+            "native_conformance": {
+              "const": "not-verified"
+            }
+          }
+        },
+        "as_of": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "Z$"
+        },
+        "visibility": {
+          "enum": [
+            "public",
+            "private",
+            "internal"
+          ]
+        },
+        "source_authorization": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "repositories",
+            "basis",
+            "publication_authorized"
+          ],
+          "properties": {
+            "repositories": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^[a-z0-9][a-z0-9.-]*/(?:\\.github|[a-z0-9][a-z0-9.-]*)$"
+              },
+              "uniqueItems": true,
+              "maxItems": 512
+            },
+            "basis": {
+              "const": "caller-declared"
+            },
+            "publication_authorized": {
+              "const": false
+            }
+          }
+        }
+      }
+    },
+    "snapshot_id": {
+      "type": "string",
+      "pattern": "^organization:[0-9a-f]{64}$"
+    },
+    "view": {
+      "enum": [
+        "roadmap",
+        "decisions",
+        "journey",
+        "now",
+        "dependencies",
+        "health",
+        "releases",
+        "work",
+        "search"
+      ]
+    },
+    "state": {
+      "enum": [
+        "available",
+        "partial",
+        "unavailable"
+      ]
+    },
+    "data": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object"
+        }
+      ]
+    }
+  }
+}
