@@ -1,0 +1,63 @@
+{
+  "scope": "Local real-source module replay; no provider workflow artifact, publication, strategy approval, fresh execution state or deployment inferred",
+  "functional_revision": "3ebd6e00d83e51356ad602dcaaa8f9c7f18b597b",
+  "module_schema": "egohygiene.observatory.organization-roadmap/v1",
+  "contract_version": "1.0.0-alpha.1",
+  "as_of": "2026-12-10T05:37:36Z",
+  "strategy_source": {
+    "path": "organization/roadmap.v1.json",
+    "repository": "egohygiene/hygiene",
+    "revision": "ff4abbb19da40e73aeb0a83a9b0b904ef6faabed",
+    "sha256": "52a57038a299dd7eb0aea530edf7485c3f0b778dfe7869e58cf865c9864bd72e",
+    "url": "https://github.com/egohygiene/hygiene/blob/ff4abbb19da40e73aeb0a83a9b0b904ef6faabed/organization/roadmap.v1.json"
+  },
+  "strategy_updated_at": "2026-11-14T22:20:25Z",
+  "strategy_contract_status": "proposed",
+  "strategy_approval": null,
+  "native_projection_sha256": "55938ebc617060379fbae7f9b96a5d20db251c8a5cab6029d3b7561b3624a9a1",
+  "native_repository": "egohygiene/.github",
+  "native_represented_commit": "5a3ffa4d16ce69d911b1df0eb4135779205fb8be",
+  "native_observed_at": "2026-12-10T05:09:53Z",
+  "native_original_manifest_date": "2026-09-25",
+  "module_file_sha256": "75d89c6cef90b074f4c235d2f0886573e57b8ccaf704d76cebfac96d52921833",
+  "module_digest": "8a6a7a8f6cee30a7cf9d8ba30651096cef67396bcaf60a9269a83664314ee16a",
+  "initiatives": 5,
+  "repository_nodes": 23,
+  "typed_relationships": 25,
+  "matched_source_bound_keys": [
+    "ORG-Q02",
+    "ORG-Q03",
+    "ORG-Q04"
+  ],
+  "matched_declaration_freshness": "stale",
+  "repository_only_keys": [
+    "ORG-Q01",
+    "ORG-Q05"
+  ],
+  "missing_snapshot_references": 18,
+  "provider_issue_collection": "uncollected",
+  "public_admission": {
+    "artifact_path": "catalog/public-repositories.json",
+    "artifact_sha256": "3d45e21d319328aa4b8b05698481d2e65403bcc585d471fe5d394fcc74566201",
+    "helper_sha256": "fd3bb2099f2b9040502f19a8e582e4c4100653bd6cf2ea640cc36338dcfc4273",
+    "observed_at": "2026-12-08T00:13:07Z",
+    "owner": "egohygiene/hygiene",
+    "revision": "eaee94c059e286530e739fe82a9498afd0a4bf00",
+    "schema": "egohygiene.relay.public-catalog-admission/v1",
+    "schema_sha256": "eeb88b6a99de987500b946bd71c987e1fb7d0bd7350f466885c11ac7603c96d8",
+    "selected_sha256": "4e7850baa5c0f5b625dbd7b75de4e2166583dd0bbd99d1e85f54b4d20fc9ff27"
+  },
+  "native_qualification_sha256": "bf2fc9245e4a1641eaedc1609189c1bc6818a29bed68d687fabfdb4050a51bae",
+  "validated_functional_revision": "5d8e8a2f47daa29e63c154f78931254f3b07692b",
+  "validated_at": "2026-12-10T06:02:03Z",
+  "original_model_bytes_preserved": true,
+  "frozen_replay_bytes_equal": true,
+  "saved_native_validation": "passed",
+  "closed_schema_validation": "passed",
+  "all_seven_queries": "passed",
+  "controlled_input_comparison": "passed; supplied native snapshot changes no strategic declaration or canonical relationship",
+  "format_negative_controls": [
+    "invalid-date-time",
+    "invalid-uri"
+  ]
+}

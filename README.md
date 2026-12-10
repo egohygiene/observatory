@@ -55,6 +55,16 @@ partial, checked and empty, checked with records, failed, or explicitly not appl
 [Migration and renderer guidance](docs/collection-coverage-migration.md) explains the
 exact alpha.2 boundary and legacy-input behavior.
 
+## Organization roadmap module alpha
+
+The [organization roadmap read model](docs/organization-roadmap-read-model.md)
+composes Hygiene's proposed organization initiatives with exact repository
+roadmap observations through a separate versioned module. It preserves missing
+bindings, stale intent, null human review and source-backed delivery references;
+it does not select focus or update strategy. `observatory-roadmap` builds,
+validates, queries and compares this module offline. Existing Core/fleet shapes,
+nine coverage domains and older admission defaults remain unchanged.
+
 ## Quick start
 
 ```bash
