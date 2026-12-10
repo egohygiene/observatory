@@ -536,8 +536,17 @@
           ],
           "properties": {
             "value": {
-              "type": "string",
-              "minLength": 1
+              "enum": [
+                "active",
+                "blocked",
+                "cancelled",
+                "complete",
+                "deferred",
+                "planned",
+                "ready",
+                "unknown",
+                "waiting"
+              ]
             },
             "assertion": {
               "const": "inferred"

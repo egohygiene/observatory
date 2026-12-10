@@ -225,6 +225,18 @@ class OrganizationRoadmapTests(unittest.TestCase):
         for value in mutations:
             with self.assertRaises(ContractError): validate_organization_roadmap(reseal(value))
 
+    def test_resealed_nested_readiness_and_direction_fail_closed(self):
+        for wrong in [123, "", None, [], {}, "unsupported"]:
+            changed = deepcopy(self.matched)
+            node = next(item for item in changed["repository_nodes"] if item["key"] == "REL-RM-003")
+            node["observation"]["step"]["readiness"]["value"] = wrong
+            with self.assertRaises(ContractError): validate_organization_roadmap(reseal(changed))
+        for wrong in ["unsupported", "undirected", 123, None]:
+            changed = deepcopy(self.matched)
+            node = next(item for item in changed["repository_nodes"] if item["key"] == "REL-RM-003")
+            node["observation"]["evidence"]["relationships"][0]["direction"] = wrong
+            with self.assertRaises(ContractError): validate_organization_roadmap(reseal(changed))
+
     def test_before_after_is_structural_and_does_not_reprioritize(self):
         after_doc = deepcopy(self.strategy); after_doc["initiatives"][0]["title"] += " with provenance"
         after = build(after_doc, [self.relay]); result = compare_organization_roadmaps(self.matched, after)

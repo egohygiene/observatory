@@ -517,8 +517,11 @@ def validate_organization_roadmap(value, *, admission_root=DEFAULT_ROOT):
                         and observation["step"]["entity"]["kind"] == "roadmap_step")
                     readiness = observation["step"]["readiness"]
                     shared.closed(readiness, {"value", "assertion", "confidence", "reasons"})
-                    require(readiness["assertion"] == readiness["confidence"] == "inferred"
+                    require(isinstance(readiness["value"], str)
+                        and readiness["value"] in ri_native.ENTITY_STATES["roadmap_step"] | {"unknown", "waiting"}
+                        and readiness["assertion"] == readiness["confidence"] == "inferred"
                         and isinstance(readiness["reasons"], list) and all(isinstance(reason, str) for reason in readiness["reasons"]))
+                    for reason in readiness["reasons"]: shared.text(reason, 4096)
                     criteria = observation["step"]["exit_criteria"]
                     require(isinstance(criteria, list))
                     for criterion in criteria:
@@ -543,7 +546,7 @@ def validate_organization_roadmap(value, *, admission_root=DEFAULT_ROOT):
                     edge_ids = []
                     for edge in evidence["relationships"]:
                         shared.closed(edge, {"id", "type", "source", "target", "direction", "assertion", "freshness", "provenance", "extensions"})
-                        require(edge["type"] in EVIDENCE_RELATIONS and edge["source"] in set(entity_ids) | {node["id"]}
+                        require(edge["direction"] == "directed" and edge["type"] in EVIDENCE_RELATIONS and edge["source"] in set(entity_ids) | {node["id"]}
                             and edge["target"] in set(entity_ids) | {node["id"]}
                             and edge["assertion"] in {"authoritative", "inferred", "unknown"}
                             and edge["freshness"] in {"current", "stale", "unknown", "not_applicable"}
