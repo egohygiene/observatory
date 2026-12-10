@@ -237,6 +237,22 @@ class OrganizationRoadmapTests(unittest.TestCase):
             node["observation"]["evidence"]["relationships"][0]["direction"] = wrong
             with self.assertRaises(ContractError): validate_organization_roadmap(reseal(changed))
 
+    def test_resealed_reason_kind_and_snapshot_identity_fail_closed(self):
+        changed = deepcopy(self.matched)
+        node = next(item for item in changed["repository_nodes"] if item["key"] == "REL-RM-003")
+        node["observation"]["step"]["readiness"]["reasons"] = [""]
+        with self.assertRaises(ContractError): validate_organization_roadmap(reseal(changed))
+        changed = deepcopy(self.matched)
+        node = next(item for item in changed["repository_nodes"] if item["key"] == "REL-RM-003")
+        node["observation"]["evidence"]["entities"][0]["kind"] = "unsupported_kind"
+        with self.assertRaises(ContractError): validate_organization_roadmap(reseal(changed))
+        for wrong in [123, ""]:
+            changed = deepcopy(self.matched)
+            changed["repository_snapshots"][0]["snapshot_id"] = wrong
+            for node in changed["repository_nodes"]:
+                if node["observation"] is not None: node["observation"]["snapshot_id"] = wrong
+            with self.assertRaises(ContractError): validate_organization_roadmap(reseal(changed))
+
     def test_before_after_is_structural_and_does_not_reprioritize(self):
         after_doc = deepcopy(self.strategy); after_doc["initiatives"][0]["title"] += " with provenance"
         after = build(after_doc, [self.relay]); result = compare_organization_roadmaps(self.matched, after)
@@ -294,6 +310,15 @@ class OrganizationRoadmapTests(unittest.TestCase):
         self.assertFalse(validator.is_valid(changed))
         changed = deepcopy(self.matched); changed["repository_nodes"][0]["leak"] = "hidden"
         self.assertFalse(validator.is_valid(changed))
+        nested = []
+        changed = deepcopy(self.matched); node = next(item for item in changed["repository_nodes"] if item["key"] == "REL-RM-003"); node["observation"]["step"]["readiness"]["value"] = 123; nested.append(changed)
+        changed = deepcopy(self.matched); node = next(item for item in changed["repository_nodes"] if item["key"] == "REL-RM-003"); node["observation"]["step"]["readiness"]["reasons"] = [""]; nested.append(changed)
+        changed = deepcopy(self.matched); node = next(item for item in changed["repository_nodes"] if item["key"] == "REL-RM-003"); node["observation"]["evidence"]["relationships"][0]["direction"] = "unsupported"; nested.append(changed)
+        changed = deepcopy(self.matched); node = next(item for item in changed["repository_nodes"] if item["key"] == "REL-RM-003"); node["observation"]["evidence"]["entities"][0]["kind"] = "unsupported_kind"; nested.append(changed)
+        changed = deepcopy(self.matched); changed["repository_snapshots"][0]["snapshot_id"] = 123; nested.append(changed)
+        for changed in nested:
+            self.assertFalse(validator.is_valid(changed))
+            with self.assertRaises(ContractError): validate_organization_roadmap(reseal(changed))
 
 
 if __name__ == "__main__":

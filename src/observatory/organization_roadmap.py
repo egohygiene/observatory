@@ -408,12 +408,14 @@ def build_organization_roadmap(strategy, *, source, repository_snapshots=(), as_
         raise ContractError("Organization roadmap input is incompatible") from None
 
 
-def _validate_reference(value, allowed):
+def _validate_reference(value, allowed, native):
     shared.closed(value, {"id", "kind", "repository", "key", "title", "canonical_url", "visibility", "state", "assertion", "confidence", "freshness"})
     require(value["repository"] in allowed and value["visibility"] == "public"
             and value["assertion"] in {"authoritative", "inferred", "unknown"} and value["confidence"] == value["assertion"]
             and value["freshness"] in {"current", "stale", "unknown", "not_applicable"})
     for field in ("id", "kind", "key", "state"): shared.text(value[field])
+    require(value["kind"] in native.ENTITY_KIND_TO_ID
+        and value["id"] == f"ri:{value['repository']}:{native.ENTITY_KIND_TO_ID[value['kind']]}:{value['key']}")
     if value["title"] is not None: shared.text(value["title"])
     shared.public_url(value["canonical_url"], allowed)
 
@@ -466,6 +468,8 @@ def validate_organization_roadmap(value, *, admission_root=DEFAULT_ROOT):
             shared.closed(item, {"repository", "represented_commit", "snapshot_id", "selection_digest", "digest_scope", "observed_at", "collection_coverage", "dependency_relationships", "dependency_sources"})
             require(item["repository"] in allowed and shared.base.SHA.fullmatch(item["represented_commit"])
                 and re.fullmatch(r"sha256:[a-f0-9]{64}", item["selection_digest"]) and item["digest_scope"] == "roadmap-and-evidence-only")
+            require(isinstance(item["snapshot_id"], str)
+                and item["snapshot_id"] == f"{item['repository']}@{item['represented_commit']}")
             require(shared.instant(item["observed_at"]) <= shared.instant(value["as_of"]))
             from .intelligence import COLLECTION_DOMAINS, _validate_collection_entry
             shared.closed(item["collection_coverage"], COLLECTION_DOMAINS)
@@ -476,7 +480,7 @@ def validate_organization_roadmap(value, *, admission_root=DEFAULT_ROOT):
             dependency_ids = []
             for edge in item["dependency_relationships"]:
                 shared.closed(edge, {"id", "type", "source", "target", "assertion", "confidence", "freshness", "provenance"})
-                _validate_reference(edge["source"], allowed); _validate_reference(edge["target"], allowed)
+                _validate_reference(edge["source"], allowed, ri_native); _validate_reference(edge["target"], allowed, ri_native)
                 require(edge["type"] in {"depends-on", "blocks"} and edge["assertion"] == edge["confidence"]
                     and edge["assertion"] in {"authoritative", "inferred", "unknown"}
                     and edge["freshness"] in {"current", "stale", "unknown", "not_applicable"}
@@ -510,7 +514,7 @@ def validate_organization_roadmap(value, *, admission_root=DEFAULT_ROOT):
                 _validate_sources(ri_native, observation["source_provenance"], descriptor["observed_at"], allowed)
                 if observation["step"] is not None:
                     shared.closed(observation["step"], STEP_FIELDS)
-                    _validate_reference(observation["step"]["entity"], allowed)
+                    _validate_reference(observation["step"]["entity"], allowed, ri_native)
                     require(observation["step"]["entity"]["id"] == node["id"]
                         and observation["step"]["entity"]["repository"] == node["repository"]
                         and observation["step"]["entity"]["key"] == node["key"]
@@ -533,12 +537,12 @@ def validate_organization_roadmap(value, *, admission_root=DEFAULT_ROOT):
                     for url in observation["step"]["issue_references"]: shared.public_url(url, allowed)
                     for field in ("dependencies", "blocked_by", "tracked_by", "informed_by", "evidence", "verified_by"):
                         require(isinstance(observation["step"][field], list))
-                        for item in observation["step"][field]: _validate_reference(item, allowed)
+                        for item in observation["step"][field]: _validate_reference(item, allowed, ri_native)
                     evidence = observation["evidence"]
                     shared.closed(evidence, {"scope", "maximum_hops", "truncated", "entities", "relationships", "sources"})
                     require(evidence["scope"] == "selected-source-graph-neighborhood" and evidence["maximum_hops"] == 4 and type(evidence["truncated"]) is bool)
                     require(len(evidence["entities"]) <= 127 and len(evidence["relationships"]) <= 256)
-                    for item in evidence["entities"]: _validate_reference(item, allowed)
+                    for item in evidence["entities"]: _validate_reference(item, allowed, ri_native)
                     entity_ids = [item["id"] for item in evidence["entities"]]
                     require(entity_ids == sorted(set(entity_ids)))
                     _validate_sources(ri_native, evidence["sources"], descriptor["observed_at"], allowed)
