@@ -1,0 +1,172 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://egohygiene.io/schemas/observatory/organization-roadmap-view.v1.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "contract_version",
+    "visibility",
+    "view",
+    "snapshot_id",
+    "snapshot_digest",
+    "as_of",
+    "strategy_source",
+    "data"
+  ],
+  "properties": {
+    "schema": {
+      "const": "egohygiene.observatory.organization-roadmap-view/v1"
+    },
+    "contract_version": {
+      "const": "1.0.0-alpha.1"
+    },
+    "visibility": {
+      "const": "public"
+    },
+    "view": {
+      "enum": [
+        "horizons",
+        "states",
+        "repositories",
+        "dependencies",
+        "human_review",
+        "drift",
+        "evidence"
+      ]
+    },
+    "snapshot_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "snapshot_digest": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "as_of": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "Z$"
+    },
+    "strategy_source": {
+      "$ref": "https://egohygiene.io/schemas/observatory/organization-roadmap.v1.schema.json#/$defs/sourceReference"
+    },
+    "data": {
+      "type": "object"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "view": {
+            "const": "horizons"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "data": {
+            "$ref": "https://egohygiene.io/schemas/observatory/organization-roadmap.v1.schema.json#/$defs/views/properties/horizons"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "view": {
+            "const": "states"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "data": {
+            "$ref": "https://egohygiene.io/schemas/observatory/organization-roadmap.v1.schema.json#/$defs/views/properties/states"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "view": {
+            "const": "repositories"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "data": {
+            "$ref": "https://egohygiene.io/schemas/observatory/organization-roadmap.v1.schema.json#/$defs/views/properties/repositories"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "view": {
+            "const": "dependencies"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "data": {
+            "$ref": "https://egohygiene.io/schemas/observatory/organization-roadmap.v1.schema.json#/$defs/views/properties/dependencies"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "view": {
+            "const": "human_review"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "data": {
+            "$ref": "https://egohygiene.io/schemas/observatory/organization-roadmap.v1.schema.json#/$defs/views/properties/human_review"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "view": {
+            "const": "drift"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "data": {
+            "$ref": "https://egohygiene.io/schemas/observatory/organization-roadmap.v1.schema.json#/$defs/views/properties/drift"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "view": {
+            "const": "evidence"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "data": {
+            "$ref": "https://egohygiene.io/schemas/observatory/organization-roadmap.v1.schema.json#/$defs/views/properties/evidence"
+          }
+        }
+      }
+    }
+  ]
+}
