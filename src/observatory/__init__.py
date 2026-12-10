@@ -74,3 +74,11 @@ __all__.append("build_continuity_view")
 
 from .diagnoses import build_diagnosis_view, attach_to_snapshot as attach_diagnosis_view
 __all__.extend(["build_diagnosis_view", "attach_diagnosis_view"])
+
+# Optional organization strategy composition; existing Core/fleet views stay unchanged.
+from .organization_roadmap import (
+    build_organization_roadmap, compare_organization_roadmaps,
+    query_organization_roadmap, validate_organization_roadmap,
+)
+__all__.extend(["build_organization_roadmap", "compare_organization_roadmaps",
+                "query_organization_roadmap", "validate_organization_roadmap"])
