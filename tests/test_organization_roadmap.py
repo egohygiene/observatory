@@ -16,7 +16,7 @@ from observatory.intelligence import ContractError, build_repository_snapshot, j
 from observatory import public_reviews as shared
 from observatory.organization_roadmap import (
     NAMESPACE, SCHEMA, VERSION, build_organization_roadmap, compare_organization_roadmaps,
-    owner, public_catalog, query_organization_roadmap, validate_organization_roadmap,
+    owner, public_catalog, query_organization_roadmap, validate_organization_roadmap, VIEW_NAMES,
 )
 from observatory.organization_roadmap_cli import main
 
@@ -296,12 +296,15 @@ class OrganizationRoadmapTests(unittest.TestCase):
         registry = Registry().with_resources(resources)
         checker = FormatChecker()
         values = [("organization-roadmap", self.matched), ("organization-roadmap", build(self.canonical)),
-            ("organization-roadmap-view", query_organization_roadmap(self.matched, "horizons")),
+            *(("organization-roadmap-view", query_organization_roadmap(self.matched, view)) for view in VIEW_NAMES),
             ("organization-roadmap-compare", compare_organization_roadmaps(self.matched, self.matched))]
         for name, value in values:
             schema = json.loads((ROOT / f"schemas/{name}.v1.schema.json").read_bytes())
             Draft202012Validator.check_schema(schema)
             Draft202012Validator(schema, registry=registry, format_checker=checker).validate(value)
+            if name == "organization-roadmap-view":
+                wrong = deepcopy(value); wrong["data"] = {} if isinstance(value["data"], list) else []
+                self.assertFalse(Draft202012Validator(schema, registry=registry, format_checker=checker).is_valid(wrong))
         schema = json.loads((ROOT / "schemas/organization-roadmap.v1.schema.json").read_bytes())
         validator = Draft202012Validator(schema, registry=registry, format_checker=checker)
         changed = deepcopy(self.matched); changed["as_of"] = "2026-99-99T05:20:00Z"

@@ -52,7 +52,10 @@
       "$ref": "https://egohygiene.io/schemas/observatory/organization-roadmap.v1.schema.json#/$defs/sourceReference"
     },
     "data": {
-      "type": "object"
+      "type": [
+        "object",
+        "array"
+      ]
     }
   },
   "allOf": [
