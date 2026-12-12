@@ -1,0 +1,2301 @@
+{
+  "admission": {
+    "artifact_path": "catalog/public-repositories.json",
+    "artifact_sha256": "3d45e21d319328aa4b8b05698481d2e65403bcc585d471fe5d394fcc74566201",
+    "helper_sha256": "fd3bb2099f2b9040502f19a8e582e4c4100653bd6cf2ea640cc36338dcfc4273",
+    "observed_at": "2026-12-08T00:13:07Z",
+    "owner": "egohygiene/hygiene",
+    "revision": "eaee94c059e286530e739fe82a9498afd0a4bf00",
+    "schema": "egohygiene.relay.public-catalog-admission/v1",
+    "schema_sha256": "eeb88b6a99de987500b946bd71c987e1fb7d0bd7350f466885c11ac7603c96d8",
+    "selected_sha256": "4e7850baa5c0f5b625dbd7b75de4e2166583dd0bbd99d1e85f54b4d20fc9ff27"
+  },
+  "as_of": "2026-12-10T05:37:36Z",
+  "contract_version": "1.0.0-alpha.1",
+  "digest": "8a6a7a8f6cee30a7cf9d8ba30651096cef67396bcaf60a9269a83664314ee16a",
+  "initiatives": [
+    {
+      "entity": {
+        "assertion": "inferred",
+        "canonical_url": "https://github.com/egohygiene/hygiene/blob/ff4abbb19da40e73aeb0a83a9b0b904ef6faabed/organization/roadmap.v1.json",
+        "confidence": "inferred",
+        "freshness": "current",
+        "id": "ri:egohygiene/hygiene:roadmap-step:ORG-I001",
+        "key": "ORG-I001",
+        "kind": "roadmap_step",
+        "repository": "egohygiene/hygiene",
+        "state": "planned",
+        "title": "Make foundations and evidence trustworthy",
+        "visibility": "public"
+      },
+      "extensions": {
+        "egohygiene.organization-roadmap": {
+          "assertion": "inferred",
+          "depends_on": [],
+          "freshness": "current",
+          "horizon": "now",
+          "id": "ORG-I001",
+          "links": [
+            {
+              "source": "source:adr-policy",
+              "type": "informs"
+            }
+          ],
+          "outcome": "Converge canonical ownership, authoring contracts and provenance so source, policy approval and operational acceptance remain distinguishable.",
+          "owner": "egohygiene/hygiene",
+          "provenance": [
+            "source:roadmap-contract"
+          ],
+          "repository_nodes": [
+            {
+              "applicability": "active",
+              "key": "HYG-Q03",
+              "provenance": [
+                "source:hygiene"
+              ],
+              "repository": "egohygiene/hygiene",
+              "visibility": "public"
+            },
+            {
+              "applicability": "active",
+              "key": "AET-Q07",
+              "provenance": [
+                "source:aether"
+              ],
+              "repository": "egohygiene/aether",
+              "visibility": "public"
+            },
+            {
+              "applicability": "active",
+              "key": "EMP-Q02",
+              "provenance": [
+                "source:empathy"
+              ],
+              "repository": "egohygiene/empathy",
+              "visibility": "public"
+            },
+            {
+              "applicability": "active",
+              "key": "EMP-Q03",
+              "provenance": [
+                "source:empathy"
+              ],
+              "repository": "egohygiene/empathy",
+              "visibility": "public"
+            },
+            {
+              "applicability": "active",
+              "key": "ORG-Q02",
+              "provenance": [
+                "source:org-defaults"
+              ],
+              "repository": "egohygiene/.github",
+              "visibility": "public"
+            },
+            {
+              "applicability": "active",
+              "key": "ORG-Q03",
+              "provenance": [
+                "source:org-defaults"
+              ],
+              "repository": "egohygiene/.github",
+              "visibility": "public"
+            }
+          ],
+          "review": null,
+          "state": "proposed",
+          "superseded_by": [],
+          "supersedes": [],
+          "title": "Make foundations and evidence trustworthy",
+          "visibility": "public"
+        }
+      },
+      "id": "ORG-I001",
+      "repository_node_ids": [
+        "ri:egohygiene/.github:roadmap-step:ORG-Q02",
+        "ri:egohygiene/.github:roadmap-step:ORG-Q03",
+        "ri:egohygiene/aether:roadmap-step:AET-Q07",
+        "ri:egohygiene/empathy:roadmap-step:EMP-Q02",
+        "ri:egohygiene/empathy:roadmap-step:EMP-Q03",
+        "ri:egohygiene/hygiene:roadmap-step:HYG-Q03"
+      ]
+    },
+    {
+      "entity": {
+        "assertion": "inferred",
+        "canonical_url": "https://github.com/egohygiene/hygiene/blob/ff4abbb19da40e73aeb0a83a9b0b904ef6faabed/organization/roadmap.v1.json",
+        "confidence": "inferred",
+        "freshness": "current",
+        "id": "ri:egohygiene/hygiene:roadmap-step:ORG-I002",
+        "key": "ORG-I002",
+        "kind": "roadmap_step",
+        "repository": "egohygiene/hygiene",
+        "state": "blocked",
+        "title": "Prove independently consumable delivery",
+        "visibility": "public"
+      },
+      "extensions": {
+        "egohygiene.organization-roadmap": {
+          "assertion": "inferred",
+          "depends_on": [
+            "ORG-I001"
+          ],
+          "freshness": "current",
+          "horizon": "next",
+          "id": "ORG-I002",
+          "links": [
+            {
+              "source": "source:adr-policy",
+              "type": "informs"
+            }
+          ],
+          "outcome": "Qualify immutable artifacts and clean consumer installation before treating release configuration or source preparation as delivered platform capability.",
+          "owner": "egohygiene/aether",
+          "provenance": [
+            "source:roadmap-contract"
+          ],
+          "repository_nodes": [
+            {
+              "applicability": "active",
+              "key": "AET-Q02",
+              "provenance": [
+                "source:aether"
+              ],
+              "repository": "egohygiene/aether",
+              "visibility": "public"
+            },
+            {
+              "applicability": "active",
+              "key": "AET-Q04",
+              "provenance": [
+                "source:aether"
+              ],
+              "repository": "egohygiene/aether",
+              "visibility": "public"
+            },
+            {
+              "applicability": "active",
+              "key": "AET-Q05",
+              "provenance": [
+                "source:aether"
+              ],
+              "repository": "egohygiene/aether",
+              "visibility": "public"
+            },
+            {
+              "applicability": "active",
+              "key": "EMP-Q05",
+              "provenance": [
+                "source:empathy"
+              ],
+              "repository": "egohygiene/empathy",
+              "visibility": "public"
+            },
+            {
+              "applicability": "active",
+              "key": "HOL-Q05",
+              "provenance": [
+                "source:holon"
+              ],
+              "repository": "egohygiene/holon",
+              "visibility": "public"
+            }
+          ],
+          "review": null,
+          "state": "blocked",
+          "superseded_by": [],
+          "supersedes": [],
+          "title": "Prove independently consumable delivery",
+          "visibility": "public"
+        }
+      },
+      "id": "ORG-I002",
+      "repository_node_ids": [
+        "ri:egohygiene/aether:roadmap-step:AET-Q02",
+        "ri:egohygiene/aether:roadmap-step:AET-Q04",
+        "ri:egohygiene/aether:roadmap-step:AET-Q05",
+        "ri:egohygiene/empathy:roadmap-step:EMP-Q05",
+        "ri:egohygiene/holon:roadmap-step:HOL-Q05"
+      ]
+    },
+    {
+      "entity": {
+        "assertion": "inferred",
+        "canonical_url": "https://github.com/egohygiene/hygiene/blob/ff4abbb19da40e73aeb0a83a9b0b904ef6faabed/organization/roadmap.v1.json",
+        "confidence": "inferred",
+        "freshness": "current",
+        "id": "ri:egohygiene/hygiene:roadmap-step:ORG-I003",
+        "key": "ORG-I003",
+        "kind": "roadmap_step",
+        "repository": "egohygiene/hygiene",
+        "state": "planned",
+        "title": "Compose a source-backed organization control plane",
+        "visibility": "public"
+      },
+      "extensions": {
+        "egohygiene.organization-roadmap": {
+          "assertion": "inferred",
+          "depends_on": [
+            "ORG-I001"
+          ],
+          "freshness": "current",
+          "horizon": "next",
+          "id": "ORG-I003",
+          "links": [
+            {
+              "source": "source:adr-policy",
+              "type": "informs"
+            }
+          ],
+          "outcome": "Connect repository-owned strategy and operational evidence to public Intelligence through owner contracts while preserving unknown, stale and restricted state.",
+          "owner": "egohygiene/.github",
+          "provenance": [
+            "source:roadmap-contract"
+          ],
+          "repository_nodes": [
+            {
+              "applicability": "active",
+              "key": "HYG-Q04",
+              "provenance": [
+                "source:hygiene"
+              ],
+              "repository": "egohygiene/hygiene",
+              "visibility": "public"
+            },
+            {
+              "applicability": "active",
+              "key": "HYG-Q06",
+              "provenance": [
+                "source:hygiene"
+              ],
+              "repository": "egohygiene/hygiene",
+              "visibility": "public"
+            },
+            {
+              "applicability": "active",
+              "key": "ORG-Q04",
+              "provenance": [
+                "source:org-defaults"
+              ],
+              "repository": "egohygiene/.github",
+              "visibility": "public"
+            },
+            {
+              "applicability": "active",
+              "key": "HOL-Q06",
+              "provenance": [
+                "source:holon"
+              ],
+              "repository": "egohygiene/holon",
+              "visibility": "public"
+            }
+          ],
+          "review": null,
+          "state": "proposed",
+          "superseded_by": [],
+          "supersedes": [],
+          "title": "Compose a source-backed organization control plane",
+          "visibility": "public"
+        }
+      },
+      "id": "ORG-I003",
+      "repository_node_ids": [
+        "ri:egohygiene/.github:roadmap-step:ORG-Q04",
+        "ri:egohygiene/holon:roadmap-step:HOL-Q06",
+        "ri:egohygiene/hygiene:roadmap-step:HYG-Q04",
+        "ri:egohygiene/hygiene:roadmap-step:HYG-Q06"
+      ]
+    },
+    {
+      "entity": {
+        "assertion": "inferred",
+        "canonical_url": "https://github.com/egohygiene/hygiene/blob/ff4abbb19da40e73aeb0a83a9b0b904ef6faabed/organization/roadmap.v1.json",
+        "confidence": "inferred",
+        "freshness": "current",
+        "id": "ri:egohygiene/hygiene:roadmap-step:ORG-I004",
+        "key": "ORG-I004",
+        "kind": "roadmap_step",
+        "repository": "egohygiene/hygiene",
+        "state": "planned",
+        "title": "Make organization foundations reusable",
+        "visibility": "public"
+      },
+      "extensions": {
+        "egohygiene.organization-roadmap": {
+          "assertion": "inferred",
+          "depends_on": [
+            "ORG-I002",
+            "ORG-I003"
+          ],
+          "freshness": "current",
+          "horizon": "later",
+          "id": "ORG-I004",
+          "links": [
+            {
+              "source": "source:adr-policy",
+              "type": "informs"
+            }
+          ],
+          "outcome": "Create new repositories and evolve existing fleets from qualified versioned blueprints, then prove portability through a second organization consumer.",
+          "owner": "egohygiene/holon",
+          "provenance": [
+            "source:roadmap-contract"
+          ],
+          "repository_nodes": [
+            {
+              "applicability": "active",
+              "key": "HOL-Q04",
+              "provenance": [
+                "source:holon"
+              ],
+              "repository": "egohygiene/holon",
+              "visibility": "public"
+            },
+            {
+              "applicability": "active",
+              "key": "HOL-Q08",
+              "provenance": [
+                "source:holon"
+              ],
+              "repository": "egohygiene/holon",
+              "visibility": "public"
+            },
+            {
+              "applicability": "active",
+              "key": "HOL-Q09",
+              "provenance": [
+                "source:holon"
+              ],
+              "repository": "egohygiene/holon",
+              "visibility": "public"
+            },
+            {
+              "applicability": "active",
+              "key": "HOL-Q10",
+              "provenance": [
+                "source:holon"
+              ],
+              "repository": "egohygiene/holon",
+              "visibility": "public"
+            },
+            {
+              "applicability": "active",
+              "key": "HYG-Q05",
+              "provenance": [
+                "source:hygiene"
+              ],
+              "repository": "egohygiene/hygiene",
+              "visibility": "public"
+            },
+            {
+              "applicability": "active",
+              "key": "EMP-Q04",
+              "provenance": [
+                "source:empathy"
+              ],
+              "repository": "egohygiene/empathy",
+              "visibility": "public"
+            }
+          ],
+          "review": null,
+          "state": "proposed",
+          "superseded_by": [],
+          "supersedes": [],
+          "title": "Make organization foundations reusable",
+          "visibility": "public"
+        }
+      },
+      "id": "ORG-I004",
+      "repository_node_ids": [
+        "ri:egohygiene/empathy:roadmap-step:EMP-Q04",
+        "ri:egohygiene/holon:roadmap-step:HOL-Q04",
+        "ri:egohygiene/holon:roadmap-step:HOL-Q08",
+        "ri:egohygiene/holon:roadmap-step:HOL-Q09",
+        "ri:egohygiene/holon:roadmap-step:HOL-Q10",
+        "ri:egohygiene/hygiene:roadmap-step:HYG-Q05"
+      ]
+    },
+    {
+      "entity": {
+        "assertion": "inferred",
+        "canonical_url": "https://github.com/egohygiene/hygiene/blob/ff4abbb19da40e73aeb0a83a9b0b904ef6faabed/organization/roadmap.v1.json",
+        "confidence": "inferred",
+        "freshness": "current",
+        "id": "ri:egohygiene/hygiene:roadmap-step:ORG-I005",
+        "key": "ORG-I005",
+        "kind": "roadmap_step",
+        "repository": "egohygiene/hygiene",
+        "state": "unknown",
+        "title": "Keep research and optional capabilities bounded",
+        "visibility": "public"
+      },
+      "extensions": {
+        "egohygiene.organization-roadmap": {
+          "assertion": "inferred",
+          "depends_on": [],
+          "freshness": "current",
+          "horizon": "maybe",
+          "id": "ORG-I005",
+          "links": [
+            {
+              "source": "source:adr-policy",
+              "type": "informs"
+            }
+          ],
+          "outcome": "Evaluate alternative frameworks, local AI, confidentiality and agent-ready web capabilities only through explicit hypotheses, evidence and exit criteria.",
+          "owner": "egohygiene/hygiene",
+          "provenance": [
+            "source:roadmap-contract"
+          ],
+          "repository_nodes": [],
+          "review": null,
+          "state": "optional",
+          "superseded_by": [],
+          "supersedes": [],
+          "title": "Keep research and optional capabilities bounded",
+          "visibility": "public"
+        }
+      },
+      "id": "ORG-I005",
+      "repository_node_ids": []
+    }
+  ],
+  "owner_contract": {
+    "approval": null,
+    "contract_version": "1.0.0-alpha.1",
+    "lock_sha256": "5abaf7d81d5922a0637803d9a489f972db5d160721b3cf977de57308fdbcbc91",
+    "owner": "egohygiene/hygiene",
+    "revision": "d51043f1e4d2ddc22ef4534bd0d65c0053afcbda",
+    "schema": "egohygiene.organization-roadmap/v1",
+    "status": "proposed"
+  },
+  "relationships": [
+    {
+      "assertion": "inferred",
+      "confidence": "inferred",
+      "direction": "directed",
+      "extensions": {
+        "egohygiene/organization-roadmap": {
+          "basis": "source-declared-strategy"
+        }
+      },
+      "freshness": "current",
+      "id": "relationship:organization-depends-on-1f7c9fa1db3a36eefe445c26b2fb93a00910739f300302bd728c4688609e58fb",
+      "provenance": [
+        "source:roadmap-contract"
+      ],
+      "source": "ri:egohygiene/hygiene:roadmap-step:ORG-I003",
+      "target": "ri:egohygiene/hygiene:roadmap-step:ORG-I001",
+      "type": "depends-on"
+    },
+    {
+      "assertion": "inferred",
+      "confidence": "inferred",
+      "direction": "directed",
+      "extensions": {
+        "egohygiene/organization-roadmap": {
+          "basis": "source-declared-strategy"
+        }
+      },
+      "freshness": "current",
+      "id": "relationship:organization-depends-on-85c967175f429ff89d7d381ba3909570124c72ecfc13e65c3d2ecb31717b01b5",
+      "provenance": [
+        "source:roadmap-contract"
+      ],
+      "source": "ri:egohygiene/hygiene:roadmap-step:ORG-I004",
+      "target": "ri:egohygiene/hygiene:roadmap-step:ORG-I002",
+      "type": "depends-on"
+    },
+    {
+      "assertion": "inferred",
+      "confidence": "inferred",
+      "direction": "directed",
+      "extensions": {
+        "egohygiene/organization-roadmap": {
+          "basis": "source-declared-strategy"
+        }
+      },
+      "freshness": "current",
+      "id": "relationship:organization-depends-on-897e9844f200e4b86ee0baf80ac3f77563594191d491fa355ec55bb1b26f5c1e",
+      "provenance": [
+        "source:roadmap-contract"
+      ],
+      "source": "ri:egohygiene/hygiene:roadmap-step:ORG-I004",
+      "target": "ri:egohygiene/hygiene:roadmap-step:ORG-I003",
+      "type": "depends-on"
+    },
+    {
+      "assertion": "inferred",
+      "confidence": "inferred",
+      "direction": "directed",
+      "extensions": {
+        "egohygiene/organization-roadmap": {
+          "basis": "source-declared-strategy"
+        }
+      },
+      "freshness": "current",
+      "id": "relationship:organization-depends-on-d9322a625205f94928741a05edce3213c8f1e0ad77e954cbad9d3a4f86df5f8f",
+      "provenance": [
+        "source:roadmap-contract"
+      ],
+      "source": "ri:egohygiene/hygiene:roadmap-step:ORG-I002",
+      "target": "ri:egohygiene/hygiene:roadmap-step:ORG-I001",
+      "type": "depends-on"
+    },
+    {
+      "assertion": "inferred",
+      "confidence": "inferred",
+      "direction": "directed",
+      "extensions": {
+        "egohygiene/organization-roadmap": {
+          "applicability": "active",
+          "basis": "source-declared-membership"
+        }
+      },
+      "freshness": "current",
+      "id": "relationship:organization-implements-07cddff434ca38495d3a095937307cf3bb3fac0af17daf31fe4de42e9ced7c0f",
+      "provenance": [
+        "source:aether"
+      ],
+      "source": "ri:egohygiene/aether:roadmap-step:AET-Q07",
+      "target": "ri:egohygiene/hygiene:roadmap-step:ORG-I001",
+      "type": "implements"
+    },
+    {
+      "assertion": "inferred",
+      "confidence": "inferred",
+      "direction": "directed",
+      "extensions": {
+        "egohygiene/organization-roadmap": {
+          "applicability": "active",
+          "basis": "source-declared-membership"
+        }
+      },
+      "freshness": "current",
+      "id": "relationship:organization-implements-1aa6cb83a198f706f105ccacfb32db286025ef5740efb2a0b27c607a84151fa5",
+      "provenance": [
+        "source:empathy"
+      ],
+      "source": "ri:egohygiene/empathy:roadmap-step:EMP-Q05",
+      "target": "ri:egohygiene/hygiene:roadmap-step:ORG-I002",
+      "type": "implements"
+    },
+    {
+      "assertion": "inferred",
+      "confidence": "inferred",
+      "direction": "directed",
+      "extensions": {
+        "egohygiene/organization-roadmap": {
+          "applicability": "active",
+          "basis": "source-declared-membership"
+        }
+      },
+      "freshness": "current",
+      "id": "relationship:organization-implements-1e7b3202c30e096a03fe09ee737a03d394f45ed1603880e6e88a21c30c53fba5",
+      "provenance": [
+        "source:aether"
+      ],
+      "source": "ri:egohygiene/aether:roadmap-step:AET-Q05",
+      "target": "ri:egohygiene/hygiene:roadmap-step:ORG-I002",
+      "type": "implements"
+    },
+    {
+      "assertion": "inferred",
+      "confidence": "inferred",
+      "direction": "directed",
+      "extensions": {
+        "egohygiene/organization-roadmap": {
+          "applicability": "active",
+          "basis": "source-declared-membership"
+        }
+      },
+      "freshness": "current",
+      "id": "relationship:organization-implements-2019425634c35d0e93e7e6e3d361f491632640723e162fed9686d9f3b8505738",
+      "provenance": [
+        "source:holon"
+      ],
+      "source": "ri:egohygiene/holon:roadmap-step:HOL-Q05",
+      "target": "ri:egohygiene/hygiene:roadmap-step:ORG-I002",
+      "type": "implements"
+    },
+    {
+      "assertion": "inferred",
+      "confidence": "inferred",
+      "direction": "directed",
+      "extensions": {
+        "egohygiene/organization-roadmap": {
+          "applicability": "active",
+          "basis": "source-declared-membership"
+        }
+      },
+      "freshness": "current",
+      "id": "relationship:organization-implements-22a6045f92246f991484257890427e4fc21a03301699ffcfa9d56d8da894b7fd",
+      "provenance": [
+        "source:org-defaults"
+      ],
+      "source": "ri:egohygiene/.github:roadmap-step:ORG-Q02",
+      "target": "ri:egohygiene/hygiene:roadmap-step:ORG-I001",
+      "type": "implements"
+    },
+    {
+      "assertion": "inferred",
+      "confidence": "inferred",
+      "direction": "directed",
+      "extensions": {
+        "egohygiene/organization-roadmap": {
+          "applicability": "active",
+          "basis": "source-declared-membership"
+        }
+      },
+      "freshness": "current",
+      "id": "relationship:organization-implements-2dbf25fb49a7f4669dfa5396f9cb708af01839a417cb098db3cf781af013bb5a",
+      "provenance": [
+        "source:hygiene"
+      ],
+      "source": "ri:egohygiene/hygiene:roadmap-step:HYG-Q06",
+      "target": "ri:egohygiene/hygiene:roadmap-step:ORG-I003",
+      "type": "implements"
+    },
+    {
+      "assertion": "inferred",
+      "confidence": "inferred",
+      "direction": "directed",
+      "extensions": {
+        "egohygiene/organization-roadmap": {
+          "applicability": "active",
+          "basis": "source-declared-membership"
+        }
+      },
+      "freshness": "current",
+      "id": "relationship:organization-implements-31a8d4df5c9e90a41108562e08196ca108f1017e73b4912a13cd09fc822b1a12",
+      "provenance": [
+        "source:org-defaults"
+      ],
+      "source": "ri:egohygiene/.github:roadmap-step:ORG-Q04",
+      "target": "ri:egohygiene/hygiene:roadmap-step:ORG-I003",
+      "type": "implements"
+    },
+    {
+      "assertion": "inferred",
+      "confidence": "inferred",
+      "direction": "directed",
+      "extensions": {
+        "egohygiene/organization-roadmap": {
+          "applicability": "active",
+          "basis": "source-declared-membership"
+        }
+      },
+      "freshness": "current",
+      "id": "relationship:organization-implements-351dde79562c29d8933c910383aad62e1dab5de3689aae947f2f112c533bb726",
+      "provenance": [
+        "source:empathy"
+      ],
+      "source": "ri:egohygiene/empathy:roadmap-step:EMP-Q03",
+      "target": "ri:egohygiene/hygiene:roadmap-step:ORG-I001",
+      "type": "implements"
+    },
+    {
+      "assertion": "inferred",
+      "confidence": "inferred",
+      "direction": "directed",
+      "extensions": {
+        "egohygiene/organization-roadmap": {
+          "applicability": "active",
+          "basis": "source-declared-membership"
+        }
+      },
+      "freshness": "current",
+      "id": "relationship:organization-implements-43958c30605234f3500e0109fa79126db987d48f85959f36219716929b60eda0",
+      "provenance": [
+        "source:holon"
+      ],
+      "source": "ri:egohygiene/holon:roadmap-step:HOL-Q06",
+      "target": "ri:egohygiene/hygiene:roadmap-step:ORG-I003",
+      "type": "implements"
+    },
+    {
+      "assertion": "inferred",
+      "confidence": "inferred",
+      "direction": "directed",
+      "extensions": {
+        "egohygiene/organization-roadmap": {
+          "applicability": "active",
+          "basis": "source-declared-membership"
+        }
+      },
+      "freshness": "current",
+      "id": "relationship:organization-implements-7e8f31fd665655050a03b23fc04cf2e8ef50a8228f69fb891236abfd56ddefe0",
+      "provenance": [
+        "source:holon"
+      ],
+      "source": "ri:egohygiene/holon:roadmap-step:HOL-Q08",
+      "target": "ri:egohygiene/hygiene:roadmap-step:ORG-I004",
+      "type": "implements"
+    },
+    {
+      "assertion": "inferred",
+      "confidence": "inferred",
+      "direction": "directed",
+      "extensions": {
+        "egohygiene/organization-roadmap": {
+          "applicability": "active",
+          "basis": "source-declared-membership"
+        }
+      },
+      "freshness": "current",
+      "id": "relationship:organization-implements-80bf05c8b5a95c220be239101ba704ecb09d832e86a660561463fa58550f61cb",
+      "provenance": [
+        "source:holon"
+      ],
+      "source": "ri:egohygiene/holon:roadmap-step:HOL-Q09",
+      "target": "ri:egohygiene/hygiene:roadmap-step:ORG-I004",
+      "type": "implements"
+    },
+    {
+      "assertion": "inferred",
+      "confidence": "inferred",
+      "direction": "directed",
+      "extensions": {
+        "egohygiene/organization-roadmap": {
+          "applicability": "active",
+          "basis": "source-declared-membership"
+        }
+      },
+      "freshness": "current",
+      "id": "relationship:organization-implements-95cfd83d04ac36fdcb0417d34bae925fcd1749b4b9362db9160b2ffca8045cdf",
+      "provenance": [
+        "source:aether"
+      ],
+      "source": "ri:egohygiene/aether:roadmap-step:AET-Q04",
+      "target": "ri:egohygiene/hygiene:roadmap-step:ORG-I002",
+      "type": "implements"
+    },
+    {
+      "assertion": "inferred",
+      "confidence": "inferred",
+      "direction": "directed",
+      "extensions": {
+        "egohygiene/organization-roadmap": {
+          "applicability": "active",
+          "basis": "source-declared-membership"
+        }
+      },
+      "freshness": "current",
+      "id": "relationship:organization-implements-9acc0db38ea2fca8673e0176c38faf18fb227adf047e5e3a30a36138594f4dc7",
+      "provenance": [
+        "source:org-defaults"
+      ],
+      "source": "ri:egohygiene/.github:roadmap-step:ORG-Q03",
+      "target": "ri:egohygiene/hygiene:roadmap-step:ORG-I001",
+      "type": "implements"
+    },
+    {
+      "assertion": "inferred",
+      "confidence": "inferred",
+      "direction": "directed",
+      "extensions": {
+        "egohygiene/organization-roadmap": {
+          "applicability": "active",
+          "basis": "source-declared-membership"
+        }
+      },
+      "freshness": "current",
+      "id": "relationship:organization-implements-9dc93284e3a731c92da7a0aa8a796caa39b573e0845d1f267c67c6abf28cc68c",
+      "provenance": [
+        "source:holon"
+      ],
+      "source": "ri:egohygiene/holon:roadmap-step:HOL-Q04",
+      "target": "ri:egohygiene/hygiene:roadmap-step:ORG-I004",
+      "type": "implements"
+    },
+    {
+      "assertion": "inferred",
+      "confidence": "inferred",
+      "direction": "directed",
+      "extensions": {
+        "egohygiene/organization-roadmap": {
+          "applicability": "active",
+          "basis": "source-declared-membership"
+        }
+      },
+      "freshness": "current",
+      "id": "relationship:organization-implements-a5b32d524014cdfe58bd0cb120a6ec4996cc1cce3d096bd3ac57670d0b926ba0",
+      "provenance": [
+        "source:hygiene"
+      ],
+      "source": "ri:egohygiene/hygiene:roadmap-step:HYG-Q03",
+      "target": "ri:egohygiene/hygiene:roadmap-step:ORG-I001",
+      "type": "implements"
+    },
+    {
+      "assertion": "inferred",
+      "confidence": "inferred",
+      "direction": "directed",
+      "extensions": {
+        "egohygiene/organization-roadmap": {
+          "applicability": "active",
+          "basis": "source-declared-membership"
+        }
+      },
+      "freshness": "current",
+      "id": "relationship:organization-implements-b2ea93825cd88c26747dcb54cf4f28cf8991a5992dca25d1654b2c6fc8a8b7bc",
+      "provenance": [
+        "source:aether"
+      ],
+      "source": "ri:egohygiene/aether:roadmap-step:AET-Q02",
+      "target": "ri:egohygiene/hygiene:roadmap-step:ORG-I002",
+      "type": "implements"
+    },
+    {
+      "assertion": "inferred",
+      "confidence": "inferred",
+      "direction": "directed",
+      "extensions": {
+        "egohygiene/organization-roadmap": {
+          "applicability": "active",
+          "basis": "source-declared-membership"
+        }
+      },
+      "freshness": "current",
+      "id": "relationship:organization-implements-c685d66f19d6ef3f71f89aae7aa7c001f9eb9ec8ec8dcb3ef68d31b0c1b84e98",
+      "provenance": [
+        "source:empathy"
+      ],
+      "source": "ri:egohygiene/empathy:roadmap-step:EMP-Q04",
+      "target": "ri:egohygiene/hygiene:roadmap-step:ORG-I004",
+      "type": "implements"
+    },
+    {
+      "assertion": "inferred",
+      "confidence": "inferred",
+      "direction": "directed",
+      "extensions": {
+        "egohygiene/organization-roadmap": {
+          "applicability": "active",
+          "basis": "source-declared-membership"
+        }
+      },
+      "freshness": "current",
+      "id": "relationship:organization-implements-d1e6add5a6305e7e17d1615e3318f707606b999d4e709e141db175c8dc592628",
+      "provenance": [
+        "source:hygiene"
+      ],
+      "source": "ri:egohygiene/hygiene:roadmap-step:HYG-Q04",
+      "target": "ri:egohygiene/hygiene:roadmap-step:ORG-I003",
+      "type": "implements"
+    },
+    {
+      "assertion": "inferred",
+      "confidence": "inferred",
+      "direction": "directed",
+      "extensions": {
+        "egohygiene/organization-roadmap": {
+          "applicability": "active",
+          "basis": "source-declared-membership"
+        }
+      },
+      "freshness": "current",
+      "id": "relationship:organization-implements-d9dc72479c16d03049e442202ba95028d5adfc8e2a6efd1256c81f694378fef6",
+      "provenance": [
+        "source:holon"
+      ],
+      "source": "ri:egohygiene/holon:roadmap-step:HOL-Q10",
+      "target": "ri:egohygiene/hygiene:roadmap-step:ORG-I004",
+      "type": "implements"
+    },
+    {
+      "assertion": "inferred",
+      "confidence": "inferred",
+      "direction": "directed",
+      "extensions": {
+        "egohygiene/organization-roadmap": {
+          "applicability": "active",
+          "basis": "source-declared-membership"
+        }
+      },
+      "freshness": "current",
+      "id": "relationship:organization-implements-e4a09b07ba19801c8bf21a7435d204110249a3c20f645e9ac48e9c317c2bb74e",
+      "provenance": [
+        "source:hygiene"
+      ],
+      "source": "ri:egohygiene/hygiene:roadmap-step:HYG-Q05",
+      "target": "ri:egohygiene/hygiene:roadmap-step:ORG-I004",
+      "type": "implements"
+    },
+    {
+      "assertion": "inferred",
+      "confidence": "inferred",
+      "direction": "directed",
+      "extensions": {
+        "egohygiene/organization-roadmap": {
+          "applicability": "active",
+          "basis": "source-declared-membership"
+        }
+      },
+      "freshness": "current",
+      "id": "relationship:organization-implements-e5079c07dc315388391e5a6dc6977264ecda38c34f15b781faa5b5932a6bfd12",
+      "provenance": [
+        "source:empathy"
+      ],
+      "source": "ri:egohygiene/empathy:roadmap-step:EMP-Q02",
+      "target": "ri:egohygiene/hygiene:roadmap-step:ORG-I001",
+      "type": "implements"
+    }
+  ],
+  "repository_nodes": [
+    {
+      "expected_source_ids": [],
+      "id": "ri:egohygiene/.github:roadmap-step:ORG-Q01",
+      "key": "ORG-Q01",
+      "observation": {
+        "evidence": {
+          "entities": [],
+          "maximum_hops": 4,
+          "relationships": [],
+          "scope": "selected-source-graph-neighborhood",
+          "sources": [
+            {
+              "assertion": "authoritative",
+              "freshness": "stale",
+              "id": "source:roadmap",
+              "kind": "roadmap",
+              "observed_at": "2026-12-10T05:09:53Z",
+              "repository": "egohygiene/.github",
+              "revision": "5a3ffa4d16ce69d911b1df0eb4135779205fb8be",
+              "url": "https://github.com/egohygiene/.github/blob/5a3ffa4d16ce69d911b1df0eb4135779205fb8be/ROADMAP.md",
+              "visibility": "public"
+            }
+          ],
+          "truncated": false
+        },
+        "snapshot_id": "egohygiene/.github@5a3ffa4d16ce69d911b1df0eb4135779205fb8be",
+        "source_provenance": [
+          {
+            "assertion": "authoritative",
+            "freshness": "stale",
+            "id": "source:roadmap",
+            "kind": "roadmap",
+            "observed_at": "2026-12-10T05:09:53Z",
+            "repository": "egohygiene/.github",
+            "revision": "5a3ffa4d16ce69d911b1df0eb4135779205fb8be",
+            "url": "https://github.com/egohygiene/.github/blob/5a3ffa4d16ce69d911b1df0eb4135779205fb8be/ROADMAP.md",
+            "visibility": "public"
+          }
+        ],
+        "step": {
+          "blocked_by": [],
+          "dependencies": [],
+          "entity": {
+            "assertion": "authoritative",
+            "canonical_url": "https://github.com/egohygiene/.github/blob/5a3ffa4d16ce69d911b1df0eb4135779205fb8be/ROADMAP.md#L74",
+            "confidence": "authoritative",
+            "freshness": "stale",
+            "id": "ri:egohygiene/.github:roadmap-step:ORG-Q01",
+            "key": "ORG-Q01",
+            "kind": "roadmap_step",
+            "repository": "egohygiene/.github",
+            "state": "complete",
+            "title": "Land the trust and intake baseline",
+            "visibility": "public"
+          },
+          "evidence": [],
+          "exit_criteria": [
+            {
+              "complete": true,
+              "text": "The shared profile and intake artifacts are present on the default branch."
+            },
+            {
+              "complete": true,
+              "text": "Their intended organization-wide scope is documented."
+            }
+          ],
+          "informed_by": [],
+          "issue_references": [],
+          "outcome": "Organization profile and intake mechanisms provide a usable shared starting point.",
+          "readiness": {
+            "assertion": "inferred",
+            "confidence": "inferred",
+            "reasons": [],
+            "value": "complete"
+          },
+          "tracked_by": [],
+          "verified_by": []
+        }
+      },
+      "repository": "egohygiene/.github",
+      "resolution": "repository_only"
+    },
+    {
+      "expected_source_ids": [
+        "source:org-defaults"
+      ],
+      "id": "ri:egohygiene/.github:roadmap-step:ORG-Q02",
+      "key": "ORG-Q02",
+      "observation": {
+        "evidence": {
+          "entities": [],
+          "maximum_hops": 4,
+          "relationships": [],
+          "scope": "selected-source-graph-neighborhood",
+          "sources": [
+            {
+              "assertion": "authoritative",
+              "freshness": "stale",
+              "id": "source:roadmap",
+              "kind": "roadmap",
+              "observed_at": "2026-12-10T05:09:53Z",
+              "repository": "egohygiene/.github",
+              "revision": "5a3ffa4d16ce69d911b1df0eb4135779205fb8be",
+              "url": "https://github.com/egohygiene/.github/blob/5a3ffa4d16ce69d911b1df0eb4135779205fb8be/ROADMAP.md",
+              "visibility": "public"
+            }
+          ],
+          "truncated": false
+        },
+        "snapshot_id": "egohygiene/.github@5a3ffa4d16ce69d911b1df0eb4135779205fb8be",
+        "source_provenance": [
+          {
+            "assertion": "authoritative",
+            "freshness": "stale",
+            "id": "source:roadmap",
+            "kind": "roadmap",
+            "observed_at": "2026-12-10T05:09:53Z",
+            "repository": "egohygiene/.github",
+            "revision": "5a3ffa4d16ce69d911b1df0eb4135779205fb8be",
+            "url": "https://github.com/egohygiene/.github/blob/5a3ffa4d16ce69d911b1df0eb4135779205fb8be/ROADMAP.md",
+            "visibility": "public"
+          }
+        ],
+        "step": {
+          "blocked_by": [],
+          "dependencies": [
+            {
+              "assertion": "authoritative",
+              "canonical_url": "https://github.com/egohygiene/.github/blob/5a3ffa4d16ce69d911b1df0eb4135779205fb8be/ROADMAP.md#L74",
+              "confidence": "authoritative",
+              "freshness": "stale",
+              "id": "ri:egohygiene/.github:roadmap-step:ORG-Q01",
+              "key": "ORG-Q01",
+              "kind": "roadmap_step",
+              "repository": "egohygiene/.github",
+              "state": "complete",
+              "title": "Land the trust and intake baseline",
+              "visibility": "public"
+            }
+          ],
+          "entity": {
+            "assertion": "authoritative",
+            "canonical_url": "https://github.com/egohygiene/.github/blob/5a3ffa4d16ce69d911b1df0eb4135779205fb8be/ROADMAP.md#L97",
+            "confidence": "authoritative",
+            "freshness": "stale",
+            "id": "ri:egohygiene/.github:roadmap-step:ORG-Q02",
+            "key": "ORG-Q02",
+            "kind": "roadmap_step",
+            "repository": "egohygiene/.github",
+            "state": "active",
+            "title": "Complete label and routing policy",
+            "visibility": "public"
+          },
+          "evidence": [],
+          "exit_criteria": [
+            {
+              "complete": true,
+              "text": "Issue #8 has an accepted label taxonomy and routing contract."
+            },
+            {
+              "complete": false,
+              "text": "At least one repository demonstrates the policy without repository-specific ambiguity."
+            }
+          ],
+          "informed_by": [],
+          "issue_references": [
+            "https://github.com/egohygiene/.github/issues/8"
+          ],
+          "outcome": "New work is labeled and routed consistently across the organization.",
+          "readiness": {
+            "assertion": "inferred",
+            "confidence": "inferred",
+            "reasons": [],
+            "value": "active"
+          },
+          "tracked_by": [],
+          "verified_by": []
+        }
+      },
+      "repository": "egohygiene/.github",
+      "resolution": "matched"
+    },
+    {
+      "expected_source_ids": [
+        "source:org-defaults"
+      ],
+      "id": "ri:egohygiene/.github:roadmap-step:ORG-Q03",
+      "key": "ORG-Q03",
+      "observation": {
+        "evidence": {
+          "entities": [],
+          "maximum_hops": 4,
+          "relationships": [],
+          "scope": "selected-source-graph-neighborhood",
+          "sources": [
+            {
+              "assertion": "authoritative",
+              "freshness": "stale",
+              "id": "source:roadmap",
+              "kind": "roadmap",
+              "observed_at": "2026-12-10T05:09:53Z",
+              "repository": "egohygiene/.github",
+              "revision": "5a3ffa4d16ce69d911b1df0eb4135779205fb8be",
+              "url": "https://github.com/egohygiene/.github/blob/5a3ffa4d16ce69d911b1df0eb4135779205fb8be/ROADMAP.md",
+              "visibility": "public"
+            }
+          ],
+          "truncated": false
+        },
+        "snapshot_id": "egohygiene/.github@5a3ffa4d16ce69d911b1df0eb4135779205fb8be",
+        "source_provenance": [
+          {
+            "assertion": "authoritative",
+            "freshness": "stale",
+            "id": "source:roadmap",
+            "kind": "roadmap",
+            "observed_at": "2026-12-10T05:09:53Z",
+            "repository": "egohygiene/.github",
+            "revision": "5a3ffa4d16ce69d911b1df0eb4135779205fb8be",
+            "url": "https://github.com/egohygiene/.github/blob/5a3ffa4d16ce69d911b1df0eb4135779205fb8be/ROADMAP.md",
+            "visibility": "public"
+          }
+        ],
+        "step": {
+          "blocked_by": [],
+          "dependencies": [
+            {
+              "assertion": "authoritative",
+              "canonical_url": "https://github.com/egohygiene/.github/blob/5a3ffa4d16ce69d911b1df0eb4135779205fb8be/ROADMAP.md#L97",
+              "confidence": "authoritative",
+              "freshness": "stale",
+              "id": "ri:egohygiene/.github:roadmap-step:ORG-Q02",
+              "key": "ORG-Q02",
+              "kind": "roadmap_step",
+              "repository": "egohygiene/.github",
+              "state": "active",
+              "title": "Complete label and routing policy",
+              "visibility": "public"
+            }
+          ],
+          "entity": {
+            "assertion": "authoritative",
+            "canonical_url": "https://github.com/egohygiene/.github/blob/5a3ffa4d16ce69d911b1df0eb4135779205fb8be/ROADMAP.md#L126",
+            "confidence": "authoritative",
+            "freshness": "stale",
+            "id": "ri:egohygiene/.github:roadmap-step:ORG-Q03",
+            "key": "ORG-Q03",
+            "kind": "roadmap_step",
+            "repository": "egohygiene/.github",
+            "state": "planned",
+            "title": "Validate inherited community files",
+            "visibility": "public"
+          },
+          "evidence": [],
+          "exit_criteria": [
+            {
+              "complete": false,
+              "text": "An automated check covers all intended inherited files."
+            },
+            {
+              "complete": false,
+              "text": "Exceptions and private-repository behavior are documented."
+            }
+          ],
+          "informed_by": [],
+          "issue_references": [],
+          "outcome": "Repositories can tell which community files they inherit and which they must own.",
+          "readiness": {
+            "assertion": "inferred",
+            "confidence": "inferred",
+            "reasons": [
+              "at least one prerequisite is not canonically complete"
+            ],
+            "value": "waiting"
+          },
+          "tracked_by": [],
+          "verified_by": []
+        }
+      },
+      "repository": "egohygiene/.github",
+      "resolution": "matched"
+    },
+    {
+      "expected_source_ids": [
+        "source:org-defaults"
+      ],
+      "id": "ri:egohygiene/.github:roadmap-step:ORG-Q04",
+      "key": "ORG-Q04",
+      "observation": {
+        "evidence": {
+          "entities": [],
+          "maximum_hops": 4,
+          "relationships": [],
+          "scope": "selected-source-graph-neighborhood",
+          "sources": [
+            {
+              "assertion": "authoritative",
+              "freshness": "stale",
+              "id": "source:roadmap",
+              "kind": "roadmap",
+              "observed_at": "2026-12-10T05:09:53Z",
+              "repository": "egohygiene/.github",
+              "revision": "5a3ffa4d16ce69d911b1df0eb4135779205fb8be",
+              "url": "https://github.com/egohygiene/.github/blob/5a3ffa4d16ce69d911b1df0eb4135779205fb8be/ROADMAP.md",
+              "visibility": "public"
+            }
+          ],
+          "truncated": false
+        },
+        "snapshot_id": "egohygiene/.github@5a3ffa4d16ce69d911b1df0eb4135779205fb8be",
+        "source_provenance": [
+          {
+            "assertion": "authoritative",
+            "freshness": "stale",
+            "id": "source:roadmap",
+            "kind": "roadmap",
+            "observed_at": "2026-12-10T05:09:53Z",
+            "repository": "egohygiene/.github",
+            "revision": "5a3ffa4d16ce69d911b1df0eb4135779205fb8be",
+            "url": "https://github.com/egohygiene/.github/blob/5a3ffa4d16ce69d911b1df0eb4135779205fb8be/ROADMAP.md",
+            "visibility": "public"
+          }
+        ],
+        "step": {
+          "blocked_by": [],
+          "dependencies": [
+            {
+              "assertion": "authoritative",
+              "canonical_url": "https://github.com/egohygiene/.github/blob/5a3ffa4d16ce69d911b1df0eb4135779205fb8be/ROADMAP.md#L126",
+              "confidence": "authoritative",
+              "freshness": "stale",
+              "id": "ri:egohygiene/.github:roadmap-step:ORG-Q03",
+              "key": "ORG-Q03",
+              "kind": "roadmap_step",
+              "repository": "egohygiene/.github",
+              "state": "planned",
+              "title": "Validate inherited community files",
+              "visibility": "public"
+            }
+          ],
+          "entity": {
+            "assertion": "authoritative",
+            "canonical_url": "https://github.com/egohygiene/.github/blob/5a3ffa4d16ce69d911b1df0eb4135779205fb8be/ROADMAP.md#L157",
+            "confidence": "authoritative",
+            "freshness": "stale",
+            "id": "ri:egohygiene/.github:roadmap-step:ORG-Q04",
+            "key": "ORG-Q04",
+            "kind": "roadmap_step",
+            "repository": "egohygiene/.github",
+            "state": "planned",
+            "title": "Define the boundary with Hygiene",
+            "visibility": "public"
+          },
+          "evidence": [],
+          "exit_criteria": [
+            {
+              "complete": true,
+              "text": "Ownership is stated in both repositories."
+            },
+            {
+              "complete": false,
+              "text": "No policy is authoritative in two places."
+            }
+          ],
+          "informed_by": [],
+          "issue_references": [],
+          "outcome": "Human-facing defaults stay here while machine-readable portfolio policy is owned by Hygiene.",
+          "readiness": {
+            "assertion": "inferred",
+            "confidence": "inferred",
+            "reasons": [
+              "at least one prerequisite is not canonically complete"
+            ],
+            "value": "waiting"
+          },
+          "tracked_by": [],
+          "verified_by": []
+        }
+      },
+      "repository": "egohygiene/.github",
+      "resolution": "matched"
+    },
+    {
+      "expected_source_ids": [],
+      "id": "ri:egohygiene/.github:roadmap-step:ORG-Q05",
+      "key": "ORG-Q05",
+      "observation": {
+        "evidence": {
+          "entities": [],
+          "maximum_hops": 4,
+          "relationships": [],
+          "scope": "selected-source-graph-neighborhood",
+          "sources": [
+            {
+              "assertion": "authoritative",
+              "freshness": "stale",
+              "id": "source:roadmap",
+              "kind": "roadmap",
+              "observed_at": "2026-12-10T05:09:53Z",
+              "repository": "egohygiene/.github",
+              "revision": "5a3ffa4d16ce69d911b1df0eb4135779205fb8be",
+              "url": "https://github.com/egohygiene/.github/blob/5a3ffa4d16ce69d911b1df0eb4135779205fb8be/ROADMAP.md",
+              "visibility": "public"
+            }
+          ],
+          "truncated": false
+        },
+        "snapshot_id": "egohygiene/.github@5a3ffa4d16ce69d911b1df0eb4135779205fb8be",
+        "source_provenance": [
+          {
+            "assertion": "authoritative",
+            "freshness": "stale",
+            "id": "source:roadmap",
+            "kind": "roadmap",
+            "observed_at": "2026-12-10T05:09:53Z",
+            "repository": "egohygiene/.github",
+            "revision": "5a3ffa4d16ce69d911b1df0eb4135779205fb8be",
+            "url": "https://github.com/egohygiene/.github/blob/5a3ffa4d16ce69d911b1df0eb4135779205fb8be/ROADMAP.md",
+            "visibility": "public"
+          }
+        ],
+        "step": {
+          "blocked_by": [],
+          "dependencies": [
+            {
+              "assertion": "authoritative",
+              "canonical_url": "https://github.com/egohygiene/.github/blob/5a3ffa4d16ce69d911b1df0eb4135779205fb8be/ROADMAP.md#L126",
+              "confidence": "authoritative",
+              "freshness": "stale",
+              "id": "ri:egohygiene/.github:roadmap-step:ORG-Q03",
+              "key": "ORG-Q03",
+              "kind": "roadmap_step",
+              "repository": "egohygiene/.github",
+              "state": "planned",
+              "title": "Validate inherited community files",
+              "visibility": "public"
+            },
+            {
+              "assertion": "authoritative",
+              "canonical_url": "https://github.com/egohygiene/.github/blob/5a3ffa4d16ce69d911b1df0eb4135779205fb8be/ROADMAP.md#L157",
+              "confidence": "authoritative",
+              "freshness": "stale",
+              "id": "ri:egohygiene/.github:roadmap-step:ORG-Q04",
+              "key": "ORG-Q04",
+              "kind": "roadmap_step",
+              "repository": "egohygiene/.github",
+              "state": "planned",
+              "title": "Define the boundary with Hygiene",
+              "visibility": "public"
+            }
+          ],
+          "entity": {
+            "assertion": "authoritative",
+            "canonical_url": "https://github.com/egohygiene/.github/blob/5a3ffa4d16ce69d911b1df0eb4135779205fb8be/ROADMAP.md#L185",
+            "confidence": "authoritative",
+            "freshness": "stale",
+            "id": "ri:egohygiene/.github:roadmap-step:ORG-Q05",
+            "key": "ORG-Q05",
+            "kind": "roadmap_step",
+            "repository": "egohygiene/.github",
+            "state": "planned",
+            "title": "Publish a verified organization-default release",
+            "visibility": "public"
+          },
+          "evidence": [],
+          "exit_criteria": [
+            {
+              "complete": false,
+              "text": "All lightweight validation is green."
+            },
+            {
+              "complete": false,
+              "text": "The checkpoint links the policy changes and consumer proof."
+            }
+          ],
+          "informed_by": [],
+          "issue_references": [],
+          "outcome": "A dated, evidence-backed checkpoint makes changes to shared defaults auditable.",
+          "readiness": {
+            "assertion": "inferred",
+            "confidence": "inferred",
+            "reasons": [
+              "at least one prerequisite is not canonically complete"
+            ],
+            "value": "waiting"
+          },
+          "tracked_by": [],
+          "verified_by": []
+        }
+      },
+      "repository": "egohygiene/.github",
+      "resolution": "repository_only"
+    },
+    {
+      "expected_source_ids": [
+        "source:aether"
+      ],
+      "id": "ri:egohygiene/aether:roadmap-step:AET-Q02",
+      "key": "AET-Q02",
+      "observation": null,
+      "repository": "egohygiene/aether",
+      "resolution": "missing_snapshot"
+    },
+    {
+      "expected_source_ids": [
+        "source:aether"
+      ],
+      "id": "ri:egohygiene/aether:roadmap-step:AET-Q04",
+      "key": "AET-Q04",
+      "observation": null,
+      "repository": "egohygiene/aether",
+      "resolution": "missing_snapshot"
+    },
+    {
+      "expected_source_ids": [
+        "source:aether"
+      ],
+      "id": "ri:egohygiene/aether:roadmap-step:AET-Q05",
+      "key": "AET-Q05",
+      "observation": null,
+      "repository": "egohygiene/aether",
+      "resolution": "missing_snapshot"
+    },
+    {
+      "expected_source_ids": [
+        "source:aether"
+      ],
+      "id": "ri:egohygiene/aether:roadmap-step:AET-Q07",
+      "key": "AET-Q07",
+      "observation": null,
+      "repository": "egohygiene/aether",
+      "resolution": "missing_snapshot"
+    },
+    {
+      "expected_source_ids": [
+        "source:empathy"
+      ],
+      "id": "ri:egohygiene/empathy:roadmap-step:EMP-Q02",
+      "key": "EMP-Q02",
+      "observation": null,
+      "repository": "egohygiene/empathy",
+      "resolution": "missing_snapshot"
+    },
+    {
+      "expected_source_ids": [
+        "source:empathy"
+      ],
+      "id": "ri:egohygiene/empathy:roadmap-step:EMP-Q03",
+      "key": "EMP-Q03",
+      "observation": null,
+      "repository": "egohygiene/empathy",
+      "resolution": "missing_snapshot"
+    },
+    {
+      "expected_source_ids": [
+        "source:empathy"
+      ],
+      "id": "ri:egohygiene/empathy:roadmap-step:EMP-Q04",
+      "key": "EMP-Q04",
+      "observation": null,
+      "repository": "egohygiene/empathy",
+      "resolution": "missing_snapshot"
+    },
+    {
+      "expected_source_ids": [
+        "source:empathy"
+      ],
+      "id": "ri:egohygiene/empathy:roadmap-step:EMP-Q05",
+      "key": "EMP-Q05",
+      "observation": null,
+      "repository": "egohygiene/empathy",
+      "resolution": "missing_snapshot"
+    },
+    {
+      "expected_source_ids": [
+        "source:holon"
+      ],
+      "id": "ri:egohygiene/holon:roadmap-step:HOL-Q04",
+      "key": "HOL-Q04",
+      "observation": null,
+      "repository": "egohygiene/holon",
+      "resolution": "missing_snapshot"
+    },
+    {
+      "expected_source_ids": [
+        "source:holon"
+      ],
+      "id": "ri:egohygiene/holon:roadmap-step:HOL-Q05",
+      "key": "HOL-Q05",
+      "observation": null,
+      "repository": "egohygiene/holon",
+      "resolution": "missing_snapshot"
+    },
+    {
+      "expected_source_ids": [
+        "source:holon"
+      ],
+      "id": "ri:egohygiene/holon:roadmap-step:HOL-Q06",
+      "key": "HOL-Q06",
+      "observation": null,
+      "repository": "egohygiene/holon",
+      "resolution": "missing_snapshot"
+    },
+    {
+      "expected_source_ids": [
+        "source:holon"
+      ],
+      "id": "ri:egohygiene/holon:roadmap-step:HOL-Q08",
+      "key": "HOL-Q08",
+      "observation": null,
+      "repository": "egohygiene/holon",
+      "resolution": "missing_snapshot"
+    },
+    {
+      "expected_source_ids": [
+        "source:holon"
+      ],
+      "id": "ri:egohygiene/holon:roadmap-step:HOL-Q09",
+      "key": "HOL-Q09",
+      "observation": null,
+      "repository": "egohygiene/holon",
+      "resolution": "missing_snapshot"
+    },
+    {
+      "expected_source_ids": [
+        "source:holon"
+      ],
+      "id": "ri:egohygiene/holon:roadmap-step:HOL-Q10",
+      "key": "HOL-Q10",
+      "observation": null,
+      "repository": "egohygiene/holon",
+      "resolution": "missing_snapshot"
+    },
+    {
+      "expected_source_ids": [
+        "source:hygiene"
+      ],
+      "id": "ri:egohygiene/hygiene:roadmap-step:HYG-Q03",
+      "key": "HYG-Q03",
+      "observation": null,
+      "repository": "egohygiene/hygiene",
+      "resolution": "missing_snapshot"
+    },
+    {
+      "expected_source_ids": [
+        "source:hygiene"
+      ],
+      "id": "ri:egohygiene/hygiene:roadmap-step:HYG-Q04",
+      "key": "HYG-Q04",
+      "observation": null,
+      "repository": "egohygiene/hygiene",
+      "resolution": "missing_snapshot"
+    },
+    {
+      "expected_source_ids": [
+        "source:hygiene"
+      ],
+      "id": "ri:egohygiene/hygiene:roadmap-step:HYG-Q05",
+      "key": "HYG-Q05",
+      "observation": null,
+      "repository": "egohygiene/hygiene",
+      "resolution": "missing_snapshot"
+    },
+    {
+      "expected_source_ids": [
+        "source:hygiene"
+      ],
+      "id": "ri:egohygiene/hygiene:roadmap-step:HYG-Q06",
+      "key": "HYG-Q06",
+      "observation": null,
+      "repository": "egohygiene/hygiene",
+      "resolution": "missing_snapshot"
+    }
+  ],
+  "repository_snapshots": [
+    {
+      "collection_coverage": {
+        "checks": {
+          "collection": "uncollected",
+          "freshness": "unknown",
+          "observed_at": null,
+          "reason": "not_requested"
+        },
+        "decisions": {
+          "collection": "uncollected",
+          "freshness": "unknown",
+          "observed_at": null,
+          "reason": "not_requested"
+        },
+        "deployments": {
+          "collection": "uncollected",
+          "freshness": "unknown",
+          "observed_at": null,
+          "reason": "not_requested"
+        },
+        "git": {
+          "collection": "uncollected",
+          "freshness": "unknown",
+          "observed_at": null,
+          "reason": "not_requested"
+        },
+        "history": {
+          "collection": "uncollected",
+          "freshness": "unknown",
+          "observed_at": null,
+          "reason": "not_requested"
+        },
+        "issues": {
+          "collection": "uncollected",
+          "freshness": "unknown",
+          "observed_at": null,
+          "reason": "not_requested"
+        },
+        "pull_requests": {
+          "collection": "uncollected",
+          "freshness": "unknown",
+          "observed_at": null,
+          "reason": "not_requested"
+        },
+        "releases": {
+          "collection": "uncollected",
+          "freshness": "unknown",
+          "observed_at": null,
+          "reason": "not_requested"
+        },
+        "roadmap": {
+          "collection": "observed",
+          "freshness": "current",
+          "observed_at": "2026-12-10T05:09:53Z",
+          "reason": "complete"
+        }
+      },
+      "dependency_relationships": [
+        {
+          "assertion": "authoritative",
+          "confidence": "authoritative",
+          "freshness": "stale",
+          "id": "relationship:07eaa0348f7c475cff4e72d5dc0521cb",
+          "provenance": [
+            "source:roadmap"
+          ],
+          "source": {
+            "assertion": "authoritative",
+            "canonical_url": "https://github.com/egohygiene/.github/blob/5a3ffa4d16ce69d911b1df0eb4135779205fb8be/ROADMAP.md#L157",
+            "confidence": "authoritative",
+            "freshness": "stale",
+            "id": "ri:egohygiene/.github:roadmap-step:ORG-Q04",
+            "key": "ORG-Q04",
+            "kind": "roadmap_step",
+            "repository": "egohygiene/.github",
+            "state": "planned",
+            "title": "Define the boundary with Hygiene",
+            "visibility": "public"
+          },
+          "target": {
+            "assertion": "authoritative",
+            "canonical_url": "https://github.com/egohygiene/.github/blob/5a3ffa4d16ce69d911b1df0eb4135779205fb8be/ROADMAP.md#L126",
+            "confidence": "authoritative",
+            "freshness": "stale",
+            "id": "ri:egohygiene/.github:roadmap-step:ORG-Q03",
+            "key": "ORG-Q03",
+            "kind": "roadmap_step",
+            "repository": "egohygiene/.github",
+            "state": "planned",
+            "title": "Validate inherited community files",
+            "visibility": "public"
+          },
+          "type": "depends-on"
+        },
+        {
+          "assertion": "authoritative",
+          "confidence": "authoritative",
+          "freshness": "stale",
+          "id": "relationship:2c9a762cee6e048ee7e6e3fbc9fb475c",
+          "provenance": [
+            "source:roadmap"
+          ],
+          "source": {
+            "assertion": "authoritative",
+            "canonical_url": "https://github.com/egohygiene/.github/blob/5a3ffa4d16ce69d911b1df0eb4135779205fb8be/ROADMAP.md#L185",
+            "confidence": "authoritative",
+            "freshness": "stale",
+            "id": "ri:egohygiene/.github:roadmap-step:ORG-Q05",
+            "key": "ORG-Q05",
+            "kind": "roadmap_step",
+            "repository": "egohygiene/.github",
+            "state": "planned",
+            "title": "Publish a verified organization-default release",
+            "visibility": "public"
+          },
+          "target": {
+            "assertion": "authoritative",
+            "canonical_url": "https://github.com/egohygiene/.github/blob/5a3ffa4d16ce69d911b1df0eb4135779205fb8be/ROADMAP.md#L126",
+            "confidence": "authoritative",
+            "freshness": "stale",
+            "id": "ri:egohygiene/.github:roadmap-step:ORG-Q03",
+            "key": "ORG-Q03",
+            "kind": "roadmap_step",
+            "repository": "egohygiene/.github",
+            "state": "planned",
+            "title": "Validate inherited community files",
+            "visibility": "public"
+          },
+          "type": "depends-on"
+        },
+        {
+          "assertion": "authoritative",
+          "confidence": "authoritative",
+          "freshness": "stale",
+          "id": "relationship:693eb315f4c3dee91469cd3f8da5d3ba",
+          "provenance": [
+            "source:roadmap"
+          ],
+          "source": {
+            "assertion": "authoritative",
+            "canonical_url": "https://github.com/egohygiene/.github/blob/5a3ffa4d16ce69d911b1df0eb4135779205fb8be/ROADMAP.md#L185",
+            "confidence": "authoritative",
+            "freshness": "stale",
+            "id": "ri:egohygiene/.github:roadmap-step:ORG-Q05",
+            "key": "ORG-Q05",
+            "kind": "roadmap_step",
+            "repository": "egohygiene/.github",
+            "state": "planned",
+            "title": "Publish a verified organization-default release",
+            "visibility": "public"
+          },
+          "target": {
+            "assertion": "authoritative",
+            "canonical_url": "https://github.com/egohygiene/.github/blob/5a3ffa4d16ce69d911b1df0eb4135779205fb8be/ROADMAP.md#L157",
+            "confidence": "authoritative",
+            "freshness": "stale",
+            "id": "ri:egohygiene/.github:roadmap-step:ORG-Q04",
+            "key": "ORG-Q04",
+            "kind": "roadmap_step",
+            "repository": "egohygiene/.github",
+            "state": "planned",
+            "title": "Define the boundary with Hygiene",
+            "visibility": "public"
+          },
+          "type": "depends-on"
+        },
+        {
+          "assertion": "authoritative",
+          "confidence": "authoritative",
+          "freshness": "stale",
+          "id": "relationship:ab6cb593741a9ec9832dc25e83b219b0",
+          "provenance": [
+            "source:roadmap"
+          ],
+          "source": {
+            "assertion": "authoritative",
+            "canonical_url": "https://github.com/egohygiene/.github/blob/5a3ffa4d16ce69d911b1df0eb4135779205fb8be/ROADMAP.md#L126",
+            "confidence": "authoritative",
+            "freshness": "stale",
+            "id": "ri:egohygiene/.github:roadmap-step:ORG-Q03",
+            "key": "ORG-Q03",
+            "kind": "roadmap_step",
+            "repository": "egohygiene/.github",
+            "state": "planned",
+            "title": "Validate inherited community files",
+            "visibility": "public"
+          },
+          "target": {
+            "assertion": "authoritative",
+            "canonical_url": "https://github.com/egohygiene/.github/blob/5a3ffa4d16ce69d911b1df0eb4135779205fb8be/ROADMAP.md#L97",
+            "confidence": "authoritative",
+            "freshness": "stale",
+            "id": "ri:egohygiene/.github:roadmap-step:ORG-Q02",
+            "key": "ORG-Q02",
+            "kind": "roadmap_step",
+            "repository": "egohygiene/.github",
+            "state": "active",
+            "title": "Complete label and routing policy",
+            "visibility": "public"
+          },
+          "type": "depends-on"
+        },
+        {
+          "assertion": "authoritative",
+          "confidence": "authoritative",
+          "freshness": "stale",
+          "id": "relationship:b224529a2d4624dde6b3fab84cefe568",
+          "provenance": [
+            "source:roadmap"
+          ],
+          "source": {
+            "assertion": "authoritative",
+            "canonical_url": "https://github.com/egohygiene/.github/blob/5a3ffa4d16ce69d911b1df0eb4135779205fb8be/ROADMAP.md#L97",
+            "confidence": "authoritative",
+            "freshness": "stale",
+            "id": "ri:egohygiene/.github:roadmap-step:ORG-Q02",
+            "key": "ORG-Q02",
+            "kind": "roadmap_step",
+            "repository": "egohygiene/.github",
+            "state": "active",
+            "title": "Complete label and routing policy",
+            "visibility": "public"
+          },
+          "target": {
+            "assertion": "authoritative",
+            "canonical_url": "https://github.com/egohygiene/.github/blob/5a3ffa4d16ce69d911b1df0eb4135779205fb8be/ROADMAP.md#L74",
+            "confidence": "authoritative",
+            "freshness": "stale",
+            "id": "ri:egohygiene/.github:roadmap-step:ORG-Q01",
+            "key": "ORG-Q01",
+            "kind": "roadmap_step",
+            "repository": "egohygiene/.github",
+            "state": "complete",
+            "title": "Land the trust and intake baseline",
+            "visibility": "public"
+          },
+          "type": "depends-on"
+        }
+      ],
+      "dependency_sources": [
+        {
+          "assertion": "authoritative",
+          "freshness": "stale",
+          "id": "source:roadmap",
+          "kind": "roadmap",
+          "observed_at": "2026-12-10T05:09:53Z",
+          "repository": "egohygiene/.github",
+          "revision": "5a3ffa4d16ce69d911b1df0eb4135779205fb8be",
+          "url": "https://github.com/egohygiene/.github/blob/5a3ffa4d16ce69d911b1df0eb4135779205fb8be/ROADMAP.md",
+          "visibility": "public"
+        }
+      ],
+      "digest_scope": "roadmap-and-evidence-only",
+      "observed_at": "2026-12-10T05:09:53Z",
+      "repository": "egohygiene/.github",
+      "represented_commit": "5a3ffa4d16ce69d911b1df0eb4135779205fb8be",
+      "selection_digest": "sha256:85ae28edb930176501038c3b4067f75c6571efcfdaac01ad6b54cf6d8cd5b438",
+      "snapshot_id": "egohygiene/.github@5a3ffa4d16ce69d911b1df0eb4135779205fb8be"
+    }
+  ],
+  "schema": "egohygiene.observatory.organization-roadmap/v1",
+  "scope": {
+    "exhaustive": false,
+    "focus_selection": "not-selected",
+    "inventory": "selected-public-source-and-supplied-snapshots",
+    "review_authentication": "not-performed",
+    "strategy_authority": "source-declared"
+  },
+  "snapshot_id": "egohygiene:organization-roadmap:e62b8ef3ecaba5d21608721b0402ff2e3b745064a107b3d56f04a7d0ebc11446",
+  "strategy": {
+    "document": {
+      "approval": null,
+      "canonical_repository": "egohygiene/hygiene",
+      "contract_version": "1.0.0-alpha.1",
+      "events": [],
+      "organization": "egohygiene",
+      "schema": "egohygiene.organization-roadmap/v1",
+      "sources": [
+        {
+          "assertion": "authoritative",
+          "freshness": "current",
+          "id": "source:adr-policy",
+          "kind": "architecture_decision",
+          "observed_at": "2026-11-14T22:20:25Z",
+          "repository": "egohygiene/hygiene",
+          "revision": "a05b14f8b9e2772124f879f818e09a911e996ad8",
+          "url": "https://github.com/egohygiene/hygiene/blob/a05b14f8b9e2772124f879f818e09a911e996ad8/docs/decisions/POLICY.md",
+          "visibility": "public"
+        },
+        {
+          "assertion": "authoritative",
+          "freshness": "current",
+          "id": "source:aether",
+          "kind": "roadmap",
+          "observed_at": "2026-11-14T22:20:25Z",
+          "repository": "egohygiene/aether",
+          "revision": "28983e522dc358d82ba7ca0749c4a4c796aa142b",
+          "url": "https://github.com/egohygiene/aether/blob/28983e522dc358d82ba7ca0749c4a4c796aa142b/ROADMAP.md",
+          "visibility": "public"
+        },
+        {
+          "assertion": "authoritative",
+          "freshness": "current",
+          "id": "source:empathy",
+          "kind": "roadmap",
+          "observed_at": "2026-11-14T22:20:25Z",
+          "repository": "egohygiene/empathy",
+          "revision": "f19fe1b072d3690b30b4314a92b41f8b5803459a",
+          "url": "https://github.com/egohygiene/empathy/blob/f19fe1b072d3690b30b4314a92b41f8b5803459a/ROADMAP.md",
+          "visibility": "public"
+        },
+        {
+          "assertion": "authoritative",
+          "freshness": "current",
+          "id": "source:holon",
+          "kind": "roadmap",
+          "observed_at": "2026-11-14T22:20:25Z",
+          "repository": "egohygiene/holon",
+          "revision": "fc3c20ce7ec9dbdfae7828f82bc6102c639e43e0",
+          "url": "https://github.com/egohygiene/holon/blob/fc3c20ce7ec9dbdfae7828f82bc6102c639e43e0/ROADMAP.md",
+          "visibility": "public"
+        },
+        {
+          "assertion": "authoritative",
+          "freshness": "current",
+          "id": "source:hygiene",
+          "kind": "roadmap",
+          "observed_at": "2026-11-14T22:20:25Z",
+          "repository": "egohygiene/hygiene",
+          "revision": "ea2768d49a5953d7f710374fbf13bff880f44f91",
+          "url": "https://github.com/egohygiene/hygiene/blob/ea2768d49a5953d7f710374fbf13bff880f44f91/ROADMAP.md",
+          "visibility": "public"
+        },
+        {
+          "assertion": "authoritative",
+          "freshness": "current",
+          "id": "source:org-defaults",
+          "kind": "roadmap",
+          "observed_at": "2026-11-14T22:20:25Z",
+          "repository": "egohygiene/.github",
+          "revision": "5a3ffa4d16ce69d911b1df0eb4135779205fb8be",
+          "url": "https://github.com/egohygiene/.github/blob/5a3ffa4d16ce69d911b1df0eb4135779205fb8be/ROADMAP.md",
+          "visibility": "public"
+        },
+        {
+          "assertion": "authoritative",
+          "freshness": "current",
+          "id": "source:roadmap-contract",
+          "kind": "github_issue",
+          "observed_at": "2026-11-14T22:20:25Z",
+          "repository": "egohygiene/hygiene",
+          "revision": null,
+          "url": "https://github.com/egohygiene/hygiene/issues/60",
+          "visibility": "public"
+        }
+      ],
+      "status": "proposed",
+      "updated_at": "2026-11-14T22:20:25Z",
+      "visibility": "public"
+    },
+    "source": {
+      "path": "organization/roadmap.v1.json",
+      "repository": "egohygiene/hygiene",
+      "revision": "ff4abbb19da40e73aeb0a83a9b0b904ef6faabed",
+      "sha256": "52a57038a299dd7eb0aea530edf7485c3f0b778dfe7869e58cf865c9864bd72e",
+      "url": "https://github.com/egohygiene/hygiene/blob/ff4abbb19da40e73aeb0a83a9b0b904ef6faabed/organization/roadmap.v1.json"
+    }
+  },
+  "views": {
+    "dependencies": {
+      "assertion": "inferred",
+      "conditional_parallel_layers": [
+        [
+          "ORG-I001",
+          "ORG-I005"
+        ],
+        [
+          "ORG-I002",
+          "ORG-I003"
+        ],
+        [
+          "ORG-I004"
+        ]
+      ],
+      "execution_eligibility": "not_assessed",
+      "prerequisites": {
+        "ORG-I001": [],
+        "ORG-I002": [
+          "ORG-I001"
+        ],
+        "ORG-I003": [
+          "ORG-I001"
+        ],
+        "ORG-I004": [
+          "ORG-I001",
+          "ORG-I002",
+          "ORG-I003"
+        ],
+        "ORG-I005": []
+      },
+      "repository_relationships": {
+        "egohygiene/.github": [
+          "relationship:07eaa0348f7c475cff4e72d5dc0521cb",
+          "relationship:2c9a762cee6e048ee7e6e3fbc9fb475c",
+          "relationship:693eb315f4c3dee91469cd3f8da5d3ba",
+          "relationship:ab6cb593741a9ec9832dc25e83b219b0",
+          "relationship:b224529a2d4624dde6b3fab84cefe568"
+        ]
+      }
+    },
+    "drift": [
+      {
+        "kind": "repository_declaration_freshness",
+        "state": "stale",
+        "subject": "ri:egohygiene/.github:roadmap-step:ORG-Q01"
+      },
+      {
+        "kind": "repository_observation_after_strategy",
+        "state": "observation_only",
+        "subject": "ri:egohygiene/.github:roadmap-step:ORG-Q01"
+      },
+      {
+        "kind": "repository_declaration_freshness",
+        "state": "stale",
+        "subject": "ri:egohygiene/.github:roadmap-step:ORG-Q02"
+      },
+      {
+        "kind": "repository_observation_after_strategy",
+        "state": "observation_only",
+        "subject": "ri:egohygiene/.github:roadmap-step:ORG-Q02"
+      },
+      {
+        "kind": "repository_declaration_freshness",
+        "state": "stale",
+        "subject": "ri:egohygiene/.github:roadmap-step:ORG-Q03"
+      },
+      {
+        "kind": "repository_observation_after_strategy",
+        "state": "observation_only",
+        "subject": "ri:egohygiene/.github:roadmap-step:ORG-Q03"
+      },
+      {
+        "kind": "repository_declaration_freshness",
+        "state": "stale",
+        "subject": "ri:egohygiene/.github:roadmap-step:ORG-Q04"
+      },
+      {
+        "kind": "repository_observation_after_strategy",
+        "state": "observation_only",
+        "subject": "ri:egohygiene/.github:roadmap-step:ORG-Q04"
+      },
+      {
+        "kind": "repository_declaration_freshness",
+        "state": "stale",
+        "subject": "ri:egohygiene/.github:roadmap-step:ORG-Q05"
+      },
+      {
+        "kind": "repository_observation_after_strategy",
+        "state": "observation_only",
+        "subject": "ri:egohygiene/.github:roadmap-step:ORG-Q05"
+      },
+      {
+        "kind": "unresolved_repository_reference",
+        "state": "missing_snapshot",
+        "subject": "ri:egohygiene/aether:roadmap-step:AET-Q02"
+      },
+      {
+        "kind": "unresolved_repository_reference",
+        "state": "missing_snapshot",
+        "subject": "ri:egohygiene/aether:roadmap-step:AET-Q04"
+      },
+      {
+        "kind": "unresolved_repository_reference",
+        "state": "missing_snapshot",
+        "subject": "ri:egohygiene/aether:roadmap-step:AET-Q05"
+      },
+      {
+        "kind": "unresolved_repository_reference",
+        "state": "missing_snapshot",
+        "subject": "ri:egohygiene/aether:roadmap-step:AET-Q07"
+      },
+      {
+        "kind": "unresolved_repository_reference",
+        "state": "missing_snapshot",
+        "subject": "ri:egohygiene/empathy:roadmap-step:EMP-Q02"
+      },
+      {
+        "kind": "unresolved_repository_reference",
+        "state": "missing_snapshot",
+        "subject": "ri:egohygiene/empathy:roadmap-step:EMP-Q03"
+      },
+      {
+        "kind": "unresolved_repository_reference",
+        "state": "missing_snapshot",
+        "subject": "ri:egohygiene/empathy:roadmap-step:EMP-Q04"
+      },
+      {
+        "kind": "unresolved_repository_reference",
+        "state": "missing_snapshot",
+        "subject": "ri:egohygiene/empathy:roadmap-step:EMP-Q05"
+      },
+      {
+        "kind": "unresolved_repository_reference",
+        "state": "missing_snapshot",
+        "subject": "ri:egohygiene/holon:roadmap-step:HOL-Q04"
+      },
+      {
+        "kind": "unresolved_repository_reference",
+        "state": "missing_snapshot",
+        "subject": "ri:egohygiene/holon:roadmap-step:HOL-Q05"
+      },
+      {
+        "kind": "unresolved_repository_reference",
+        "state": "missing_snapshot",
+        "subject": "ri:egohygiene/holon:roadmap-step:HOL-Q06"
+      },
+      {
+        "kind": "unresolved_repository_reference",
+        "state": "missing_snapshot",
+        "subject": "ri:egohygiene/holon:roadmap-step:HOL-Q08"
+      },
+      {
+        "kind": "unresolved_repository_reference",
+        "state": "missing_snapshot",
+        "subject": "ri:egohygiene/holon:roadmap-step:HOL-Q09"
+      },
+      {
+        "kind": "unresolved_repository_reference",
+        "state": "missing_snapshot",
+        "subject": "ri:egohygiene/holon:roadmap-step:HOL-Q10"
+      },
+      {
+        "kind": "unresolved_repository_reference",
+        "state": "missing_snapshot",
+        "subject": "ri:egohygiene/hygiene:roadmap-step:HYG-Q03"
+      },
+      {
+        "kind": "unresolved_repository_reference",
+        "state": "missing_snapshot",
+        "subject": "ri:egohygiene/hygiene:roadmap-step:HYG-Q04"
+      },
+      {
+        "kind": "unresolved_repository_reference",
+        "state": "missing_snapshot",
+        "subject": "ri:egohygiene/hygiene:roadmap-step:HYG-Q05"
+      },
+      {
+        "kind": "unresolved_repository_reference",
+        "state": "missing_snapshot",
+        "subject": "ri:egohygiene/hygiene:roadmap-step:HYG-Q06"
+      }
+    ],
+    "evidence": {
+      "ORG-I001": {
+        "repository_nodes": [
+          "ri:egohygiene/.github:roadmap-step:ORG-Q02",
+          "ri:egohygiene/.github:roadmap-step:ORG-Q03",
+          "ri:egohygiene/aether:roadmap-step:AET-Q07",
+          "ri:egohygiene/empathy:roadmap-step:EMP-Q02",
+          "ri:egohygiene/empathy:roadmap-step:EMP-Q03",
+          "ri:egohygiene/hygiene:roadmap-step:HYG-Q03"
+        ],
+        "strategy_sources": [
+          "source:adr-policy",
+          "source:roadmap-contract"
+        ]
+      },
+      "ORG-I002": {
+        "repository_nodes": [
+          "ri:egohygiene/aether:roadmap-step:AET-Q02",
+          "ri:egohygiene/aether:roadmap-step:AET-Q04",
+          "ri:egohygiene/aether:roadmap-step:AET-Q05",
+          "ri:egohygiene/empathy:roadmap-step:EMP-Q05",
+          "ri:egohygiene/holon:roadmap-step:HOL-Q05"
+        ],
+        "strategy_sources": [
+          "source:adr-policy",
+          "source:roadmap-contract"
+        ]
+      },
+      "ORG-I003": {
+        "repository_nodes": [
+          "ri:egohygiene/.github:roadmap-step:ORG-Q04",
+          "ri:egohygiene/holon:roadmap-step:HOL-Q06",
+          "ri:egohygiene/hygiene:roadmap-step:HYG-Q04",
+          "ri:egohygiene/hygiene:roadmap-step:HYG-Q06"
+        ],
+        "strategy_sources": [
+          "source:adr-policy",
+          "source:roadmap-contract"
+        ]
+      },
+      "ORG-I004": {
+        "repository_nodes": [
+          "ri:egohygiene/empathy:roadmap-step:EMP-Q04",
+          "ri:egohygiene/holon:roadmap-step:HOL-Q04",
+          "ri:egohygiene/holon:roadmap-step:HOL-Q08",
+          "ri:egohygiene/holon:roadmap-step:HOL-Q09",
+          "ri:egohygiene/holon:roadmap-step:HOL-Q10",
+          "ri:egohygiene/hygiene:roadmap-step:HYG-Q05"
+        ],
+        "strategy_sources": [
+          "source:adr-policy",
+          "source:roadmap-contract"
+        ]
+      },
+      "ORG-I005": {
+        "repository_nodes": [],
+        "strategy_sources": [
+          "source:adr-policy",
+          "source:roadmap-contract"
+        ]
+      }
+    },
+    "horizons": {
+      "later": [
+        "ORG-I004"
+      ],
+      "maybe": [
+        "ORG-I005"
+      ],
+      "next": [
+        "ORG-I002",
+        "ORG-I003"
+      ],
+      "now": [
+        "ORG-I001"
+      ]
+    },
+    "human_review": {
+      "account_authentication": "not_performed",
+      "source_declared": [],
+      "unresolved": [
+        "ORG-I001",
+        "ORG-I002",
+        "ORG-I003",
+        "ORG-I004",
+        "ORG-I005"
+      ]
+    },
+    "repositories": {
+      "egohygiene/.github": [
+        "ORG-I001",
+        "ORG-I003"
+      ],
+      "egohygiene/aether": [
+        "ORG-I001",
+        "ORG-I002"
+      ],
+      "egohygiene/empathy": [
+        "ORG-I001",
+        "ORG-I002",
+        "ORG-I004"
+      ],
+      "egohygiene/holon": [
+        "ORG-I002",
+        "ORG-I003",
+        "ORG-I004"
+      ],
+      "egohygiene/hygiene": [
+        "ORG-I001",
+        "ORG-I003",
+        "ORG-I004"
+      ]
+    },
+    "states": {
+      "blocked": [
+        "ORG-I002"
+      ],
+      "optional": [
+        "ORG-I005"
+      ],
+      "proposed": [
+        "ORG-I001",
+        "ORG-I003",
+        "ORG-I004"
+      ]
+    }
+  },
+  "visibility": "public"
+}

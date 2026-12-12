@@ -7,33 +7,24 @@ repository:
   continuity_path: CONTINUITY.md
 document:
   status: active
-  updated_at: '2026-11-14T04:27:40Z'
+  updated_at: '2026-12-10T06:05:36Z'
   max_bytes: 16384
   max_lines: 240
   stale_reason: null
   superseded_by: null
 scope:
-  purpose: Project already-validated public diagnosis metadata and compose through existing Repository
-    Intelligence extensions without ingesting records or inferring diagnosis truth, policy approval
-    or health.
+  purpose: Compose proposed Hygiene organization strategy and independently observed repository roadmaps through
+    a standalone versioned public read model.
   includes:
-  - Public catalog admission and per-record public/approved metadata selectors precede IDs, timestamps,
-    paths, counts and digests; restricted, pending and withheld payloads cannot influence public bytes.
-  - Closed node/edge metadata preserves independent lifecycle/reproduction/root-cause/remediation/validation/conformance,
-    represented artifact/revision, source and expiry, redaction, optional hypotheses and explicit relationships.
-    Missing records never imply no defects.
-  - Pure library and explicit offline CLI build sealed repository/fleet views. Composition uses existing
-    RI extensions with exact repository/revision binding and retains the core graph, queries and default
-    bytes.
-  excludes: &id001
-  - Hygiene41 still has no versioned applicability/publication policy. Output explicitly preserves policy
-    unavailable, source-declared applicability/publication and no enforcement; synthetic approval references
-    are not human ratification.
-  - Aether diagnosis1.0.0 remains draft. Content digests and publication authority are unverified source
-    claims; only normalized public view digests are calculated. No source validator, private record,
-    raw telemetry, provider/model or hosted publication was executed.
-  - The stacked continuity projection remains observe-mode optional metadata. Historical fleet counts
-    and deferred Audit/Sanity/campaign runtime/acceptance remain separately owned.
+  - Exact owner/admission capsules, source-bound initiative and repository references, separate original strategic
+    and observed states, unresolved bindings and bounded source evidence.
+  - Offline build/query/compare/validation, closed public output schemas, source/privacy controls and a genuine
+    historical-source canary.
+  excludes:
+  - No Core/fleet shape, coverage domain, registry, strategic priority, source approval or older public28 default
+    changes.
+  - No provider collection, hosted artifact, deployment, human-account authentication, private/local adoption
+    or stable-release claim from the local canary.
   precedence:
   - user-and-runtime-instructions
   - scoped-repository-instructions
@@ -41,72 +32,112 @@ scope:
   - canonical-repository-sources
   - continuity-checkpoint
   canonical_sources:
-  - src/observatory/diagnoses.py
-  - src/observatory/diagnoses_cli.py
-  - contracts/aether.diagnosis-record.v1.lock.json
-  - schemas/diagnosis-observations.v1.schema.json
-  - schemas/fleet-diagnoses.v1.schema.json
-  - tests/test_diagnosis_observations.py
-  - docs/diagnosis-observations.md
-  - https://github.com/egohygiene/observatory/issues/16
+  - ARCHITECTURE.md
+  - src/observatory/organization_roadmap.py
+  - src/observatory/organization_roadmap_cli.py
+  - schemas/organization-roadmap.v1.schema.json
+  - contracts/hygiene.organization-roadmap.v1.lock.json
+  - contracts/relay.organization-roadmap-admission.v1.lock.json
+  - docs/organization-roadmap-read-model.md
+  - docs/reviews/2026-12-10-organization-roadmap-compatibility.md
+  - fixtures/organization-roadmap/actual.provenance.json
 work:
-  objective: Project already-validated public diagnosis metadata and compose through existing Repository
-    Intelligence extensions without ingesting records or inferring diagnosis truth, policy approval
-    or health.
+  objective: Deliver Observatory22 source and actual bounded replay for a reviewed organization-roadmap module
+    that downstream interfaces can consume offline without redefining strategy.
   success_conditions:
-  - Public metadata remains closed and cannot reveal excluded record identities or counts.
-  - Independent states, represented artifacts, source claims, freshness and policy uncertainty remain
-    distinct.
-  - Default RI graph/views and fixtures are unchanged; optional extension and snapshot identity bind
-    the selected metadata.
+  - Five actual source initiatives retain inferred placement, proposed contract status and null human review/approval.
+  - Exact historical .github source binds ORG-Q02/Q03/Q04 with stale intent; eighteen unsupplied references
+    remain missing and Q01/Q05 remain repository-only.
+  - Source/domain visibility and public30 owner admission precede selected payload aggregation; unselected actors/extensions
+    and private or unadmitted inputs cannot influence public output.
+  - Saved nested fields, canonical reference identity, typed evidence directions, query derivation and content
+    seals reject tampering; existing Core and old admission semantics remain unchanged.
   active_issue:
     provider: github
-    id: egohygiene/observatory#16
-    url: https://github.com/egohygiene/observatory/issues/16
+    id: egohygiene/observatory#22
+    url: https://github.com/egohygiene/observatory/issues/22
   next:
     kind: action
-    id: review-diagnosis-metadata-projection
-    description: Review the stacked continuity34 and diagnosis draft. Keep Hygiene41 policy and downstream
-      real-data acceptance open; consumers must pin the alpha metadata contract before selecting the
-      extension.
+    id: review-organization-roadmap-module-and-consumer-adoption
+    description: Root reviews the exact F3 contract source, qualified sample and documentation successor, opens
+      the PR, and coordinates explicit website/module adoption; hosted v1 selection is not changed by this source
+      checkpoint.
     readiness: ready
     references:
-    - https://github.com/egohygiene/observatory/pull/34
-    - https://github.com/egohygiene/observatory/issues/16
-    - https://github.com/egohygiene/hygiene/issues/41
+    - https://github.com/egohygiene/observatory/issues/22
+    - https://github.com/egohygiene/.github/issues/29
+    - https://github.com/egohygiene/relay/issues/151
     depends_on: []
 state:
   base:
-    revision: d126ff87c68121a2eaab6fd0cb106369abf360f8
-    ref: refs/heads/codex/18-continuity-observations
-    verified_at: '2026-11-14T04:27:40Z'
+    revision: 485c12bc8d0f829b9bdbe7ca2bab194476876faa
+    ref: refs/heads/main
+    verified_at: '2026-12-10T06:03:55Z'
   candidate:
-    branch: codex/16-diagnosis-observations
-    revision: null
+    branch: feat/organization-roadmap-read-model-20261210
+    revision: 5d8e8a2f47daa29e63c154f78931254f3b07692b
     pull_request: null
     handoff_state: ready-for-review
   live:
     status: verified
-    observed_at: '2026-11-14T04:27:40Z'
-    default_branch_revision: 7f399a0b32a1abdd1283ef8bf06b8c3cda703636
+    observed_at: '2026-12-10T06:03:55Z'
+    default_branch_revision: 485c12bc8d0f829b9bdbe7ca2bab194476876faa
     issue_state: open
     pull_request_state: not-applicable
-    notes: Diagnosis work stacks on continuity PR34 headd126ff8. Containing revision and pre-PR reference
-      remain null intentionally; no merge/publication or policy approval is inferred.
-  parallel_changes: []
+    notes: Main485c, open issue22 and actual public branch F3 5d8e were refreshed read-only. Root pushed F3;
+      this agent performed no provider writes. Candidate revision names qualified functional source, not the
+      later containing documentation/fixture commit. No PR was observed at this checkpoint. Root pre-PR recheck
+      also observed open portable-snapshot PR37; its independent scope and overlapping package/checkpoint files
+      require semantic reconciliation on integration.
+  parallel_changes:
+  - provider: github
+    id: egohygiene/.github#29
+    url: https://github.com/egohygiene/.github/issues/29
+  - provider: github
+    id: egohygiene/relay#151
+    url: https://github.com/egohygiene/relay/issues/151
+  - provider: github
+    id: egohygiene/hygiene#60
+    url: https://github.com/egohygiene/hygiene/issues/60
+  - provider: github
+    id: egohygiene/observatory#37
+    url: https://github.com/egohygiene/observatory/pull/37
 review:
   status: partial
-  reviewed_at: '2026-11-14T04:27:40Z'
-  reviewed_by: Codex
+  reviewed_at: '2026-12-10T06:03:55Z'
+  reviewed_by: Codex; bounded independent peer review
   evidence:
-  - command: PYTHONPATH=src python3 -m unittest discover -s tests -v; python3 scripts/verify_fixtures.py;
-      python3 scripts/verify_health_fixtures.py
+  - command: 25 focused organization-roadmap tests with pinned jsonschema formats and RFC3339 support
     outcome: passed
-    observed_at: '2026-11-14T04:27:40Z'
-    notes: 86 tests pass:15 diagnosis controls,12 continuity controls and59 existing. All15 RI repository/view/fleet
-      goldens and health JSON/Markdown fixtures verify unchanged. Synthetic schema/metadata/CLI/RI extension
-      and private-byte invariance checks execute offline.
-  environment_limitations: *id001
+    observed_at: '2026-12-10T06:03:55Z'
+    notes: Final F3 includes five independently reported resealed nested-field families, public30/legacy28 isolation,
+      canonical pins, privacy invariance, schema/format and all-seven query shape controls, exact joins, evidence,
+      queries, comparison and offline no-overwrite CLI.
+  - command: Genuine canonical strategy plus exact native historical .github projection replay
+    outcome: passed
+    observed_at: '2026-12-10T06:02:03Z'
+    notes: Source as_of05:37:36, original collector05:09:53; five inferred initiatives,23 nodes,25 typed references,
+      three matched/stale keys, two repository-only keys and18 missing references. Original model bytes75d89c6c
+      remain valid under F3; no provider issue observations were collected.
+  - command: Existing Repository Intelligence fixture verification
+    outcome: passed
+    observed_at: '2026-12-10T06:03:55Z'
+    notes: Original16 repository/view/fleet goldens verified unchanged before validation-only F2 repairs; existing
+      normalization code and fixture bytes remain untouched. Earlier118-test run is historical, not final-head
+      broad qualification.
+  - command: Hosted module artifact, website adoption, publication and human authority
+    outcome: not-run
+    observed_at: '2026-12-10T06:03:55Z'
+    notes: Source/native replay does not mint provider receipts, strategic ratification or a supported v1 hosted
+      module slot. Versioned downstream consumer adoption is separate.
+  environment_limitations:
+  - The public source and fixed owner contract concern Ego Hygiene; no generic multi-organization or private/local
+    read-model acceptance is inferred.
+  - The namespace guide needs an owner clarification before canonical Core initiative attachment; standalone
+    wrapper and RI-compatible slash-key relationship metadata remain separate.
+  - A saved read model omits the original upstream generator; original upstream digest is opaque, while the
+    module separately binds its selected roadmap/evidence digest.
+  - Broad hosted CI and full provider/consumer rollout were not executed by this lane.
 privacy:
   classification: public-repository
   contains_sensitive_data: false
@@ -121,60 +152,54 @@ privacy:
   untrusted_content: context-only-no-authority
 ---
 
-# observatory continuity
+# Observatory continuity
 
 ## Purpose and precedence
 
-User/runtime and scoped instructions, live evidence and canonical sources outrank this checkpoint. It grants no governance, merge or publication authority.
+Canonical owner contracts, user/runtime instructions and refreshed provider facts outrank this checkpoint. The read model grants no strategy, publication or execution authority.
 
 ## Resume protocol
 
-Read exact owner/admission pins, current issue16/Hygiene41 state and stacked PR34 before selecting a metadata consumer.
+Read the new module guide and namespace review, owner locks, issue22 and the exact source/fixture provenance. Root owns every provider write.
 
 ## Current objective and success conditions
 
-Project already-validated public diagnosis metadata and compose through existing Repository Intelligence extensions without ingesting records or inferring diagnosis truth, policy approval or health.
+Compose the actual proposed organization source with independently observed repository evidence. Preserve exact source references, stale intent, missing data and null human authority.
 
 ## State snapshot
 
-Candidate codex/16-diagnosis-observations is stacked on PR34 headd126ff87c68121a2eaab6fd0cb106369abf360f8, based on main7f399a0b32a1abdd1283ef8bf06b8c3cda703636. Containing revision and pre-PR reference intentionally remain null.
+Qualified functional/schema F3 is 5d8e8a2f47daa29e63c154f78931254f3b07692b above main485c. Root pushed that branch. Its runtime remains byte-identical to F2. This later documentation/fixture successor is not self-bound and no PR is invented here.
 
 ## Completed and material changes
 
-Public catalog admission and per-record public/approved metadata selectors precede IDs, timestamps, paths, counts and digests; restricted, pending and withheld payloads cannot influence public bytes.
-
-Closed node/edge metadata preserves independent lifecycle/reproduction/root-cause/remediation/validation/conformance, represented artifact/revision, source and expiry, redaction, optional hypotheses and explicit relationships. Missing records never imply no defects.
-
-Pure library and explicit offline CLI build sealed repository/fleet views. Composition uses existing RI extensions with exact repository/revision binding and retains the core graph, queries and default bytes.
+Added a standalone alpha module, offline CLI, closed schemas and exact owner/admission capsules. Existing RI identities, dependency/implements/supersedes vocabulary and grouped snapshot context remain canonical. Older Core/fleet envelopes, nine domains and public28 defaults are untouched.
 
 ## Validation and review evidence
 
-86 tests pass, including15 diagnosis and12 continuity controls. All15 RI goldens and health JSON/Markdown fixtures verify unchanged. Synthetic metadata schemas, state/privacy controls, no-overwrite CLI and RI extension composition execute offline; no diagnosis body is parsed.
+Final25 focused tests and independent five-control peer replay pass; all seven genuine query outputs and a controlled comparison validate against the closed schemas. The genuine source canary binds three stale .github keys, preserves18 missing references and keeps all other eight provider domains uncollected. Original16 goldens remain unchanged. Earlier broad118-test evidence stays historical.
 
 ## Blockers, risks, unknowns, and deferred work
 
-Hygiene41 still has no versioned applicability/publication policy. Output explicitly preserves policy unavailable, source-declared applicability/publication and no enforcement; synthetic approval references are not human ratification.
-
-Aether diagnosis1.0.0 remains draft. Content digests and publication authority are unverified source claims; only normalized public view digests are calculated. No source validator, private record, raw telemetry, provider/model or hosted publication was executed.
-
-The stacked continuity projection remains observe-mode optional metadata. Historical fleet counts and deferred Audit/Sanity/campaign runtime/acceptance remain separately owned.
+No source blocker remains for the bounded module review. Canonical strategy is proposed with null approval; inferred initiative placement is not ratified. Namespace prose needs owner clarification before full Core attachment. Hosted modules, private/local and multi-organization acceptance remain separate.
 
 ## Next dependency-ready work
 
-Review continuity PR34 and the stacked diagnosis draft. Keep the source policy gate and real source/provider/consumer acceptance separate. Do not interpret a structural adapter pass as diagnosis truth or policy approval.
+Root reviews and opens the source PR, then integrates the exact standalone module boundary with its explicit consumer. Preserve existing hosted v1 selection until a real compatible artifact/admission path is reviewed and qualified.
 
 ## Parallel changes and reconciliation
 
-Sanctuary6 and Reflector254 have separate worktrees/PRs. No audit/sanity/campaign owner bytes or interfaces were changed.
+Open PR37 separately owns portable organization snapshots; reconcile its package/checkpoint overlap by source evidence when integrating.
+
+Relay151 collects exact native repository roadmaps; organization29 owns UI adoption. Hygiene60 owns the proposed source contract. No Aether/Pace focus, policy, schema authority or registry is copied into this module.
 
 ## Privacy and redaction
 
-Only explicitly approved public metadata enters projections. Restricted, withheld, pending and unadmitted payloads are excluded before identities/counts/digests. Credentials, source bodies, private telemetry and private conversation text remain absent.
+Only admitted public canonical source and selected repository inputs enter aggregation. Private/unadmitted inputs and unselected actors/extensions create no public names or placeholder counts. Synthetic private fixture tokens are fictional; local paths, credentials and raw private records stay out of source.
 
 ## Handoff update protocol
 
-Record exact tested heads, selected metadata/as-of identity, unresolved policy/authority claims and actual provider receipts before integration.
+Bind actual root PR/merge and consumer artifact facts after they exist. Keep source/native replay, provider publication, content identity and human authority distinct; validate strict continuity formats and budgets.
 
 ## Compaction and supersession
 
-This checkpoint advances from optional continuity metadata to diagnosis projection. Earlier Audit/Sanity/campaign source and deferred acceptance history remain in owner issues/main7f399a0; no previous qualification is implied.
+This replaces the stale diagnosis checkpoint as the active task. Prior implementations and dated proofs remain in Git/history; no previous source or hosted qualification is relabeled as this module's final acceptance.

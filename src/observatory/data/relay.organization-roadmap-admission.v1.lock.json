@@ -1,0 +1,22 @@
+{
+  "files": [
+    {
+      "local": "roadmap-owner/public_catalog_admission.py",
+      "sha256": "3e0c1be5be2f7239a20bbcfeacbbed335140f8f3ba1cf1d7d5220db698fed692",
+      "source": "actions/repository-intelligence/scripts/public_catalog_admission.py"
+    },
+    {
+      "local": "roadmap-owner/public-fleet-catalog-admission.v1.lock.json",
+      "sha256": "a22729eb9d593e3107f17d7e4a49c8f480ce00902b174446a9b29363a496956c",
+      "source": "actions/repository-intelligence/contracts/public-fleet-catalog-admission.v1.lock.json"
+    },
+    {
+      "local": "roadmap-owner/public-repositories.hygiene-eaee94c.json",
+      "sha256": "3d45e21d319328aa4b8b05698481d2e65403bcc585d471fe5d394fcc74566201",
+      "source": "actions/repository-intelligence/contracts/public-repositories.hygiene-eaee94c.json"
+    }
+  ],
+  "owner": "egohygiene/relay",
+  "revision": "97c9e9dc06e0fc1ed4a933db431b13954c8807cd",
+  "schema": "egohygiene.observatory.public-review-owner-lock/v1"
+}

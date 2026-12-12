@@ -1,0 +1,1096 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://egohygiene.io/schemas/observatory/organization-roadmap.v1.schema.json",
+  "title": "Observatory public organization roadmap read model v1 alpha.1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "contract_version",
+    "visibility",
+    "scope",
+    "snapshot_id",
+    "as_of",
+    "admission",
+    "owner_contract",
+    "strategy",
+    "initiatives",
+    "repository_snapshots",
+    "repository_nodes",
+    "relationships",
+    "views",
+    "digest"
+  ],
+  "properties": {
+    "schema": {
+      "const": "egohygiene.observatory.organization-roadmap/v1"
+    },
+    "contract_version": {
+      "const": "1.0.0-alpha.1"
+    },
+    "visibility": {
+      "const": "public"
+    },
+    "scope": {
+      "const": {
+        "inventory": "selected-public-source-and-supplied-snapshots",
+        "exhaustive": false,
+        "strategy_authority": "source-declared",
+        "review_authentication": "not-performed",
+        "focus_selection": "not-selected"
+      }
+    },
+    "snapshot_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "as_of": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "Z$"
+    },
+    "admission": {
+      "$ref": "#/$defs/admission"
+    },
+    "owner_contract": {
+      "$ref": "#/$defs/ownerContract"
+    },
+    "strategy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source",
+        "document"
+      ],
+      "properties": {
+        "source": {
+          "$ref": "#/$defs/sourceReference"
+        },
+        "document": {
+          "$ref": "#/$defs/strategyHeader"
+        }
+      }
+    },
+    "initiatives": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/initiative"
+      },
+      "maxItems": 256
+    },
+    "repository_snapshots": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/repositorySnapshot"
+      },
+      "maxItems": 256
+    },
+    "repository_nodes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/repositoryNode"
+      },
+      "maxItems": 4096
+    },
+    "relationships": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/relationship"
+      }
+    },
+    "views": {
+      "$ref": "#/$defs/views"
+    },
+    "digest": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    }
+  },
+  "$defs": {
+    "sourceReference": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "repository",
+        "revision",
+        "path",
+        "sha256",
+        "url"
+      ],
+      "properties": {
+        "repository": {
+          "const": "egohygiene/hygiene"
+        },
+        "revision": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{40}$"
+        },
+        "path": {
+          "const": "organization/roadmap.v1.json"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        }
+      }
+    },
+    "strategyHeader": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema",
+        "contract_version",
+        "status",
+        "approval",
+        "organization",
+        "canonical_repository",
+        "visibility",
+        "updated_at",
+        "sources",
+        "events"
+      ],
+      "properties": {
+        "schema": {
+          "$ref": "https://egohygiene.io/schemas/hygiene/organization-roadmap.v1.schema.json#/properties/schema"
+        },
+        "contract_version": {
+          "$ref": "https://egohygiene.io/schemas/hygiene/organization-roadmap.v1.schema.json#/properties/contract_version"
+        },
+        "status": {
+          "$ref": "https://egohygiene.io/schemas/hygiene/organization-roadmap.v1.schema.json#/properties/status"
+        },
+        "approval": {
+          "$ref": "https://egohygiene.io/schemas/hygiene/organization-roadmap.v1.schema.json#/properties/approval"
+        },
+        "organization": {
+          "$ref": "https://egohygiene.io/schemas/hygiene/organization-roadmap.v1.schema.json#/properties/organization"
+        },
+        "canonical_repository": {
+          "$ref": "https://egohygiene.io/schemas/hygiene/organization-roadmap.v1.schema.json#/properties/canonical_repository"
+        },
+        "visibility": {
+          "$ref": "https://egohygiene.io/schemas/hygiene/organization-roadmap.v1.schema.json#/properties/visibility"
+        },
+        "updated_at": {
+          "$ref": "https://egohygiene.io/schemas/hygiene/organization-roadmap.v1.schema.json#/properties/updated_at"
+        },
+        "sources": {
+          "$ref": "https://egohygiene.io/schemas/hygiene/organization-roadmap.v1.schema.json#/properties/sources"
+        },
+        "events": {
+          "$ref": "https://egohygiene.io/schemas/hygiene/organization-roadmap.v1.schema.json#/properties/events"
+        }
+      }
+    },
+    "initiative": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "entity",
+        "extensions",
+        "repository_node_ids"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^ORG-I[0-9]{3,}$"
+        },
+        "entity": {
+          "allOf": [
+            {
+              "$ref": "https://egohygiene.io/schemas/observatory/repository-intelligence-read-model.v1.schema.json#/$defs/entityReference"
+            },
+            {
+              "properties": {
+                "kind": {
+                  "$ref": "https://egohygiene.io/schemas/hygiene/repository-intelligence.v1.schema.json#/$defs/entityKind"
+                }
+              }
+            }
+          ]
+        },
+        "extensions": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "egohygiene.organization-roadmap"
+          ],
+          "properties": {
+            "egohygiene.organization-roadmap": {
+              "$ref": "https://egohygiene.io/schemas/hygiene/organization-roadmap.v1.schema.json#/$defs/initiative"
+            }
+          }
+        },
+        "repository_node_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "https://egohygiene.io/schemas/hygiene/repository-intelligence.v1.schema.json#/$defs/entityId"
+          },
+          "uniqueItems": true
+        }
+      }
+    },
+    "relationship": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "source",
+        "target",
+        "direction",
+        "assertion",
+        "freshness",
+        "provenance",
+        "extensions",
+        "confidence"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "https://egohygiene.io/schemas/hygiene/repository-intelligence.v1.schema.json#/$defs/relationship/properties/id"
+        },
+        "type": {
+          "$ref": "https://egohygiene.io/schemas/hygiene/repository-intelligence.v1.schema.json#/$defs/relationship/properties/type"
+        },
+        "source": {
+          "$ref": "https://egohygiene.io/schemas/hygiene/repository-intelligence.v1.schema.json#/$defs/relationship/properties/source"
+        },
+        "target": {
+          "$ref": "https://egohygiene.io/schemas/hygiene/repository-intelligence.v1.schema.json#/$defs/relationship/properties/target"
+        },
+        "direction": {
+          "$ref": "https://egohygiene.io/schemas/hygiene/repository-intelligence.v1.schema.json#/$defs/relationship/properties/direction"
+        },
+        "assertion": {
+          "$ref": "https://egohygiene.io/schemas/hygiene/repository-intelligence.v1.schema.json#/$defs/relationship/properties/assertion"
+        },
+        "freshness": {
+          "$ref": "https://egohygiene.io/schemas/hygiene/repository-intelligence.v1.schema.json#/$defs/relationship/properties/freshness"
+        },
+        "provenance": {
+          "$ref": "https://egohygiene.io/schemas/hygiene/repository-intelligence.v1.schema.json#/$defs/relationship/properties/provenance"
+        },
+        "extensions": {
+          "$ref": "https://egohygiene.io/schemas/hygiene/repository-intelligence.v1.schema.json#/$defs/relationship/properties/extensions"
+        },
+        "confidence": {
+          "$ref": "https://egohygiene.io/schemas/hygiene/repository-intelligence.v1.schema.json#/$defs/assertion"
+        }
+      }
+    },
+    "repositoryNode": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "repository",
+        "key",
+        "expected_source_ids",
+        "resolution",
+        "observation"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "https://egohygiene.io/schemas/hygiene/repository-intelligence.v1.schema.json#/$defs/entityId"
+        },
+        "repository": {
+          "type": "string",
+          "minLength": 1
+        },
+        "key": {
+          "type": "string",
+          "minLength": 1
+        },
+        "expected_source_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "https://egohygiene.io/schemas/hygiene/repository-intelligence.v1.schema.json#/$defs/sourceId"
+          },
+          "uniqueItems": true
+        },
+        "resolution": {
+          "enum": [
+            "matched",
+            "repository_only",
+            "missing_snapshot",
+            "ambiguous_source",
+            "unversioned_source",
+            "different_revision",
+            "uncollected",
+            "unavailable",
+            "failed",
+            "not_applicable",
+            "partial_missing",
+            "not_found",
+            "source_mismatch"
+          ]
+        },
+        "observation": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/observation"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "repositorySnapshot": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "repository",
+        "represented_commit",
+        "snapshot_id",
+        "selection_digest",
+        "digest_scope",
+        "observed_at",
+        "collection_coverage",
+        "dependency_relationships",
+        "dependency_sources"
+      ],
+      "properties": {
+        "repository": {
+          "type": "string",
+          "minLength": 1
+        },
+        "represented_commit": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{40}$"
+        },
+        "snapshot_id": {
+          "type": "string",
+          "pattern": "^egohygiene/(?:\\.github|[a-z0-9][a-z0-9.-]*)@[0-9a-f]{40}$"
+        },
+        "selection_digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "digest_scope": {
+          "const": "roadmap-and-evidence-only"
+        },
+        "observed_at": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "Z$"
+        },
+        "collection_coverage": {
+          "$ref": "https://egohygiene.io/schemas/observatory/repository-intelligence-read-model.v1.schema.json#/$defs/collectionCoverage"
+        },
+        "dependency_relationships": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "type",
+              "source",
+              "target",
+              "assertion",
+              "confidence",
+              "freshness",
+              "provenance"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "type": {
+                "enum": [
+                  "depends-on",
+                  "blocks"
+                ]
+              },
+              "source": {
+                "allOf": [
+                  {
+                    "$ref": "https://egohygiene.io/schemas/observatory/repository-intelligence-read-model.v1.schema.json#/$defs/entityReference"
+                  },
+                  {
+                    "properties": {
+                      "kind": {
+                        "$ref": "https://egohygiene.io/schemas/hygiene/repository-intelligence.v1.schema.json#/$defs/entityKind"
+                      }
+                    }
+                  }
+                ]
+              },
+              "target": {
+                "allOf": [
+                  {
+                    "$ref": "https://egohygiene.io/schemas/observatory/repository-intelligence-read-model.v1.schema.json#/$defs/entityReference"
+                  },
+                  {
+                    "properties": {
+                      "kind": {
+                        "$ref": "https://egohygiene.io/schemas/hygiene/repository-intelligence.v1.schema.json#/$defs/entityKind"
+                      }
+                    }
+                  }
+                ]
+              },
+              "assertion": {
+                "$ref": "https://egohygiene.io/schemas/hygiene/repository-intelligence.v1.schema.json#/$defs/assertion"
+              },
+              "confidence": {
+                "$ref": "https://egohygiene.io/schemas/hygiene/repository-intelligence.v1.schema.json#/$defs/assertion"
+              },
+              "freshness": {
+                "enum": [
+                  "current",
+                  "stale",
+                  "unknown",
+                  "not_applicable"
+                ]
+              },
+              "provenance": {
+                "type": "array",
+                "items": {
+                  "$ref": "https://egohygiene.io/schemas/hygiene/repository-intelligence.v1.schema.json#/$defs/sourceId"
+                }
+              }
+            }
+          }
+        },
+        "dependency_sources": {
+          "type": "array",
+          "items": {
+            "$ref": "https://egohygiene.io/schemas/hygiene/repository-intelligence.v1.schema.json#/$defs/source"
+          }
+        }
+      }
+    },
+    "step": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "entity",
+        "outcome",
+        "exit_criteria",
+        "issue_references",
+        "dependencies",
+        "blocked_by",
+        "tracked_by",
+        "informed_by",
+        "evidence",
+        "verified_by",
+        "readiness"
+      ],
+      "properties": {
+        "entity": {
+          "allOf": [
+            {
+              "$ref": "https://egohygiene.io/schemas/observatory/repository-intelligence-read-model.v1.schema.json#/$defs/entityReference"
+            },
+            {
+              "properties": {
+                "kind": {
+                  "$ref": "https://egohygiene.io/schemas/hygiene/repository-intelligence.v1.schema.json#/$defs/entityKind"
+                }
+              }
+            }
+          ]
+        },
+        "outcome": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "exit_criteria": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "text",
+              "complete"
+            ],
+            "properties": {
+              "text": {
+                "type": "string",
+                "minLength": 1
+              },
+              "complete": {
+                "type": "boolean"
+              }
+            }
+          }
+        },
+        "issue_references": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "dependencies": {
+          "type": "array",
+          "items": {
+            "allOf": [
+              {
+                "$ref": "https://egohygiene.io/schemas/observatory/repository-intelligence-read-model.v1.schema.json#/$defs/entityReference"
+              },
+              {
+                "properties": {
+                  "kind": {
+                    "$ref": "https://egohygiene.io/schemas/hygiene/repository-intelligence.v1.schema.json#/$defs/entityKind"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "blocked_by": {
+          "type": "array",
+          "items": {
+            "allOf": [
+              {
+                "$ref": "https://egohygiene.io/schemas/observatory/repository-intelligence-read-model.v1.schema.json#/$defs/entityReference"
+              },
+              {
+                "properties": {
+                  "kind": {
+                    "$ref": "https://egohygiene.io/schemas/hygiene/repository-intelligence.v1.schema.json#/$defs/entityKind"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "tracked_by": {
+          "type": "array",
+          "items": {
+            "allOf": [
+              {
+                "$ref": "https://egohygiene.io/schemas/observatory/repository-intelligence-read-model.v1.schema.json#/$defs/entityReference"
+              },
+              {
+                "properties": {
+                  "kind": {
+                    "$ref": "https://egohygiene.io/schemas/hygiene/repository-intelligence.v1.schema.json#/$defs/entityKind"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "informed_by": {
+          "type": "array",
+          "items": {
+            "allOf": [
+              {
+                "$ref": "https://egohygiene.io/schemas/observatory/repository-intelligence-read-model.v1.schema.json#/$defs/entityReference"
+              },
+              {
+                "properties": {
+                  "kind": {
+                    "$ref": "https://egohygiene.io/schemas/hygiene/repository-intelligence.v1.schema.json#/$defs/entityKind"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "allOf": [
+              {
+                "$ref": "https://egohygiene.io/schemas/observatory/repository-intelligence-read-model.v1.schema.json#/$defs/entityReference"
+              },
+              {
+                "properties": {
+                  "kind": {
+                    "$ref": "https://egohygiene.io/schemas/hygiene/repository-intelligence.v1.schema.json#/$defs/entityKind"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "verified_by": {
+          "type": "array",
+          "items": {
+            "allOf": [
+              {
+                "$ref": "https://egohygiene.io/schemas/observatory/repository-intelligence-read-model.v1.schema.json#/$defs/entityReference"
+              },
+              {
+                "properties": {
+                  "kind": {
+                    "$ref": "https://egohygiene.io/schemas/hygiene/repository-intelligence.v1.schema.json#/$defs/entityKind"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "readiness": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "value",
+            "assertion",
+            "confidence",
+            "reasons"
+          ],
+          "properties": {
+            "value": {
+              "enum": [
+                "active",
+                "blocked",
+                "cancelled",
+                "complete",
+                "deferred",
+                "planned",
+                "ready",
+                "unknown",
+                "waiting"
+              ]
+            },
+            "assertion": {
+              "const": "inferred"
+            },
+            "confidence": {
+              "const": "inferred"
+            },
+            "reasons": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        }
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "scope",
+        "maximum_hops",
+        "truncated",
+        "entities",
+        "relationships",
+        "sources"
+      ],
+      "properties": {
+        "scope": {
+          "const": "selected-source-graph-neighborhood"
+        },
+        "maximum_hops": {
+          "const": 4
+        },
+        "truncated": {
+          "type": "boolean"
+        },
+        "entities": {
+          "type": "array",
+          "items": {
+            "allOf": [
+              {
+                "$ref": "https://egohygiene.io/schemas/observatory/repository-intelligence-read-model.v1.schema.json#/$defs/entityReference"
+              },
+              {
+                "properties": {
+                  "kind": {
+                    "$ref": "https://egohygiene.io/schemas/hygiene/repository-intelligence.v1.schema.json#/$defs/entityKind"
+                  }
+                }
+              }
+            ]
+          },
+          "maxItems": 127
+        },
+        "relationships": {
+          "type": "array",
+          "items": {
+            "$ref": "https://egohygiene.io/schemas/hygiene/repository-intelligence.v1.schema.json#/$defs/relationship"
+          },
+          "maxItems": 256
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "https://egohygiene.io/schemas/hygiene/repository-intelligence.v1.schema.json#/$defs/source"
+          }
+        }
+      }
+    },
+    "observation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "snapshot_id",
+        "step",
+        "source_provenance",
+        "evidence"
+      ],
+      "properties": {
+        "snapshot_id": {
+          "type": "string",
+          "pattern": "^egohygiene/(?:\\.github|[a-z0-9][a-z0-9.-]*)@[0-9a-f]{40}$"
+        },
+        "step": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/step"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "source_provenance": {
+          "type": "array",
+          "items": {
+            "$ref": "https://egohygiene.io/schemas/hygiene/repository-intelligence.v1.schema.json#/$defs/source"
+          }
+        },
+        "evidence": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/evidence"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "views": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "horizons",
+        "states",
+        "repositories",
+        "dependencies",
+        "human_review",
+        "drift",
+        "evidence"
+      ],
+      "properties": {
+        "horizons": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "now",
+            "next",
+            "later",
+            "maybe"
+          ],
+          "properties": {
+            "now": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "uniqueItems": true
+            },
+            "next": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "uniqueItems": true
+            },
+            "later": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "uniqueItems": true
+            },
+            "maybe": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "uniqueItems": true
+            }
+          }
+        },
+        "states": {
+          "type": "object",
+          "propertyNames": {
+            "enum": [
+              "proposed",
+              "planned",
+              "ready",
+              "active",
+              "blocked",
+              "paused",
+              "completed",
+              "deferred",
+              "superseded",
+              "optional",
+              "unknown"
+            ]
+          },
+          "additionalProperties": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          }
+        },
+        "repositories": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          }
+        },
+        "dependencies": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "prerequisites",
+            "conditional_parallel_layers",
+            "assertion",
+            "execution_eligibility",
+            "repository_relationships"
+          ],
+          "properties": {
+            "prerequisites": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "uniqueItems": true
+              }
+            },
+            "conditional_parallel_layers": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "uniqueItems": true
+              }
+            },
+            "assertion": {
+              "const": "inferred"
+            },
+            "execution_eligibility": {
+              "const": "not_assessed"
+            },
+            "repository_relationships": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "uniqueItems": true
+              }
+            }
+          }
+        },
+        "human_review": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "unresolved",
+            "source_declared",
+            "account_authentication"
+          ],
+          "properties": {
+            "unresolved": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "uniqueItems": true
+            },
+            "source_declared": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "uniqueItems": true
+            },
+            "account_authentication": {
+              "const": "not_performed"
+            }
+          }
+        },
+        "drift": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "subject",
+              "kind",
+              "state"
+            ],
+            "properties": {
+              "subject": {
+                "type": "string",
+                "minLength": 1
+              },
+              "kind": {
+                "enum": [
+                  "unresolved_repository_reference",
+                  "repository_observation_after_strategy",
+                  "evidence_observation_after_strategy",
+                  "declared_strategy_freshness",
+                  "repository_declaration_freshness"
+                ]
+              },
+              "state": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        },
+        "evidence": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "strategy_sources",
+              "repository_nodes"
+            ],
+            "properties": {
+              "strategy_sources": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "uniqueItems": true
+              },
+              "repository_nodes": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "uniqueItems": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "admission": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema",
+        "owner",
+        "revision",
+        "artifact_path",
+        "artifact_sha256",
+        "schema_sha256",
+        "helper_sha256",
+        "observed_at",
+        "selected_sha256"
+      ],
+      "properties": {
+        "schema": {
+          "const": "egohygiene.relay.public-catalog-admission/v1"
+        },
+        "owner": {
+          "const": "egohygiene/hygiene"
+        },
+        "revision": {
+          "const": "eaee94c059e286530e739fe82a9498afd0a4bf00"
+        },
+        "artifact_path": {
+          "const": "catalog/public-repositories.json"
+        },
+        "artifact_sha256": {
+          "const": "3d45e21d319328aa4b8b05698481d2e65403bcc585d471fe5d394fcc74566201"
+        },
+        "schema_sha256": {
+          "const": "eeb88b6a99de987500b946bd71c987e1fb7d0bd7350f466885c11ac7603c96d8"
+        },
+        "helper_sha256": {
+          "const": "fd3bb2099f2b9040502f19a8e582e4c4100653bd6cf2ea640cc36338dcfc4273"
+        },
+        "observed_at": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "Z$"
+        },
+        "selected_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      }
+    },
+    "ownerContract": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "owner",
+        "revision",
+        "lock_sha256",
+        "schema",
+        "contract_version",
+        "status",
+        "approval"
+      ],
+      "properties": {
+        "owner": {
+          "const": "egohygiene/hygiene"
+        },
+        "revision": {
+          "const": "d51043f1e4d2ddc22ef4534bd0d65c0053afcbda"
+        },
+        "lock_sha256": {
+          "const": "5abaf7d81d5922a0637803d9a489f972db5d160721b3cf977de57308fdbcbc91"
+        },
+        "schema": {
+          "const": "egohygiene.organization-roadmap/v1"
+        },
+        "contract_version": {
+          "const": "1.0.0-alpha.1"
+        },
+        "status": {
+          "const": "proposed"
+        },
+        "approval": {
+          "type": "null"
+        }
+      }
+    }
+  }
+}
