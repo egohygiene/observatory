@@ -1,0 +1,64 @@
+{
+  "capabilities": [
+    {
+      "id": "repository-foundation",
+      "overrides": [],
+      "profile": "minimal",
+      "selection": "required"
+    }
+  ],
+  "capability_defaults": [
+    "repository-foundation"
+  ],
+  "control_repository": {
+    "name": "example-person/.github",
+    "provider": "github"
+  },
+  "display_name": "Synthetic personal source qualification",
+  "distribution": {
+    "id": "example.foundation",
+    "sha256": "0b85bd7ff72cc67458db3001176b3be9ae137bc67df5ed55e34878d834bb9c91",
+    "version": "1.0.0-alpha.1"
+  },
+  "exceptions": [],
+  "id": "example.person",
+  "kind": "User",
+  "policy_selections": [],
+  "privacy": {
+    "private_knowledge": "consumer-owned",
+    "publication": "deny",
+    "visibility": "public"
+  },
+  "provider": {
+    "kind": "User",
+    "login": "example-person",
+    "provider": "github"
+  },
+  "repository_catalog": {
+    "revision": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "sha256": "309dc6349fcd7779285f3285c4c15428ee2ce055fd87aeadb3229323b6c65bb2",
+    "type": "catalog",
+    "uri": "https://example.invalid/observatory-fixtures/personal/catalog.json",
+    "visibility": "public"
+  },
+  "repository_selections": [
+    {
+      "exclude": [],
+      "include": [],
+      "repository": {
+        "name": "example-person/.github",
+        "provider": "github"
+      }
+    },
+    {
+      "exclude": [],
+      "include": [],
+      "repository": {
+        "name": "example-person/shared",
+        "provider": "github"
+      }
+    }
+  ],
+  "schema_version": "egohygiene.organization-consumer/v1",
+  "version": "1.0.0-alpha.1"
+}

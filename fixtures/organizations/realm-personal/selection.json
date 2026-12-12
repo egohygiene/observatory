@@ -1,0 +1,63 @@
+{
+  "as_of": "2026-12-07T00:00:00Z",
+  "consumer_id": "example.personal",
+  "inputs": {
+    "catalog": {
+      "schema_uri": "https://schemas.egohygiene.io/realm/consumer-workspace-catalog.v1.schema.json",
+      "sha256": "62aa0c78958d496fffb20d803a63f3a5d2f22a69cf4d72d6fe3a12d723878fa8",
+      "visibility": "private"
+    },
+    "distribution": {
+      "sha256": "f23059c9e4b08cb68a76fd1764d8902d94910641d969c9ffc72493db0351ce49",
+      "visibility": "private"
+    },
+    "evidence": [
+      {
+        "sha256": "5e8205b2a7421e812d240de769f8abc4d11268e032b2f756f2ab55a2c68d6b28",
+        "visibility": "private"
+      },
+      {
+        "sha256": "0477ab61a7c9b7e1514f44211fb2660590f694881fdd39f5a7d9717e6b545f0e",
+        "visibility": "private"
+      }
+    ],
+    "health_catalog": {
+      "revision": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "schema_uri": "https://egohygiene.io/schemas/hygiene/repository-catalog.v1.schema.json",
+      "sha256": "48ba6105a8085347a9ee0b4bc4d0fcb5fe6f2033d25743ee58b65cd954027e5f",
+      "uri": "https://example.invalid/observatory-fixtures/realm-personal/health-catalog.json",
+      "visibility": "private"
+    },
+    "profile": {
+      "sha256": "04e6d198c62b946e9a86899770279465e91ce26db6c7926dc091f9fffbe4df19",
+      "visibility": "private"
+    },
+    "state": {
+      "sha256": "6882d1bebf91c29203125bc396cc4b838d12f54a71ba555989fe0e457c9a6045",
+      "visibility": "private"
+    }
+  },
+  "repositories": [
+    {
+      "repository": "example-person/private",
+      "represented_commit": "cccccccccccccccccccccccccccccccccccccccc"
+    },
+    {
+      "repository": "example-person/shared",
+      "represented_commit": "cccccccccccccccccccccccccccccccccccccccc"
+    },
+    {
+      "repository": "example-person/unavailable",
+      "represented_commit": "cccccccccccccccccccccccccccccccccccccccc"
+    }
+  ],
+  "schema_version": "egohygiene.observatory.organization-selection/v1alpha1",
+  "source_repositories": [
+    "egohygiene/hygiene",
+    "egohygiene/observatory",
+    "example-person/private",
+    "example-person/shared",
+    "example-person/unavailable"
+  ],
+  "visibility": "private"
+}

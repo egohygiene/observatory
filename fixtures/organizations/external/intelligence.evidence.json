@@ -1,0 +1,77 @@
+{
+  "context": {
+    "catalog_sha256": "0fae43f19a52466abbf1959a22e435f296545b3f430d2a0cddbafffd187c9ecf",
+    "consumer_id": "example.consumer",
+    "distribution": {
+      "id": "example.foundation",
+      "sha256": "0b85bd7ff72cc67458db3001176b3be9ae137bc67df5ed55e34878d834bb9c91",
+      "version": "1.0.0-alpha.1"
+    },
+    "profile": {
+      "id": "example.consumer",
+      "sha256": "e0370dd74b0b26d72f7084ef54e8c9b89893acec71f28f2afdd44d72c268b665",
+      "version": "1.0.0-alpha.1"
+    },
+    "state_sha256": "e6c48e8476f4ffafb1df51023938fb7865faa2080e6d25453a5c1c51b35f6f55"
+  },
+  "kind": "intelligence",
+  "payload": {
+    "contract_version": "1.0.0-alpha.1",
+    "entities": [
+      {
+        "attributes": {
+          "default_branch": "main",
+          "lifecycle": "active"
+        },
+        "canonical_url": "https://github.com/example-consumer/shared",
+        "extensions": {},
+        "freshness": "current",
+        "id": "ri:example-consumer/shared:repository:example-consumer/shared",
+        "key": "example-consumer/shared",
+        "kind": "repository",
+        "provenance": [
+          "source:catalog"
+        ],
+        "repository": "example-consumer/shared",
+        "state": {
+          "assertion": "authoritative",
+          "value": "active"
+        },
+        "title": "Synthetic external shared repository",
+        "visibility": "public"
+      }
+    ],
+    "events": [],
+    "extensions": {},
+    "generator": {
+      "contract": "egohygiene.repository-intelligence/v1",
+      "name": "egohygiene/observatory:synthetic",
+      "version": "0.1.0"
+    },
+    "observed_at": "2026-12-06T12:00:00Z",
+    "projection_id": "example-consumer/shared@cccccccccccccccccccccccccccccccccccccccc",
+    "redactions": [],
+    "relationships": [],
+    "repository": "example-consumer/shared",
+    "represented_commit": "cccccccccccccccccccccccccccccccccccccccc",
+    "schema": "egohygiene.repository-intelligence/v1",
+    "sources": [
+      {
+        "assertion": "authoritative",
+        "freshness": "current",
+        "id": "source:catalog",
+        "kind": "manual",
+        "observed_at": "2026-12-06T12:00:00Z",
+        "repository": "example-consumer/shared",
+        "revision": "cccccccccccccccccccccccccccccccccccccccc",
+        "url": "https://github.com/example-consumer/shared/tree/cccccccccccccccccccccccccccccccccccccccc",
+        "visibility": "public"
+      }
+    ],
+    "visibility": "public"
+  },
+  "repository": "example-consumer/shared",
+  "represented_commit": "cccccccccccccccccccccccccccccccccccccccc",
+  "schema_version": "egohygiene.observatory.organization-evidence/v1alpha1",
+  "visibility": "public"
+}

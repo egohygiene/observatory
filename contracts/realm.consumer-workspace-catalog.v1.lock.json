@@ -1,0 +1,10 @@
+{
+  "schema_version": "observatory.realm-catalog-pin/v1alpha1",
+  "schema_uri": "https://schemas.egohygiene.io/realm/consumer-workspace-catalog.v1.schema.json",
+  "source_repository": "egohygiene/realm",
+  "source_revision": "4079c0b5c6a4d696bc900a03f47021421df48ce3",
+  "source_path": "schemas/consumer-workspace-catalog.v1.schema.json",
+  "sha256": "e9e6c70261e331cfe4eeffecf0762039be208e12bc2f5ec56467d71a1db92372",
+  "source_state": "proposed-source-schema; not a released adapter",
+  "retained_path": "src/observatory/data/realm.consumer-workspace-catalog.v1.schema.json"
+}

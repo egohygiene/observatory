@@ -1,0 +1,52 @@
+{
+  "distribution": {
+    "id": "example.foundation",
+    "sha256": "0b85bd7ff72cc67458db3001176b3be9ae137bc67df5ed55e34878d834bb9c91",
+    "version": "1.0.0-alpha.1"
+  },
+  "evidence": [],
+  "generated": true,
+  "profile": {
+    "id": "example.consumer",
+    "sha256": "e0370dd74b0b26d72f7084ef54e8c9b89893acec71f28f2afdd44d72c268b665",
+    "version": "1.0.0-alpha.1"
+  },
+  "repositories": [
+    {
+      "capabilities": [
+        {
+          "artifact_sha256": "d55ae7d18eb66072666ba76994bf4e4a3985bbe55eff8f75e11c46cb8b051f06",
+          "evidence": [],
+          "id": "repository-foundation",
+          "status": "planned"
+        }
+      ],
+      "exceptions": [],
+      "native_state": [],
+      "ownership": [],
+      "repository": {
+        "name": "example-consumer/.github",
+        "provider": "github"
+      }
+    },
+    {
+      "capabilities": [
+        {
+          "artifact_sha256": "d55ae7d18eb66072666ba76994bf4e4a3985bbe55eff8f75e11c46cb8b051f06",
+          "evidence": [],
+          "id": "repository-foundation",
+          "status": "planned"
+        }
+      ],
+      "exceptions": [],
+      "native_state": [],
+      "ownership": [],
+      "repository": {
+        "name": "example-consumer/shared",
+        "provider": "github"
+      }
+    }
+  ],
+  "rollback": null,
+  "schema_version": "egohygiene.organization-resolved-state/v1"
+}
