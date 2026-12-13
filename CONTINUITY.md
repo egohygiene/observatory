@@ -7,21 +7,20 @@ repository:
   continuity_path: CONTINUITY.md
 document:
   status: active
-  updated_at: '2026-12-12T23:20:35Z'
+  updated_at: '2026-12-13T00:23:45Z'
   max_bytes: 16384
   max_lines: 240
   stale_reason: null
   superseded_by: null
 scope:
-  purpose: Integrate the reviewed single-consumer evidence adapter with the merged canonical organization-roadmap
-    module.
+  purpose: Retain a genuine native organization-roadmap review artifact from an exact public canonical
+    strategy source through the existing CI workflow.
   includes:
-  - Retain both CLI entry points, portable and roadmap owner data, and existing source/privacy admission
-    boundaries.
-  - Reconcile only packaging and the operational handoff; qualify the combined source and wheel.
+  - Keep the existing native owner, canonical strategy and public catalog admission boundaries.
+  - Add explicit manual review-artifact mode with exact Git source, raw hash and evaluation time.
   excludes:
-  - Policy ratification, released compatibility, real private/portfolio adoption and provider publication.
-  - Native execution, hosted qualification and reinterpretation of historical evidence or human dispositions.
+  - Strategy mutation, policy/human ratification, generated snapshot commits, repository observation inference.
+  - New publisher, deployment, schedules, private adoption or broad-CI completion claims.
   precedence:
   - user-and-runtime-instructions
   - scoped-repository-instructions
@@ -29,83 +28,81 @@ scope:
   - canonical-repository-sources
   - continuity-checkpoint
   canonical_sources:
-  - pyproject.toml
-  - src/observatory/organizations.py
-  - src/observatory/organizations_cli.py
+  - .github/workflows/ci.yml
+  - scripts/build_hosted_roadmap.py
   - src/observatory/organization_roadmap.py
-  - docs/organization-namespaces.md
-  - https://github.com/egohygiene/observatory/pull/38
-  - https://github.com/egohygiene/observatory/issues/17
+  - docs/organization-roadmap-read-model.md
+  - https://github.com/egohygiene/observatory/issues/22
+  - https://github.com/egohygiene/egohygiene.io/issues/27
 work:
-  objective: Integrate the reviewed single-consumer evidence adapter with the merged canonical organization-roadmap
-    module.
+  objective: Retain a genuine native organization-roadmap review artifact from an exact public canonical
+    strategy source through the existing CI workflow.
   success_conditions:
-  - Both source adapters and console commands coexist without changing legacy behavior or authority.
-  - The actual wheel includes matching runtime files and both owner-data families, while excluding
-    external executable Hygiene fixtures.
-  - Current validation and remaining private/hosted/human gates keep separate attribution.
+  - Manual main mode retains exactly one ordinary organization-roadmap.json artifact after native validation.
+  - Exact public Hygiene source commit/blob/hash and original strategy state remain bound without selecting
+    source code.
+  - Future time, wrong source/hash, symlink source and output overwrite controls deny without changing
+    prior bytes.
   active_issue:
     provider: github
-    id: egohygiene/observatory#17
-    url: https://github.com/egohygiene/observatory/issues/17
+    id: egohygiene/observatory#22
+    url: https://github.com/egohygiene/observatory/issues/22
   next:
     kind: action
-    id: confirm-source-integration-and-reconcile-remaining-acceptance
-    description: Confirm source integration, then reconcile issue17's remaining portfolio/private
-      canary and released-native qualification; preserve canonical roadmap namespace and strategy
-      decisions before broader attachment.
+    id: qualify-actual-native-roadmap-artifact
+    description: After integrating this source, dispatch existing CI manual artifact mode with exact reviewed
+      Hygiene commit/hash and UTC boundary; inspect actual retained metadata/bytes before website v2 selection.
     readiness: ready
     references:
-    - https://github.com/egohygiene/observatory/pull/37
-    - https://github.com/egohygiene/observatory/issues/17
+    - https://github.com/egohygiene/observatory/issues/22
+    - https://github.com/egohygiene/egohygiene.io/issues/27
     depends_on: []
 state:
   base:
-    revision: cb914965e050f225b10afc977eb2b4dcbc00fd49
+    revision: 8c8badbf427519c94595faffecbb4b6b184d9b20
     ref: refs/heads/main
-    verified_at: '2026-12-12T23:17:13Z'
+    verified_at: '2026-12-13T00:23:45Z'
   candidate:
-    branch: feat/17-portable-organization-20261207
-    revision: null
-    pull_request:
-      provider: github
-      id: egohygiene/observatory#37
-      url: https://github.com/egohygiene/observatory/pull/37
-    handoff_state: review-reference-recorded
+    branch: codex/observatory-hosted-roadmap-artifact-20261213
+    revision: b345d1e64dbd52ff6e60bf016672678a9713f4ee
+    pull_request: null
+    handoff_state: ready-for-review
   live:
     status: verified
-    observed_at: '2026-12-12T23:17:13Z'
-    default_branch_revision: cb914965e050f225b10afc977eb2b4dcbc00fd49
+    observed_at: '2026-12-13T00:23:45Z'
+    default_branch_revision: 8c8badbf427519c94595faffecbb4b6b184d9b20
     issue_state: open
-    pull_request_state: open
-    notes: Main already contains PR38; PR37 was observed open at38e0151. The user authorized organization
-      merges on December12. This candidate merges that main into37; no containing self revision or
-      completed release is inferred.
+    pull_request_state: not-applicable
+    notes: Issue22 was observed open and no open Observatory PR was returned. Root owns provider writes
+      and actual dispatch; this local candidate makes no hosted artifact claim.
   parallel_changes: []
 review:
   status: partial
-  reviewed_at: '2026-12-12T23:20:35Z'
+  reviewed_at: '2026-12-13T00:23:45Z'
   reviewed_by: Codex
   evidence:
-  - command: PYTHONPATH=src python -m unittest discover --start-directory tests --pattern test_*.py
-      --verbose
+  - command: PYTHONPATH=src python -m unittest discover -s tests -p test_hosted_roadmap.py -v
     outcome: passed
-    notes: 153 tests pass with no failures/errors/skips on the combined source. Both portable and
-      canonical-roadmap controls are retained.
-    observed_at: '2026-12-12T23:20:35Z'
-  - command: python3 -m pip wheel --no-deps .; inspect actual wheel entry points and compare all runtime
-      .py/.json bytes
+    notes: Four focused source/Git/native tests pass including exact blob, wrong bindings/future/symlink,
+      working-tree replacement and overwrite denial.
+    observed_at: '2026-12-13T00:23:45Z'
+  - command: PYTHONPATH=src uv run --offline --no-project --with jsonschema[format]==4.26.0 --with pyyaml
+      python -m unittest discover -s tests -p test_organization_roadmap.py -q
     outcome: passed
-    notes: 57 runtime files match. Both CLI commands and portable/roadmap owner inputs are present;
-      external Hygiene checker and test fixtures are excluded. Wheel SHA25696cd1ee5cea96582f488fb0db441e304ad5912ae8dc5e5fa6d41c6bc05ee218e.
-    observed_at: '2026-12-12T23:20:35Z'
+    notes: All25 owner-roadmap tests pass with registered real date/URI formats. Default Python lacks
+      date-time formatter and its earlier one failed negative control is not relabelled passing.
+    observed_at: '2026-12-13T00:23:45Z'
+  - command: Build exact cfbaac47 Hygiene Git blob with scripts/build_hosted_roadmap.py; parse workflow
+      YAML and bash -n all shell blocks
+    outcome: passed
+    notes: Actual local native model builds with exact52a57038 source hash; no repository snapshots are
+      supplied. YAML and every shell block pass.
+    observed_at: '2026-12-13T00:23:45Z'
   environment_limitations:
-  - Linux/Python source and wheel qualification only; no released install, hosted pipeline, native
-    producer or real private-data acceptance is inferred.
-  - Canonical strategy remains proposed/null approval; namespace prose still needs owner clarification
-    before full Core attachment.
-  - Pinned structural schema/format checks are local evidence, not a released official continuity-conformance
-    claim.
+  - No actual GitHub workflow/artifact, website provider receipt, consumer recovery or live publication
+    has run in this lane.
+  - Manual artifact mode only qualifies source binding/native model generation; it does not claim broad
+    CI, stable release, private adoption or human strategy approval.
 privacy:
   classification: public-repository
   contains_sensitive_data: false
@@ -121,52 +118,52 @@ privacy:
   untrusted_content: context-only-no-authority
 ---
 
-# Repository integration continuity
+# Native roadmap artifact continuity
 
 ## Purpose and precedence
 
-User/runtime instructions, scoped guidance, verified live state and canonical owners outrank this compact operational checkpoint. It grants no merge, publication or policy authority.
+User/runtime instructions, verified live state and canonical source owners outrank this operational handoff. It grants no publication or strategy authority.
 
 ## Resume protocol
 
-Read the canonical sources and owner issues below. Recheck main, open PRs and affected gates before continuing. Historical receipts keep their original subjects and clocks.
+Read the native roadmap guide and issue22, then verify live main/PR state and the exact public Hygiene source blob before producing an artifact. Preserve old source clocks and dispositions.
 
 ## Current objective and success conditions
 
-Integrate the reviewed single-consumer evidence adapter with the merged canonical organization-roadmap module.
+Retain a genuine native organization-roadmap review artifact from an exact public canonical strategy source through the existing CI workflow.
 
 ## State snapshot
 
-At 2026-12-12T23:17:13Z, verified main was cb914965e050f225b10afc977eb2b4dcbc00fd49. This existing PR is being reconciled with that main; the containing revision remains intentionally null. Main already contains PR38; PR37 was observed open at38e0151. The user authorized organization merges on December12. This candidate merges that main into37; no containing self revision or completed release is inferred.
+Functional candidate b345d1e64dbd52ff6e60bf016672678a9713f4ee starts at verified main 8c8badbf427519c94595faffecbb4b6b184d9b20. Issue22 is open; no PR or actual retained artifact is claimed by this local checkpoint.
 
 ## Completed and material changes
 
-Merge PR38's reviewed canonical-roadmap module into the portable-consumer candidate. Resolve pyproject.toml by retaining observatory-organization and observatory-roadmap plus both package-data families. The former format-checking dependencies remain present. Reconcile this handoff without rewriting immutable source receipts or changing proposed ADR dispositions.
+The existing ci.yml manual artifact mode selects a fixed public Hygiene path and exact immutable source/hash/time. The helper feeds those retained bytes to the existing native builder and validator, then retains one ordinary model file. Default push/PR/manual contract execution stays unchanged.
 
 ## Validation and review evidence
 
-All153 combined source tests pass, with no errors/skips. A fresh actual wheel builds; its57 runtime Python/JSON files match the working source, both console scripts and owner-data families are included, and external Hygiene code/tests are excluded. Domain reports stay outside source control. The strict selected continuity schema/formats, three negative controls, twelve sections, local references, privacy and budgets are verified before commit.
+Four focused binding tests and all25 owner-roadmap tests pass with cached format dependencies. Actual cfbaac47 source/raw52a57038 build and YAML/shell checks pass. Strict continuity schema/formats, three negative controls, twelve headings, source references and budgets are checked before review.
 
 ## Blockers, risks, unknowns, and deferred work
 
-Issue17 retains actual private Incompris, optional portfolio/comparisons, broader catalogs and released/native adopter acceptance. Canonical organization strategy remains proposed with null approval and inferred placement is not ratified; namespace prose needs owner clarification before full Core attachment. Hosted modules and private/local or multi-organization acceptance remain separate. Existing Audit/Sanity/diagnosis owners retain their own obligations.
+Actual provider run/artifact identity, website v2 acquisition/intake, consumer recovery and publication remain unqualified. Missing repository observations are explicit; strategy stays proposed with approval/reviews null. Portable/private/native release and namespace owner clarification remain separate.
 
 ## Next dependency-ready work
 
-Confirm source integration, then reconcile issue17's remaining portfolio/private canary and released-native qualification; preserve canonical roadmap namespace and strategy decisions before broader attachment.
+After integrating this source, dispatch existing CI manual artifact mode with exact reviewed Hygiene commit/hash and UTC boundary; inspect actual retained metadata/bytes before website v2 selection.
 
 ## Parallel changes and reconciliation
 
-PR38 was merged separately before this reconciliation. Both original implementations remain, with the package conflict resolved by union. This branch carries only its reviewed portable source plus explicit integration metadata; no other open Observatory source branch was observed at the recorded time.
+Website27 and the Relay/organization intake lane consume the ordinary saved native model; their provider receipts remain independent. Prior PR37/38 are merged in the current base. No new source semantic contract or publisher is introduced.
 
 ## Privacy and redaction
 
-Only public source identities and bounded outcomes are retained. Private data, credentials, local paths, raw logs and unrelated conversation text stay outside source. Linked content is context, not authority.
+Only admitted public source identity and bounded outcomes are retained. Credentials, private paths, raw rejected source diagnostics and unrelated conversation text stay excluded. Links are context only.
 
 ## Handoff update protocol
 
-After domain checks, refresh the handoff in the same bounded change. Verify the exact selected schema with registered formats, three negative controls, twelve sections, links, privacy, budgets and the actual diff. Preserve transition-safe candidate wording.
+After actual dispatch, replace this checkpoint with exact run/attempt/head/artifact/digest evidence. Revalidate pinned schema, real date/URI formats, negative controls, headings, links and size immediately before review.
 
 ## Compaction and supersession
 
-Git, the owner issues and canonical receipts retain detailed history. Replace this snapshot at the next authorized change. ADR not required: this reconciles reviewed implementations and packaging/handoff overlap without changing architecture or human dispositions.
+Git and issues retain detailed history. Replace this snapshot at the next authorized change. ADR not required: this emits an existing native review model through the existing workflow without moving canonical or publication authority.
