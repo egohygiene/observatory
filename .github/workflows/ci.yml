@@ -6,6 +6,20 @@ on:
     branches:
       - main
   workflow_dispatch:
+    inputs:
+      roadmap_artifact:
+        description: Build only the real public organization-roadmap review artifact.
+        type: boolean
+        default: false
+      strategy_revision:
+        description: Exact reviewed Hygiene commit containing organization/roadmap.v1.json.
+        type: string
+      strategy_sha256:
+        description: SHA-256 of the exact reviewed strategy Git blob.
+        type: string
+      roadmap_as_of:
+        description: Explicit UTC model evaluation boundary, YYYY-MM-DDTHH:MM:SSZ.
+        type: string
 
 permissions:
   contents: read
@@ -16,6 +30,7 @@ concurrency:
 
 jobs:
   contracts:
+    if: ${{ !inputs.roadmap_artifact }}
     name: Contracts and snapshots
     runs-on: ubuntu-24.04
     timeout-minutes: 10
@@ -78,3 +93,62 @@ jobs:
             --evidence fixtures/health/observatory.repository-evidence.input.json \
             --as-of 2026-09-02T12:00:00Z \
             --output "${temporary_directory}/organization-health"
+
+  roadmap-artifact:
+    name: Retain the exact native public roadmap model
+    if: >-
+      github.event_name == 'workflow_dispatch' && inputs.roadmap_artifact &&
+      github.repository == 'egohygiene/observatory' &&
+      github.event.repository.visibility == 'public' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    outputs:
+      artifact-id: ${{ steps.upload.outputs.artifact-id }}
+      artifact-digest: ${{ steps.upload.outputs.artifact-digest }}
+      model-sha256: ${{ steps.model.outputs.model-sha256 }}
+    steps:
+      - name: Read the exact model owner source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+          fetch-depth: 1
+      - name: Read the exact public strategy source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: egohygiene/hygiene
+          ref: ${{ inputs.strategy_revision }}
+          path: .roadmap-strategy-source
+          persist-credentials: false
+          fetch-depth: 1
+      - name: Select Python
+        uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7.0.0
+        with:
+          python-version: "3.13"
+      - name: Bind source bytes and build through the native owner
+        id: model
+        env:
+          STRATEGY_REVISION: ${{ inputs.strategy_revision }}
+          STRATEGY_SHA256: ${{ inputs.strategy_sha256 }}
+          ROADMAP_AS_OF: ${{ inputs.roadmap_as_of }}
+          PYTHONPATH: src
+        shell: bash
+        run: |
+          set -euo pipefail
+          model_directory="$(mktemp -d "${RUNNER_TEMP}/organization-roadmap.XXXXXX")"
+          python scripts/build_hosted_roadmap.py \
+            --source-root .roadmap-strategy-source \
+            --source-revision "$STRATEGY_REVISION" --source-sha256 "$STRATEGY_SHA256" \
+            --as-of "$ROADMAP_AS_OF" --output "$model_directory/organization-roadmap.json"
+          python -m observatory.organization_roadmap_cli validate \
+            --snapshot "$model_directory/organization-roadmap.json"
+          echo "directory=$model_directory" >> "$GITHUB_OUTPUT"
+          echo "model-sha256=$(sha256sum "$model_directory/organization-roadmap.json" | cut -d ' ' -f 1)" >> "$GITHUB_OUTPUT"
+      - name: Retain the single native model as an ordinary review artifact
+        id: upload
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.0
+        with:
+          name: organization-roadmap-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ steps.model.outputs.directory }}/organization-roadmap.json
+          if-no-files-found: error
+          retention-days: 30
