@@ -145,3 +145,39 @@ The original 16 RI goldens remain unchanged. A prior 118-test run passed before
 the final module-only guard repair; it is not relabeled as an exact-head broad
 qualification. Hosted artifact selection, website v2 integration, private/local
 consumer adoption, publication and stable-release acceptance remain separate.
+
+
+## Existing CI manual retained artifact — 2026-12-13
+
+The existing `ci.yml` workflow now has an explicit `roadmap_artifact` manual mode
+on public canonical main. It runs only source binding, native build and saved
+validation; the ordinary contract job remains unchanged for push/PR/default
+manual runs. This review-artifact mode is not a passing broad-CI qualification.
+It requires full immutable `strategy_revision`, raw `strategy_sha256` and an
+explicit UTC `roadmap_as_of` which cannot be in the future. Source owner and
+path stay fixed to public Hygiene `organization/roadmap.v1.json`.
+
+The helper reads a regular Git blob at the exact checked-out SHA, checks the
+raw byte hash, then invokes the existing native builder and saved-model
+validator. Working-tree replacement cannot replace that selected blob. No
+source program, fixture snapshot, repository observation or strategic approval
+is selected. The initial hosted model therefore retains missing repository
+observations and original proposed/null-review source state.
+
+The only retained ordinary artifact is
+`organization-roadmap-v1-<run>-<attempt>`, containing exactly
+`organization-roadmap.json`. Its raw SHA is exposed by the producing job; the
+actual ordinary ZIP identity/digest and canonical run/attempt/head must be
+selected independently by the website. This adds no schedule, publisher,
+deployment, repository adoption, strategy mutation or normalized snapshot commit.
+
+Functional source `b345d1e64dbd52ff6e60bf016672678a9713f4ee` passes four focused
+Git/source/hash/future-time/symlink/overwrite controls and all 25 existing owner
+roadmap tests with the exact cached JSON Schema format runtime. YAML and every
+workflow shell block parse. An actual local build from Hygiene
+`cfbaac470019bc17c3fd8ecefef65e30bccdeb69` binds raw strategy SHA-256
+`52a57038a299dd7eb0aea530edf7485c3f0b778dfe7869e58cf865c9864bd72e` and
+passes native validation. Default Python's absent date-time formatter caused
+one earlier schema negative control to fail; the format-enabled runtime passes.
+Actual GitHub job/artifact, website transport/intake, consumer recovery and live
+publication remain separate evidence until the producing run is inspected.
