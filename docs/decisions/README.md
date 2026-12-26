@@ -8,6 +8,7 @@ those records.
 | ID | Title | Status | Date | Record |
 | --- | --- | --- | --- | --- |
 | ADR-0007 | Bind one portable consumer around existing observation engines | proposed | 2026-12-07 | [Record](ADR-0007-single-consumer-observation.md) |
+| ADR-0008 | Separate external estimates from canonical repository facts | proposed | 2026-12-26 | [Record](ADR-0008-external-signals.md) |
 
 Legacy ADR-0001 through ADR-0006 remain indexed in the original document.
 [Policy reference](policy-reference.json) selects accepted Hygiene policy 1.2.0
