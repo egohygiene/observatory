@@ -1,0 +1,630 @@
+{
+  "as_of": "2026-12-26T11:28:40Z",
+  "claim": {
+    "attribution": "local-pilot",
+    "id": "benchmark.synthetic",
+    "procedure": "example",
+    "qualification": "provenance-structure-only-not-independent-verification",
+    "repository": "egohygiene/observatory",
+    "revision": "d475f95ce8b6d899a40418397b96abb9201b5e90",
+    "sha256": "d85d57c71463bcd7b25d0dd302f36c600ab3674810657a386f68c55949eb4d64",
+    "state": "reported",
+    "subject": "observatory",
+    "valid_until": "2027-06-30T23:59:59Z",
+    "verified_at": "2026-12-26T11:28:38Z"
+  },
+  "runs": [
+    {
+      "agent": "fixture-v1",
+      "condition": "baseline",
+      "configuration": "mock-v1",
+      "dataset": "simulation-v1",
+      "environment": "synthetic",
+      "fixture": "synthetic-v1",
+      "id": "case-0",
+      "model": "test-v1",
+      "reason": "finished",
+      "revision": "d475f95ce8b6d899a40418397b96abb9201b5e90",
+      "seed": 42,
+      "status": "completed",
+      "task": "example-v1",
+      "values": {
+        "billed_usd": {
+          "declared": "provider-reported",
+          "state": "provider-reported",
+          "value": 0.12
+        },
+        "cache_hits": {
+          "declared": "stale",
+          "state": "stale",
+          "value": 3
+        },
+        "local_usd": {
+          "declared": "estimated",
+          "state": "estimated",
+          "value": 0.1
+        },
+        "protected_recall": {
+          "declared": "inferred",
+          "state": "inferred",
+          "value": 0.9
+        },
+        "retries": {
+          "declared": "measured",
+          "state": "reported",
+          "value": 0
+        },
+        "success": {
+          "declared": "verified",
+          "state": "reported",
+          "value": 1
+        },
+        "tokens": {
+          "declared": "measured",
+          "state": "reported",
+          "value": 100
+        }
+      }
+    },
+    {
+      "agent": "fixture-v1",
+      "condition": "stock",
+      "configuration": "mock-v1",
+      "dataset": "simulation-v1",
+      "environment": "synthetic",
+      "fixture": "synthetic-v1",
+      "id": "case-1",
+      "model": "test-v1",
+      "reason": "timeout",
+      "revision": "d475f95ce8b6d899a40418397b96abb9201b5e90",
+      "seed": 42,
+      "status": "failed",
+      "task": "example-v1",
+      "values": {
+        "billed_usd": {
+          "declared": "unknown",
+          "state": "unknown",
+          "value": null
+        },
+        "cache_hits": {
+          "declared": "unknown",
+          "state": "unknown",
+          "value": null
+        },
+        "local_usd": {
+          "declared": "unknown",
+          "state": "unknown",
+          "value": null
+        },
+        "protected_recall": {
+          "declared": "unknown",
+          "state": "unknown",
+          "value": null
+        },
+        "retries": {
+          "declared": "measured",
+          "state": "reported",
+          "value": 1
+        },
+        "success": {
+          "declared": "unknown",
+          "state": "unknown",
+          "value": null
+        },
+        "tokens": {
+          "declared": "unknown",
+          "state": "unknown",
+          "value": null
+        }
+      }
+    },
+    {
+      "agent": "fixture-v1",
+      "condition": "experimental",
+      "configuration": "mock-v1",
+      "dataset": "simulation-v1",
+      "environment": "synthetic",
+      "fixture": "synthetic-v1",
+      "id": "case-2",
+      "model": "test-v1",
+      "reason": "budget",
+      "revision": "d475f95ce8b6d899a40418397b96abb9201b5e90",
+      "seed": 42,
+      "status": "cancelled",
+      "task": "example-v1",
+      "values": {
+        "billed_usd": {
+          "declared": "unknown",
+          "state": "unknown",
+          "value": null
+        },
+        "cache_hits": {
+          "declared": "unknown",
+          "state": "unknown",
+          "value": null
+        },
+        "local_usd": {
+          "declared": "unknown",
+          "state": "unknown",
+          "value": null
+        },
+        "protected_recall": {
+          "declared": "unknown",
+          "state": "unknown",
+          "value": null
+        },
+        "retries": {
+          "declared": "measured",
+          "state": "reported",
+          "value": 0
+        },
+        "success": {
+          "declared": "unknown",
+          "state": "unknown",
+          "value": null
+        },
+        "tokens": {
+          "declared": "unknown",
+          "state": "unknown",
+          "value": null
+        }
+      }
+    },
+    {
+      "agent": "fixture-v1",
+      "condition": "ablation",
+      "configuration": "mock-v1",
+      "dataset": "simulation-v1",
+      "environment": "synthetic",
+      "fixture": "synthetic-v1",
+      "id": "case-3",
+      "model": "test-v1",
+      "reason": "wrong-version",
+      "revision": "d475f95ce8b6d899a40418397b96abb9201b5e90",
+      "seed": 42,
+      "status": "excluded",
+      "task": "example-v1",
+      "values": {
+        "billed_usd": {
+          "declared": "unknown",
+          "state": "unknown",
+          "value": null
+        },
+        "cache_hits": {
+          "declared": "unknown",
+          "state": "unknown",
+          "value": null
+        },
+        "local_usd": {
+          "declared": "unknown",
+          "state": "unknown",
+          "value": null
+        },
+        "protected_recall": {
+          "declared": "unknown",
+          "state": "unknown",
+          "value": null
+        },
+        "retries": {
+          "declared": "measured",
+          "state": "reported",
+          "value": 0
+        },
+        "success": {
+          "declared": "unknown",
+          "state": "unknown",
+          "value": null
+        },
+        "tokens": {
+          "declared": "unknown",
+          "state": "unknown",
+          "value": null
+        }
+      }
+    },
+    {
+      "agent": "fixture-v1",
+      "condition": "baseline",
+      "configuration": "mock-v1",
+      "dataset": "simulation-v1",
+      "environment": "synthetic",
+      "fixture": "synthetic-v1",
+      "id": "case-4",
+      "model": "test-v1",
+      "reason": "no-input",
+      "revision": "d475f95ce8b6d899a40418397b96abb9201b5e90",
+      "seed": 43,
+      "status": "passthrough",
+      "task": "example-v1",
+      "values": {
+        "billed_usd": {
+          "declared": "unknown",
+          "state": "unknown",
+          "value": null
+        },
+        "cache_hits": {
+          "declared": "unknown",
+          "state": "unknown",
+          "value": null
+        },
+        "local_usd": {
+          "declared": "unknown",
+          "state": "unknown",
+          "value": null
+        },
+        "protected_recall": {
+          "declared": "unknown",
+          "state": "unknown",
+          "value": null
+        },
+        "retries": {
+          "declared": "measured",
+          "state": "reported",
+          "value": 0
+        },
+        "success": {
+          "declared": "unknown",
+          "state": "unknown",
+          "value": null
+        },
+        "tokens": {
+          "declared": "unknown",
+          "state": "unknown",
+          "value": null
+        }
+      }
+    },
+    {
+      "agent": "fixture-v1",
+      "condition": "stock",
+      "configuration": "mock-v1",
+      "dataset": "simulation-v1",
+      "environment": "synthetic",
+      "fixture": "synthetic-v1",
+      "id": "case-5",
+      "model": "test-v1",
+      "reason": "finished",
+      "revision": "d475f95ce8b6d899a40418397b96abb9201b5e90",
+      "seed": 43,
+      "status": "completed",
+      "task": "example-v1",
+      "values": {
+        "billed_usd": {
+          "declared": "unknown",
+          "state": "unknown",
+          "value": null
+        },
+        "cache_hits": {
+          "declared": "unknown",
+          "state": "unknown",
+          "value": null
+        },
+        "local_usd": {
+          "declared": "unknown",
+          "state": "unknown",
+          "value": null
+        },
+        "protected_recall": {
+          "declared": "unknown",
+          "state": "unknown",
+          "value": null
+        },
+        "retries": {
+          "declared": "measured",
+          "state": "reported",
+          "value": 0
+        },
+        "success": {
+          "declared": "unknown",
+          "state": "unknown",
+          "value": null
+        },
+        "tokens": {
+          "declared": "unknown",
+          "state": "unknown",
+          "value": null
+        }
+      }
+    }
+  ],
+  "schema": "observatory.benchmark-comparison/v1",
+  "summaries": [
+    {
+      "condition": "baseline",
+      "metrics": {
+        "billed_usd": {
+          "groups": [
+            {
+              "observed": {
+                "mean": 0.12,
+                "median": 0.12,
+                "n": 1,
+                "range": [
+                  0.12,
+                  0.12
+                ]
+              },
+              "paired_delta": {
+                "mean": null,
+                "median": null,
+                "n": 0,
+                "range": null
+              },
+              "state": "provider-reported"
+            }
+          ],
+          "missing": 1
+        },
+        "cache_hits": {
+          "groups": [],
+          "missing": 1
+        },
+        "local_usd": {
+          "groups": [
+            {
+              "observed": {
+                "mean": 0.1,
+                "median": 0.1,
+                "n": 1,
+                "range": [
+                  0.1,
+                  0.1
+                ]
+              },
+              "paired_delta": {
+                "mean": null,
+                "median": null,
+                "n": 0,
+                "range": null
+              },
+              "state": "estimated"
+            }
+          ],
+          "missing": 1
+        },
+        "protected_recall": {
+          "groups": [
+            {
+              "observed": {
+                "mean": 0.9,
+                "median": 0.9,
+                "n": 1,
+                "range": [
+                  0.9,
+                  0.9
+                ]
+              },
+              "paired_delta": {
+                "mean": null,
+                "median": null,
+                "n": 0,
+                "range": null
+              },
+              "state": "inferred"
+            }
+          ],
+          "missing": 1
+        },
+        "retries": {
+          "groups": [
+            {
+              "observed": {
+                "mean": 0.0,
+                "median": 0,
+                "n": 1,
+                "range": [
+                  0,
+                  0
+                ]
+              },
+              "paired_delta": {
+                "mean": null,
+                "median": null,
+                "n": 0,
+                "range": null
+              },
+              "state": "reported"
+            }
+          ],
+          "missing": 0
+        },
+        "success": {
+          "groups": [
+            {
+              "observed": {
+                "mean": 1.0,
+                "median": 1,
+                "n": 1,
+                "range": [
+                  1,
+                  1
+                ]
+              },
+              "paired_delta": {
+                "mean": null,
+                "median": null,
+                "n": 0,
+                "range": null
+              },
+              "state": "reported"
+            }
+          ],
+          "missing": 1
+        },
+        "tokens": {
+          "groups": [
+            {
+              "observed": {
+                "mean": 100.0,
+                "median": 100,
+                "n": 1,
+                "range": [
+                  100,
+                  100
+                ]
+              },
+              "paired_delta": {
+                "mean": null,
+                "median": null,
+                "n": 0,
+                "range": null
+              },
+              "state": "reported"
+            }
+          ],
+          "missing": 1
+        }
+      },
+      "runs": 2,
+      "status": {
+        "cancelled": 0,
+        "completed": 1,
+        "excluded": 0,
+        "failed": 0,
+        "passthrough": 1
+      }
+    },
+    {
+      "condition": "stock",
+      "metrics": {
+        "billed_usd": {
+          "groups": [],
+          "missing": 2
+        },
+        "cache_hits": {
+          "groups": [],
+          "missing": 2
+        },
+        "local_usd": {
+          "groups": [],
+          "missing": 2
+        },
+        "protected_recall": {
+          "groups": [],
+          "missing": 2
+        },
+        "retries": {
+          "groups": [
+            {
+              "observed": {
+                "mean": 0.0,
+                "median": 0,
+                "n": 1,
+                "range": [
+                  0,
+                  0
+                ]
+              },
+              "paired_delta": {
+                "mean": null,
+                "median": null,
+                "n": 0,
+                "range": null
+              },
+              "state": "reported"
+            }
+          ],
+          "missing": 0
+        },
+        "success": {
+          "groups": [],
+          "missing": 2
+        },
+        "tokens": {
+          "groups": [],
+          "missing": 2
+        }
+      },
+      "runs": 2,
+      "status": {
+        "cancelled": 0,
+        "completed": 1,
+        "excluded": 0,
+        "failed": 1,
+        "passthrough": 0
+      }
+    },
+    {
+      "condition": "experimental",
+      "metrics": {
+        "billed_usd": {
+          "groups": [],
+          "missing": 1
+        },
+        "cache_hits": {
+          "groups": [],
+          "missing": 1
+        },
+        "local_usd": {
+          "groups": [],
+          "missing": 1
+        },
+        "protected_recall": {
+          "groups": [],
+          "missing": 1
+        },
+        "retries": {
+          "groups": [],
+          "missing": 0
+        },
+        "success": {
+          "groups": [],
+          "missing": 1
+        },
+        "tokens": {
+          "groups": [],
+          "missing": 1
+        }
+      },
+      "runs": 1,
+      "status": {
+        "cancelled": 1,
+        "completed": 0,
+        "excluded": 0,
+        "failed": 0,
+        "passthrough": 0
+      }
+    },
+    {
+      "condition": "ablation",
+      "metrics": {
+        "billed_usd": {
+          "groups": [],
+          "missing": 1
+        },
+        "cache_hits": {
+          "groups": [],
+          "missing": 1
+        },
+        "local_usd": {
+          "groups": [],
+          "missing": 1
+        },
+        "protected_recall": {
+          "groups": [],
+          "missing": 1
+        },
+        "retries": {
+          "groups": [],
+          "missing": 0
+        },
+        "success": {
+          "groups": [],
+          "missing": 1
+        },
+        "tokens": {
+          "groups": [],
+          "missing": 1
+        }
+      },
+      "runs": 1,
+      "status": {
+        "cancelled": 0,
+        "completed": 0,
+        "excluded": 1,
+        "failed": 0,
+        "passthrough": 0
+      }
+    }
+  ]
+}

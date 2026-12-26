@@ -1,0 +1,97 @@
+{
+  "schema": "egohygiene.claim-provenance/v1",
+  "version": "1.0.0-alpha.1",
+  "id": "benchmark.catalog-size",
+  "kind": "benchmark",
+  "state": "measured",
+  "visibility": "public",
+  "subject": {
+    "id": "observatory",
+    "repository": "egohygiene/observatory",
+    "component": "catalog",
+    "revision": "d475f95ce8b6d899a40418397b96abb9201b5e90",
+    "tag": null,
+    "released_version": null
+  },
+  "statement": "The unmodified catalog size is the byte baseline for the paired representation pilot.",
+  "environment": {
+    "id": "local-python",
+    "architecture": "x86_64",
+    "platform": "linux",
+    "runtime": {
+      "id": "python",
+      "version": "3.12.14"
+    },
+    "dependencies": []
+  },
+  "procedure": {
+    "id": "json-roundtrip",
+    "version": "1.0.0",
+    "kind": "command",
+    "command": [
+      "python3",
+      "docs/benchmarks/pilot/capture.py"
+    ],
+    "configuration": {
+      "id": "json-roundtrip",
+      "version": "1.0.0",
+      "sha256": "a5bc10292db6079edabd4a2114f5817541180393395d78ade212ff77be22a27f"
+    },
+    "dataset": {
+      "id": "repository-catalog",
+      "version": "1.0.0",
+      "sha256": "af9c7186ded0bb57b18741eaa5905314b96d6adb03736946c868e0fc4aa50b26"
+    },
+    "task": {
+      "id": "json-roundtrip",
+      "version": "1.0.0",
+      "sha256": "a5bc10292db6079edabd4a2114f5817541180393395d78ade212ff77be22a27f"
+    },
+    "fixture": {
+      "id": "repository-catalog",
+      "version": "1.0.0",
+      "sha256": "af9c7186ded0bb57b18741eaa5905314b96d6adb03736946c868e0fc4aa50b26"
+    },
+    "seed": 42
+  },
+  "measurement": {
+    "metric": "bytes",
+    "definition": "Original catalog bytes per baseline run.",
+    "unit": "bytes",
+    "aggregation": "mean",
+    "sample_count": 4,
+    "value": 35117,
+    "uncertainty": null
+  },
+  "evidence": [
+    {
+      "id": "run-log",
+      "reference": {
+        "access": "public",
+        "locator": "https://github.com/egohygiene/observatory/blob/main/docs/benchmarks/pilot/runs.json"
+      },
+      "sha256": "6cbd174bbc914844be1d1c1870403de62a4dde86fcd1f726056d8d3ecb70b8cc",
+      "captured_at": "2026-12-26T11:28:38Z",
+      "retained_until": "2027-12-31T23:59:59Z"
+    }
+  ],
+  "verification": {
+    "at": "2026-12-26T11:28:38Z",
+    "responsible": "local-pilot",
+    "method": "measurement",
+    "evidence_ids": [
+      "run-log"
+    ]
+  },
+  "valid_until": "2027-06-30T23:59:59Z",
+  "superseded_by": null,
+  "limitations": [
+    "One source file and host. Seeds change execution order only."
+  ],
+  "exclusions": [
+    "Network, disk transfer, models and provider accounting."
+  ],
+  "confounders": [
+    "Interpreter warmup, scheduling and zlib 1.3.2"
+  ]
+}
