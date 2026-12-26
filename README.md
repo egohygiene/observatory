@@ -4,6 +4,8 @@
 
 Observatory turns validated repository evidence into deterministic, provenance-aware read models. It answers Repository Intelligence questions without becoming the source of roadmap intent, decision authority, Git history, GitHub state, validation policy, or release truth.
 
+See the [benchmark comparison guide](docs/benchmarks/README.md) for paired measurements, per-run evidence and limitations.
+
 ## Organization health alpha
 
 The health slice consumes Hygiene's JSON-compatible repository catalog plus

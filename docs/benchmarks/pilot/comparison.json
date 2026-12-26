@@ -1,0 +1,1074 @@
+{
+  "as_of": "2026-12-26T11:28:40Z",
+  "claim": {
+    "attribution": "local-pilot",
+    "id": "benchmark.catalog-size",
+    "procedure": "json-roundtrip",
+    "qualification": "provenance-structure-only-not-independent-verification",
+    "repository": "egohygiene/observatory",
+    "revision": "d475f95ce8b6d899a40418397b96abb9201b5e90",
+    "sha256": "6cbd174bbc914844be1d1c1870403de62a4dde86fcd1f726056d8d3ecb70b8cc",
+    "state": "measured",
+    "subject": "observatory",
+    "valid_until": "2027-06-30T23:59:59Z",
+    "verified_at": "2026-12-26T11:28:38Z"
+  },
+  "runs": [
+    {
+      "agent": "python-3.12.14",
+      "condition": "stock",
+      "configuration": "roundtrip-v1",
+      "dataset": "repository-catalog-v1",
+      "environment": "local-python",
+      "fixture": "af9c7186ded0bb57b18741eaa5905314b96d6adb03736946c868e0fc4aa50b26",
+      "id": "stock-42",
+      "model": "no-model-v1",
+      "reason": "finished",
+      "revision": "d475f95ce8b6d899a40418397b96abb9201b5e90",
+      "seed": 42,
+      "status": "completed",
+      "task": "json-roundtrip-v1",
+      "values": {
+        "bytes": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 25247
+        },
+        "compression_ratio": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 1.3909375371331247
+        },
+        "latency_ns": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 584962
+        },
+        "protected_recall": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 1.0
+        },
+        "retries": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 0
+        },
+        "success": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 1
+        }
+      }
+    },
+    {
+      "agent": "python-3.12.14",
+      "condition": "baseline",
+      "configuration": "roundtrip-v1",
+      "dataset": "repository-catalog-v1",
+      "environment": "local-python",
+      "fixture": "af9c7186ded0bb57b18741eaa5905314b96d6adb03736946c868e0fc4aa50b26",
+      "id": "baseline-42",
+      "model": "no-model-v1",
+      "reason": "finished",
+      "revision": "d475f95ce8b6d899a40418397b96abb9201b5e90",
+      "seed": 42,
+      "status": "completed",
+      "task": "json-roundtrip-v1",
+      "values": {
+        "bytes": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 35117
+        },
+        "compression_ratio": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 1.0
+        },
+        "latency_ns": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 101620
+        },
+        "protected_recall": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 1.0
+        },
+        "retries": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 0
+        },
+        "success": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 1
+        }
+      }
+    },
+    {
+      "agent": "python-3.12.14",
+      "condition": "experimental",
+      "configuration": "roundtrip-v1",
+      "dataset": "repository-catalog-v1",
+      "environment": "local-python",
+      "fixture": "af9c7186ded0bb57b18741eaa5905314b96d6adb03736946c868e0fc4aa50b26",
+      "id": "experimental-42",
+      "model": "no-model-v1",
+      "reason": "finished",
+      "revision": "d475f95ce8b6d899a40418397b96abb9201b5e90",
+      "seed": 42,
+      "status": "completed",
+      "task": "json-roundtrip-v1",
+      "values": {
+        "bytes": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 5313
+        },
+        "compression_ratio": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 6.609636740071522
+        },
+        "latency_ns": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 693281
+        },
+        "protected_recall": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 1.0
+        },
+        "retries": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 0
+        },
+        "success": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 1
+        }
+      }
+    },
+    {
+      "agent": "python-3.12.14",
+      "condition": "experimental",
+      "configuration": "roundtrip-v1",
+      "dataset": "repository-catalog-v1",
+      "environment": "local-python",
+      "fixture": "af9c7186ded0bb57b18741eaa5905314b96d6adb03736946c868e0fc4aa50b26",
+      "id": "experimental-43",
+      "model": "no-model-v1",
+      "reason": "finished",
+      "revision": "d475f95ce8b6d899a40418397b96abb9201b5e90",
+      "seed": 43,
+      "status": "completed",
+      "task": "json-roundtrip-v1",
+      "values": {
+        "bytes": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 5313
+        },
+        "compression_ratio": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 6.609636740071522
+        },
+        "latency_ns": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 1919172
+        },
+        "protected_recall": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 1.0
+        },
+        "retries": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 0
+        },
+        "success": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 1
+        }
+      }
+    },
+    {
+      "agent": "python-3.12.14",
+      "condition": "stock",
+      "configuration": "roundtrip-v1",
+      "dataset": "repository-catalog-v1",
+      "environment": "local-python",
+      "fixture": "af9c7186ded0bb57b18741eaa5905314b96d6adb03736946c868e0fc4aa50b26",
+      "id": "stock-43",
+      "model": "no-model-v1",
+      "reason": "finished",
+      "revision": "d475f95ce8b6d899a40418397b96abb9201b5e90",
+      "seed": 43,
+      "status": "completed",
+      "task": "json-roundtrip-v1",
+      "values": {
+        "bytes": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 25247
+        },
+        "compression_ratio": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 1.3909375371331247
+        },
+        "latency_ns": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 249835
+        },
+        "protected_recall": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 1.0
+        },
+        "retries": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 0
+        },
+        "success": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 1
+        }
+      }
+    },
+    {
+      "agent": "python-3.12.14",
+      "condition": "baseline",
+      "configuration": "roundtrip-v1",
+      "dataset": "repository-catalog-v1",
+      "environment": "local-python",
+      "fixture": "af9c7186ded0bb57b18741eaa5905314b96d6adb03736946c868e0fc4aa50b26",
+      "id": "baseline-43",
+      "model": "no-model-v1",
+      "reason": "finished",
+      "revision": "d475f95ce8b6d899a40418397b96abb9201b5e90",
+      "seed": 43,
+      "status": "completed",
+      "task": "json-roundtrip-v1",
+      "values": {
+        "bytes": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 35117
+        },
+        "compression_ratio": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 1.0
+        },
+        "latency_ns": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 120196
+        },
+        "protected_recall": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 1.0
+        },
+        "retries": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 0
+        },
+        "success": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 1
+        }
+      }
+    },
+    {
+      "agent": "python-3.12.14",
+      "condition": "experimental",
+      "configuration": "roundtrip-v1",
+      "dataset": "repository-catalog-v1",
+      "environment": "local-python",
+      "fixture": "af9c7186ded0bb57b18741eaa5905314b96d6adb03736946c868e0fc4aa50b26",
+      "id": "experimental-44",
+      "model": "no-model-v1",
+      "reason": "finished",
+      "revision": "d475f95ce8b6d899a40418397b96abb9201b5e90",
+      "seed": 44,
+      "status": "completed",
+      "task": "json-roundtrip-v1",
+      "values": {
+        "bytes": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 5313
+        },
+        "compression_ratio": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 6.609636740071522
+        },
+        "latency_ns": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 611957
+        },
+        "protected_recall": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 1.0
+        },
+        "retries": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 0
+        },
+        "success": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 1
+        }
+      }
+    },
+    {
+      "agent": "python-3.12.14",
+      "condition": "baseline",
+      "configuration": "roundtrip-v1",
+      "dataset": "repository-catalog-v1",
+      "environment": "local-python",
+      "fixture": "af9c7186ded0bb57b18741eaa5905314b96d6adb03736946c868e0fc4aa50b26",
+      "id": "baseline-44",
+      "model": "no-model-v1",
+      "reason": "finished",
+      "revision": "d475f95ce8b6d899a40418397b96abb9201b5e90",
+      "seed": 44,
+      "status": "completed",
+      "task": "json-roundtrip-v1",
+      "values": {
+        "bytes": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 35117
+        },
+        "compression_ratio": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 1.0
+        },
+        "latency_ns": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 88931
+        },
+        "protected_recall": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 1.0
+        },
+        "retries": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 0
+        },
+        "success": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 1
+        }
+      }
+    },
+    {
+      "agent": "python-3.12.14",
+      "condition": "stock",
+      "configuration": "roundtrip-v1",
+      "dataset": "repository-catalog-v1",
+      "environment": "local-python",
+      "fixture": "af9c7186ded0bb57b18741eaa5905314b96d6adb03736946c868e0fc4aa50b26",
+      "id": "stock-44",
+      "model": "no-model-v1",
+      "reason": "finished",
+      "revision": "d475f95ce8b6d899a40418397b96abb9201b5e90",
+      "seed": 44,
+      "status": "completed",
+      "task": "json-roundtrip-v1",
+      "values": {
+        "bytes": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 25247
+        },
+        "compression_ratio": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 1.3909375371331247
+        },
+        "latency_ns": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 248302
+        },
+        "protected_recall": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 1.0
+        },
+        "retries": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 0
+        },
+        "success": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 1
+        }
+      }
+    },
+    {
+      "agent": "python-3.12.14",
+      "condition": "baseline",
+      "configuration": "roundtrip-v1",
+      "dataset": "repository-catalog-v1",
+      "environment": "local-python",
+      "fixture": "af9c7186ded0bb57b18741eaa5905314b96d6adb03736946c868e0fc4aa50b26",
+      "id": "baseline-45",
+      "model": "no-model-v1",
+      "reason": "finished",
+      "revision": "d475f95ce8b6d899a40418397b96abb9201b5e90",
+      "seed": 45,
+      "status": "completed",
+      "task": "json-roundtrip-v1",
+      "values": {
+        "bytes": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 35117
+        },
+        "compression_ratio": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 1.0
+        },
+        "latency_ns": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 89705
+        },
+        "protected_recall": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 1.0
+        },
+        "retries": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 0
+        },
+        "success": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 1
+        }
+      }
+    },
+    {
+      "agent": "python-3.12.14",
+      "condition": "experimental",
+      "configuration": "roundtrip-v1",
+      "dataset": "repository-catalog-v1",
+      "environment": "local-python",
+      "fixture": "af9c7186ded0bb57b18741eaa5905314b96d6adb03736946c868e0fc4aa50b26",
+      "id": "experimental-45",
+      "model": "no-model-v1",
+      "reason": "finished",
+      "revision": "d475f95ce8b6d899a40418397b96abb9201b5e90",
+      "seed": 45,
+      "status": "completed",
+      "task": "json-roundtrip-v1",
+      "values": {
+        "bytes": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 5313
+        },
+        "compression_ratio": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 6.609636740071522
+        },
+        "latency_ns": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 790976
+        },
+        "protected_recall": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 1.0
+        },
+        "retries": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 0
+        },
+        "success": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 1
+        }
+      }
+    },
+    {
+      "agent": "python-3.12.14",
+      "condition": "stock",
+      "configuration": "roundtrip-v1",
+      "dataset": "repository-catalog-v1",
+      "environment": "local-python",
+      "fixture": "af9c7186ded0bb57b18741eaa5905314b96d6adb03736946c868e0fc4aa50b26",
+      "id": "stock-45",
+      "model": "no-model-v1",
+      "reason": "finished",
+      "revision": "d475f95ce8b6d899a40418397b96abb9201b5e90",
+      "seed": 45,
+      "status": "completed",
+      "task": "json-roundtrip-v1",
+      "values": {
+        "bytes": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 25247
+        },
+        "compression_ratio": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 1.3909375371331247
+        },
+        "latency_ns": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 277978
+        },
+        "protected_recall": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 1.0
+        },
+        "retries": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 0
+        },
+        "success": {
+          "declared": "measured",
+          "state": "measured",
+          "value": 1
+        }
+      }
+    }
+  ],
+  "schema": "observatory.benchmark-comparison/v1",
+  "summaries": [
+    {
+      "condition": "baseline",
+      "metrics": {
+        "bytes": {
+          "groups": [
+            {
+              "observed": {
+                "mean": 35117.0,
+                "median": 35117.0,
+                "n": 4,
+                "range": [
+                  35117,
+                  35117
+                ]
+              },
+              "paired_delta": {
+                "mean": null,
+                "median": null,
+                "n": 0,
+                "range": null
+              },
+              "state": "measured"
+            }
+          ],
+          "missing": 0
+        },
+        "compression_ratio": {
+          "groups": [
+            {
+              "observed": {
+                "mean": 1.0,
+                "median": 1.0,
+                "n": 4,
+                "range": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "paired_delta": {
+                "mean": null,
+                "median": null,
+                "n": 0,
+                "range": null
+              },
+              "state": "measured"
+            }
+          ],
+          "missing": 0
+        },
+        "latency_ns": {
+          "groups": [
+            {
+              "observed": {
+                "mean": 100113.0,
+                "median": 95662.5,
+                "n": 4,
+                "range": [
+                  88931,
+                  120196
+                ]
+              },
+              "paired_delta": {
+                "mean": null,
+                "median": null,
+                "n": 0,
+                "range": null
+              },
+              "state": "measured"
+            }
+          ],
+          "missing": 0
+        },
+        "protected_recall": {
+          "groups": [
+            {
+              "observed": {
+                "mean": 1.0,
+                "median": 1.0,
+                "n": 4,
+                "range": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "paired_delta": {
+                "mean": null,
+                "median": null,
+                "n": 0,
+                "range": null
+              },
+              "state": "measured"
+            }
+          ],
+          "missing": 0
+        },
+        "retries": {
+          "groups": [
+            {
+              "observed": {
+                "mean": 0.0,
+                "median": 0.0,
+                "n": 4,
+                "range": [
+                  0,
+                  0
+                ]
+              },
+              "paired_delta": {
+                "mean": null,
+                "median": null,
+                "n": 0,
+                "range": null
+              },
+              "state": "measured"
+            }
+          ],
+          "missing": 0
+        },
+        "success": {
+          "groups": [
+            {
+              "observed": {
+                "mean": 1.0,
+                "median": 1.0,
+                "n": 4,
+                "range": [
+                  1,
+                  1
+                ]
+              },
+              "paired_delta": {
+                "mean": null,
+                "median": null,
+                "n": 0,
+                "range": null
+              },
+              "state": "measured"
+            }
+          ],
+          "missing": 0
+        }
+      },
+      "runs": 4,
+      "status": {
+        "cancelled": 0,
+        "completed": 4,
+        "excluded": 0,
+        "failed": 0,
+        "passthrough": 0
+      }
+    },
+    {
+      "condition": "stock",
+      "metrics": {
+        "bytes": {
+          "groups": [
+            {
+              "observed": {
+                "mean": 25247.0,
+                "median": 25247.0,
+                "n": 4,
+                "range": [
+                  25247,
+                  25247
+                ]
+              },
+              "paired_delta": {
+                "mean": -9870.0,
+                "median": -9870.0,
+                "n": 4,
+                "range": [
+                  -9870,
+                  -9870
+                ]
+              },
+              "state": "measured"
+            }
+          ],
+          "missing": 0
+        },
+        "compression_ratio": {
+          "groups": [
+            {
+              "observed": {
+                "mean": 1.3909375371331247,
+                "median": 1.3909375371331247,
+                "n": 4,
+                "range": [
+                  1.3909375371331247,
+                  1.3909375371331247
+                ]
+              },
+              "paired_delta": {
+                "mean": 0.39093753713312474,
+                "median": 0.39093753713312474,
+                "n": 4,
+                "range": [
+                  0.39093753713312474,
+                  0.39093753713312474
+                ]
+              },
+              "state": "measured"
+            }
+          ],
+          "missing": 0
+        },
+        "latency_ns": {
+          "groups": [
+            {
+              "observed": {
+                "mean": 340269.25,
+                "median": 263906.5,
+                "n": 4,
+                "range": [
+                  248302,
+                  584962
+                ]
+              },
+              "paired_delta": {
+                "mean": 240156.25,
+                "median": 173822.0,
+                "n": 4,
+                "range": [
+                  129639,
+                  483342
+                ]
+              },
+              "state": "measured"
+            }
+          ],
+          "missing": 0
+        },
+        "protected_recall": {
+          "groups": [
+            {
+              "observed": {
+                "mean": 1.0,
+                "median": 1.0,
+                "n": 4,
+                "range": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "paired_delta": {
+                "mean": 0.0,
+                "median": 0.0,
+                "n": 4,
+                "range": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "state": "measured"
+            }
+          ],
+          "missing": 0
+        },
+        "retries": {
+          "groups": [
+            {
+              "observed": {
+                "mean": 0.0,
+                "median": 0.0,
+                "n": 4,
+                "range": [
+                  0,
+                  0
+                ]
+              },
+              "paired_delta": {
+                "mean": 0.0,
+                "median": 0.0,
+                "n": 4,
+                "range": [
+                  0,
+                  0
+                ]
+              },
+              "state": "measured"
+            }
+          ],
+          "missing": 0
+        },
+        "success": {
+          "groups": [
+            {
+              "observed": {
+                "mean": 1.0,
+                "median": 1.0,
+                "n": 4,
+                "range": [
+                  1,
+                  1
+                ]
+              },
+              "paired_delta": {
+                "mean": 0.0,
+                "median": 0.0,
+                "n": 4,
+                "range": [
+                  0,
+                  0
+                ]
+              },
+              "state": "measured"
+            }
+          ],
+          "missing": 0
+        }
+      },
+      "runs": 4,
+      "status": {
+        "cancelled": 0,
+        "completed": 4,
+        "excluded": 0,
+        "failed": 0,
+        "passthrough": 0
+      }
+    },
+    {
+      "condition": "experimental",
+      "metrics": {
+        "bytes": {
+          "groups": [
+            {
+              "observed": {
+                "mean": 5313.0,
+                "median": 5313.0,
+                "n": 4,
+                "range": [
+                  5313,
+                  5313
+                ]
+              },
+              "paired_delta": {
+                "mean": -29804.0,
+                "median": -29804.0,
+                "n": 4,
+                "range": [
+                  -29804,
+                  -29804
+                ]
+              },
+              "state": "measured"
+            }
+          ],
+          "missing": 0
+        },
+        "compression_ratio": {
+          "groups": [
+            {
+              "observed": {
+                "mean": 6.609636740071522,
+                "median": 6.609636740071522,
+                "n": 4,
+                "range": [
+                  6.609636740071522,
+                  6.609636740071522
+                ]
+              },
+              "paired_delta": {
+                "mean": 5.609636740071522,
+                "median": 5.609636740071522,
+                "n": 4,
+                "range": [
+                  5.609636740071522,
+                  5.609636740071522
+                ]
+              },
+              "state": "measured"
+            }
+          ],
+          "missing": 0
+        },
+        "latency_ns": {
+          "groups": [
+            {
+              "observed": {
+                "mean": 1003846.5,
+                "median": 742128.5,
+                "n": 4,
+                "range": [
+                  611957,
+                  1919172
+                ]
+              },
+              "paired_delta": {
+                "mean": 903733.5,
+                "median": 646466.0,
+                "n": 4,
+                "range": [
+                  523026,
+                  1798976
+                ]
+              },
+              "state": "measured"
+            }
+          ],
+          "missing": 0
+        },
+        "protected_recall": {
+          "groups": [
+            {
+              "observed": {
+                "mean": 1.0,
+                "median": 1.0,
+                "n": 4,
+                "range": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "paired_delta": {
+                "mean": 0.0,
+                "median": 0.0,
+                "n": 4,
+                "range": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "state": "measured"
+            }
+          ],
+          "missing": 0
+        },
+        "retries": {
+          "groups": [
+            {
+              "observed": {
+                "mean": 0.0,
+                "median": 0.0,
+                "n": 4,
+                "range": [
+                  0,
+                  0
+                ]
+              },
+              "paired_delta": {
+                "mean": 0.0,
+                "median": 0.0,
+                "n": 4,
+                "range": [
+                  0,
+                  0
+                ]
+              },
+              "state": "measured"
+            }
+          ],
+          "missing": 0
+        },
+        "success": {
+          "groups": [
+            {
+              "observed": {
+                "mean": 1.0,
+                "median": 1.0,
+                "n": 4,
+                "range": [
+                  1,
+                  1
+                ]
+              },
+              "paired_delta": {
+                "mean": 0.0,
+                "median": 0.0,
+                "n": 4,
+                "range": [
+                  0,
+                  0
+                ]
+              },
+              "state": "measured"
+            }
+          ],
+          "missing": 0
+        }
+      },
+      "runs": 4,
+      "status": {
+        "cancelled": 0,
+        "completed": 4,
+        "excluded": 0,
+        "failed": 0,
+        "passthrough": 0
+      }
+    }
+  ]
+}

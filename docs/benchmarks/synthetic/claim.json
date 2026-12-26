@@ -1,0 +1,68 @@
+{
+  "schema": "egohygiene.claim-provenance/v1",
+  "version": "1.0.0-alpha.1",
+  "id": "benchmark.synthetic",
+  "kind": "benchmark",
+  "state": "reported",
+  "visibility": "public",
+  "subject": {
+    "id": "observatory",
+    "repository": "egohygiene/observatory",
+    "component": "catalog",
+    "revision": "d475f95ce8b6d899a40418397b96abb9201b5e90",
+    "tag": null,
+    "released_version": null
+  },
+  "statement": "Synthetic state and exclusion exercise only.",
+  "environment": {
+    "id": "synthetic",
+    "architecture": "x86_64",
+    "platform": "linux",
+    "runtime": {
+      "id": "python",
+      "version": "3.12.14"
+    },
+    "dependencies": []
+  },
+  "procedure": {
+    "id": "example",
+    "version": "1.0.0",
+    "kind": "manual",
+    "command": [],
+    "configuration": null,
+    "dataset": null,
+    "task": null,
+    "fixture": null,
+    "seed": 42
+  },
+  "measurement": null,
+  "evidence": [
+    {
+      "id": "run-log",
+      "reference": {
+        "access": "public",
+        "locator": "https://github.com/egohygiene/observatory/blob/main/docs/benchmarks/synthetic/runs.json"
+      },
+      "sha256": "d85d57c71463bcd7b25d0dd302f36c600ab3674810657a386f68c55949eb4d64",
+      "captured_at": "2026-12-26T11:28:38Z",
+      "retained_until": "2027-12-31T23:59:59Z"
+    }
+  ],
+  "verification": {
+    "at": "2026-12-26T11:28:38Z",
+    "responsible": "local-pilot",
+    "method": "none",
+    "evidence_ids": [
+      "run-log"
+    ]
+  },
+  "valid_until": "2027-06-30T23:59:59Z",
+  "superseded_by": null,
+  "limitations": [
+    "Invented values illustrate state labels only."
+  ],
+  "exclusions": [
+    "No real benchmarks."
+  ],
+  "confounders": []
+}
