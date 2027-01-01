@@ -1041,6 +1041,10 @@ def _validate_search_attribution(
 def extract_view(snapshot: Mapping[str, Any], view: str) -> JsonObject:
     """Return a portable envelope for one named repository or fleet view."""
 
+    if view == "progress":
+        from .progress import progress_view
+
+        return progress_view(snapshot)
     if view not in VIEW_NAMES:
         raise ContractError(f"unsupported view {view!r}; choose one of {', '.join(VIEW_NAMES)}")
     if snapshot.get("schema") not in {READ_MODEL_SCHEMA, FLEET_SCHEMA}:

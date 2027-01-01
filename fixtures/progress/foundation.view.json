@@ -1,0 +1,140 @@
+{
+  "availability": "available",
+  "catalog_revision": "ae804ceae733d8db58889ccdc7656e9f54308016",
+  "catalog_sha256": "8626f022e4ebcc24f338ef255675d5aa8cb5916714b5d4494e1d2fc3aa040a56",
+  "coverage": {
+    "history": {
+      "collection": "observed",
+      "freshness": "current",
+      "observed_at": "2026-08-25T14:00:00Z",
+      "reason": "complete"
+    },
+    "issues": {
+      "collection": "observed",
+      "freshness": "current",
+      "observed_at": "2026-08-25T14:00:00Z",
+      "reason": "complete"
+    },
+    "roadmap": {
+      "collection": "observed",
+      "freshness": "current",
+      "observed_at": "2026-08-25T14:00:00Z",
+      "reason": "complete"
+    }
+  },
+  "data": {
+    "achievements": [
+      {
+        "basis": "snapshot",
+        "counter": "eligible-issues",
+        "coverage": "issues",
+        "current": 1,
+        "evidence": [],
+        "first_observed_at": "2026-08-25T14:00:00Z",
+        "id": "first-win",
+        "ledger_ids": [],
+        "requirement": "Complete one eligible issue.",
+        "source_ids": [
+          "event:issue-closed"
+        ],
+        "state": "earned",
+        "target": 1,
+        "unlocked_at": null,
+        "version": "1.0.0-alpha.1"
+      },
+      {
+        "basis": "snapshot",
+        "counter": "eligible-issues",
+        "coverage": "issues",
+        "current": 1,
+        "evidence": [],
+        "first_observed_at": null,
+        "id": "ten-deliveries",
+        "ledger_ids": [],
+        "requirement": "Complete ten distinct eligible issues.",
+        "source_ids": [
+          "event:issue-closed"
+        ],
+        "state": "in_progress",
+        "target": 10,
+        "unlocked_at": null,
+        "version": "1.0.0-alpha.1"
+      },
+      {
+        "basis": "snapshot",
+        "counter": "verified-milestones",
+        "coverage": "roadmap",
+        "current": 1,
+        "evidence": [],
+        "first_observed_at": "2026-08-25T14:00:00Z",
+        "id": "milestone-hunter",
+        "ledger_ids": [],
+        "requirement": "Complete one named roadmap milestone with all required evidence.",
+        "source_ids": [
+          "ri:egohygiene/relay:roadmap-step:REL-RM-002"
+        ],
+        "state": "earned",
+        "target": 1,
+        "unlocked_at": null,
+        "version": "1.0.0-alpha.1"
+      },
+      {
+        "basis": "snapshot",
+        "counter": "cleared-inventories",
+        "coverage": "issues",
+        "current": 1,
+        "evidence": [],
+        "first_observed_at": "2026-08-25T14:00:00Z",
+        "id": "clean-slate",
+        "ledger_ids": [],
+        "requirement": "Clear a previously active, nonempty issue scope with full current coverage.",
+        "source_ids": [
+          "event:issue-closed"
+        ],
+        "state": "earned",
+        "target": 1,
+        "unlocked_at": null,
+        "version": "1.0.0-alpha.1"
+      }
+    ],
+    "backlog": {
+      "completed": 1,
+      "open": 0,
+      "percent": 100.0,
+      "total": 1
+    },
+    "campaigns": [
+      {
+        "id": "foundation",
+        "meter": {
+          "completed": 1,
+          "percent": 100.0,
+          "total": 1
+        },
+        "pin": "sha256:ceebf4aa470cd3f61ad5cf8828dbc74e57787fa286e60a3878eebff338810ce9",
+        "total": 1,
+        "version": "v1"
+      }
+    ],
+    "collection": {
+      "completed": 3,
+      "percent": 75.0,
+      "total": 4
+    },
+    "next_goals": [
+      "ten-deliveries"
+    ],
+    "scope": {
+      "repository": "egohygiene/relay",
+      "repository_id": "R100",
+      "scope_id": "repository",
+      "scope_version": "v1"
+    }
+  },
+  "observed_at": "2026-08-25T14:00:00Z",
+  "repository": "egohygiene/relay",
+  "represented_commit": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "schema": "egohygiene.observatory.repository-progress/v1",
+  "version": "1.0.0-alpha.1",
+  "view": "progress"
+}

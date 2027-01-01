@@ -1,0 +1,459 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://egohygiene.io/schemas/observatory/repository-progress.v1.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "version",
+    "view",
+    "repository",
+    "represented_commit",
+    "observed_at",
+    "catalog_revision",
+    "catalog_sha256",
+    "coverage",
+    "availability",
+    "data"
+  ],
+  "properties": {
+    "schema": {
+      "const": "egohygiene.observatory.repository-progress/v1"
+    },
+    "version": {
+      "const": "1.0.0-alpha.1"
+    },
+    "view": {
+      "const": "progress"
+    },
+    "repository": {
+      "type": "string",
+      "minLength": 1
+    },
+    "represented_commit": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{40}$"
+    },
+    "observed_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "catalog_revision": {
+      "const": "ae804ceae733d8db58889ccdc7656e9f54308016"
+    },
+    "catalog_sha256": {
+      "const": "8626f022e4ebcc24f338ef255675d5aa8cb5916714b5d4494e1d2fc3aa040a56"
+    },
+    "coverage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "issues",
+        "roadmap",
+        "history"
+      ],
+      "properties": {
+        "issues": {
+          "$ref": "#/$defs/coverage"
+        },
+        "roadmap": {
+          "$ref": "#/$defs/coverage"
+        },
+        "history": {
+          "$ref": "#/$defs/coverage"
+        }
+      }
+    },
+    "availability": {
+      "enum": [
+        "available",
+        "partial",
+        "unavailable"
+      ]
+    },
+    "data": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/data"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "if": {
+    "properties": {
+      "availability": {
+        "const": "unavailable"
+      }
+    }
+  },
+  "then": {
+    "properties": {
+      "data": {
+        "type": "null"
+      }
+    }
+  },
+  "else": {
+    "properties": {
+      "data": {
+        "$ref": "#/$defs/data"
+      }
+    }
+  },
+  "$defs": {
+    "meter": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "completed",
+        "total",
+        "percent"
+      ],
+      "properties": {
+        "completed": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "total": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "percent": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "coverage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "collection",
+        "reason",
+        "freshness",
+        "observed_at"
+      ],
+      "properties": {
+        "collection": {
+          "enum": [
+            "observed",
+            "observed_empty",
+            "unavailable",
+            "uncollected",
+            "partial",
+            "failed",
+            "not_applicable"
+          ]
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        },
+        "freshness": {
+          "enum": [
+            "current",
+            "stale",
+            "unknown",
+            "not_applicable"
+          ]
+        },
+        "observed_at": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "achievement": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "version",
+        "coverage",
+        "requirement",
+        "counter",
+        "target",
+        "current",
+        "state",
+        "basis",
+        "first_observed_at",
+        "unlocked_at",
+        "source_ids",
+        "ledger_ids",
+        "evidence"
+      ],
+      "properties": {
+        "id": {
+          "enum": [
+            "first-win",
+            "ten-deliveries",
+            "milestone-hunter",
+            "clean-slate"
+          ]
+        },
+        "version": {
+          "const": "1.0.0-alpha.1"
+        },
+        "coverage": {
+          "enum": [
+            "issues",
+            "roadmap"
+          ]
+        },
+        "requirement": {
+          "type": "string",
+          "minLength": 1
+        },
+        "counter": {
+          "enum": [
+            "eligible-issues",
+            "verified-milestones",
+            "cleared-inventories"
+          ]
+        },
+        "target": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "current": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "state": {
+          "enum": [
+            "earned",
+            "locked",
+            "in_progress",
+            "unavailable"
+          ]
+        },
+        "basis": {
+          "enum": [
+            "snapshot",
+            "earn",
+            "correct",
+            "revoke"
+          ]
+        },
+        "first_observed_at": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "unlocked_at": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "ledger_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "format": "uri"
+          },
+          "uniqueItems": true
+        }
+      }
+    },
+    "data": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "scope",
+        "backlog",
+        "campaigns",
+        "collection",
+        "achievements",
+        "next_goals"
+      ],
+      "properties": {
+        "scope": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "repository",
+            "repository_id",
+            "scope_id",
+            "scope_version"
+          ],
+          "properties": {
+            "repository": {
+              "type": "string",
+              "minLength": 1
+            },
+            "repository_id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "scope_id": {
+              "const": "repository"
+            },
+            "scope_version": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "backlog": {
+          "anyOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "completed",
+                "total",
+                "percent",
+                "open"
+              ],
+              "properties": {
+                "completed": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "total": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "percent": {
+                  "anyOf": [
+                    {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 100
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "open": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "campaigns": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "version",
+              "pin",
+              "total",
+              "meter"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "version": {
+                "type": "string",
+                "minLength": 1
+              },
+              "pin": {
+                "type": "string",
+                "pattern": "^sha256:[0-9a-f]{64}$"
+              },
+              "total": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "meter": {
+                "anyOf": [
+                  {
+                    "$ref": "#/$defs/meter"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            }
+          },
+          "uniqueItems": true
+        },
+        "collection": {
+          "$ref": "#/$defs/meter"
+        },
+        "achievements": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/achievement"
+          },
+          "uniqueItems": true,
+          "minItems": 4,
+          "maxItems": 4
+        },
+        "next_goals": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        }
+      }
+    }
+  }
+}

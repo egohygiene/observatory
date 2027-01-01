@@ -1,0 +1,85 @@
+{
+  "schema": "egohygiene.progress-catalog/v1",
+  "version": "1.0.0-alpha.1",
+  "status": "proposed",
+  "base_registry": {
+    "version": "1.0.0-alpha.1",
+    "sha256": "dab3aead7a07d0f78e038369301768353937c5c0e2be7100201d8d9ae1b988a5"
+  },
+  "target_registry_version": "1.0.0-alpha.2",
+  "intelligence_version": "1.0.0-alpha.2",
+  "surface": {
+    "id": "progress",
+    "title": "Progress",
+    "description": "Evidence-backed repository achievements, live backlog and named campaigns.",
+    "route_bindings": {
+      "organization": {
+        "canonical_route": "/progress/",
+        "aliases": [
+          "/intelligence/progress/"
+        ]
+      },
+      "repository": {
+        "canonical_route": "/intelligence/progress/",
+        "aliases": [
+          "/progress/"
+        ]
+      }
+    },
+    "applicability_rule": "site-declared",
+    "default_requirement": "optional",
+    "site_class_overrides": {
+      "application": "optional",
+      "commerce": "optional",
+      "content": "optional",
+      "documentation": "optional",
+      "hybrid": "optional"
+    },
+    "default_owner": "repository",
+    "source_artifact_kind": "operational-evidence",
+    "renderer_contract": "relay-compatible",
+    "dependencies": {
+      "organization": [],
+      "repository": [
+        "intelligence"
+      ]
+    },
+    "related_contracts": [
+      "egohygiene.repository-intelligence/v1"
+    ]
+  },
+  "rules": [
+    {
+      "id": "first-win",
+      "version": "1.0.0-alpha.1",
+      "requirement": "Complete one eligible issue.",
+      "counter": "eligible-issues",
+      "target": 1,
+      "coverage": "issues"
+    },
+    {
+      "id": "ten-deliveries",
+      "version": "1.0.0-alpha.1",
+      "requirement": "Complete ten distinct eligible issues.",
+      "counter": "eligible-issues",
+      "target": 10,
+      "coverage": "issues"
+    },
+    {
+      "id": "milestone-hunter",
+      "version": "1.0.0-alpha.1",
+      "requirement": "Complete one named roadmap milestone with all required evidence.",
+      "counter": "verified-milestones",
+      "target": 1,
+      "coverage": "roadmap"
+    },
+    {
+      "id": "clean-slate",
+      "version": "1.0.0-alpha.1",
+      "requirement": "Clear a previously active, nonempty issue scope with full current coverage.",
+      "counter": "cleared-inventories",
+      "target": 1,
+      "coverage": "issues"
+    }
+  ]
+}
