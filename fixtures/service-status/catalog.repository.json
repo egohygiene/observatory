@@ -1,0 +1,183 @@
+{
+  "as_of": "2026-12-28T12:00:00Z",
+  "audience": "public",
+  "generator": "observatory-status/0.1.0",
+  "input_contract": "egohygiene.observatory.service-input/v1-draft",
+  "organization": "example",
+  "origin": "https://status.example.org",
+  "partial": true,
+  "repositories": [
+    {
+      "availability": "partial",
+      "components": [
+        {
+          "availability": "unreachable",
+          "current": "unknown",
+          "freshness": "stale",
+          "id": "index",
+          "incident_coverage": "observed",
+          "incidents": [],
+          "last_known": "healthy",
+          "monitoring": "monitored",
+          "name": "Index",
+          "observations": [
+            {
+              "authority": "provider",
+              "id": "last",
+              "observed_at": "2026-12-28T09:00:00Z",
+              "revision": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+              "state": "healthy",
+              "url": "https://status.example.org/status/checks/last",
+              "visibility": "public"
+            }
+          ],
+          "owner": "platform",
+          "provenance": {
+            "adapter": "example-probe/0.1.0",
+            "collector": "example-export/1.2.0",
+            "contract": "egohygiene.observatory.service-evidence/v1-draft",
+            "generated_at": "2026-12-28T12:00:00Z",
+            "stale_after_seconds": 1800,
+            "url": "https://status.example.org/status/index/",
+            "verified_at": "2026-12-28T11:59:00Z",
+            "visibility": "public"
+          },
+          "visibility": "public"
+        },
+        {
+          "availability": "available",
+          "current": "partial_outage",
+          "freshness": "current",
+          "id": "search",
+          "incident_coverage": "observed",
+          "incidents": [
+            {
+              "ends_at": "2026-12-29T14:00:00Z",
+              "id": "index-rebuild",
+              "impact": "minor",
+              "kind": "maintenance",
+              "opened_at": "2026-12-28T10:30:00Z",
+              "resolved_at": null,
+              "starts_at": "2026-12-29T12:00:00Z",
+              "state": "scheduled",
+              "updated_at": "2026-12-28T10:30:00Z",
+              "updates": [
+                {
+                  "at": "2026-12-28T10:30:00Z",
+                  "authority": "human",
+                  "id": "schedule",
+                  "state": "scheduled",
+                  "url": "https://status.example.org/status/updates/schedule",
+                  "visibility": "public"
+                }
+              ],
+              "visibility": "public"
+            },
+            {
+              "ends_at": null,
+              "id": "sync-delay",
+              "impact": "major",
+              "kind": "incident",
+              "opened_at": "2026-12-28T11:20:00Z",
+              "resolved_at": null,
+              "starts_at": null,
+              "state": "identified",
+              "updated_at": "2026-12-28T11:40:00Z",
+              "updates": [
+                {
+                  "at": "2026-12-28T11:20:00Z",
+                  "authority": "human",
+                  "id": "notice",
+                  "state": "investigating",
+                  "url": "https://status.example.org/status/updates/notice",
+                  "visibility": "public"
+                },
+                {
+                  "at": "2026-12-28T11:40:00Z",
+                  "authority": "human",
+                  "id": "cause",
+                  "state": "identified",
+                  "url": "https://status.example.org/status/updates/cause",
+                  "visibility": "public"
+                }
+              ],
+              "visibility": "public"
+            }
+          ],
+          "last_known": "partial_outage",
+          "monitoring": "monitored",
+          "name": "Search",
+          "observations": [
+            {
+              "authority": "provider",
+              "id": "prior",
+              "observed_at": "2026-12-28T10:45:00Z",
+              "revision": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+              "state": "healthy",
+              "url": "https://status.example.org/status/checks/prior",
+              "visibility": "public"
+            },
+            {
+              "authority": "provider",
+              "id": "new",
+              "observed_at": "2026-12-28T11:45:00Z",
+              "revision": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+              "state": "partial_outage",
+              "url": "https://status.example.org/status/checks/new",
+              "visibility": "public"
+            }
+          ],
+          "owner": "platform",
+          "provenance": {
+            "adapter": "example-probe/0.1.0",
+            "collector": "example-export/1.2.0",
+            "contract": "egohygiene.observatory.service-evidence/v1-draft",
+            "generated_at": "2026-12-28T12:00:00Z",
+            "stale_after_seconds": 1800,
+            "url": "https://status.example.org/status/search/",
+            "verified_at": "2026-12-28T11:59:00Z",
+            "visibility": "public"
+          },
+          "visibility": "public"
+        }
+      ],
+      "repository": "example/catalog",
+      "revision": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "surface": "catalog-status",
+      "url": "https://status.example.org/status/",
+      "visibility": "public"
+    }
+  ],
+  "schema": "egohygiene.observatory.service-status/v1-draft",
+  "scope": "repository",
+  "snapshot_id": "sha256:c382a0e3d340e85e08fc60a823c3a092ef6b4732105336c353e5e591326239b0",
+  "summary": {
+    "active_incidents": [
+      {
+        "component": "search",
+        "id": "sync-delay",
+        "repository": "example/catalog",
+        "updated_at": "2026-12-28T11:40:00Z"
+      }
+    ],
+    "attention": [
+      {
+        "component": "index",
+        "repository": "example/catalog"
+      },
+      {
+        "component": "search",
+        "repository": "example/catalog"
+      }
+    ],
+    "maintenance": [
+      {
+        "component": "search",
+        "id": "index-rebuild",
+        "repository": "example/catalog",
+        "updated_at": "2026-12-28T10:30:00Z"
+      }
+    ],
+    "recently_resolved": []
+  }
+}
