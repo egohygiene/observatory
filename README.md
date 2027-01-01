@@ -42,6 +42,8 @@ repository mutation. See the
 
 ## Repository Intelligence alpha
 
+The optional [Progress query](docs/progress.md) separates reviewed achievements from the current backlog and fixed campaigns.
+
 An optional [single-consumer organization adapter](docs/organization-namespaces.md)
 binds portable Hygiene profiles and exact catalog/native evidence around these
 existing engines. It supports local/private source snapshots and preserves the

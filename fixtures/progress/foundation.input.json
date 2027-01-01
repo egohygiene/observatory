@@ -1,0 +1,227 @@
+{
+  "collection_coverage": {
+    "checks": {
+      "collection": "uncollected",
+      "freshness": "unknown",
+      "observed_at": null,
+      "reason": "not_requested"
+    },
+    "decisions": {
+      "collection": "uncollected",
+      "freshness": "unknown",
+      "observed_at": null,
+      "reason": "not_requested"
+    },
+    "deployments": {
+      "collection": "uncollected",
+      "freshness": "unknown",
+      "observed_at": null,
+      "reason": "not_requested"
+    },
+    "git": {
+      "collection": "uncollected",
+      "freshness": "unknown",
+      "observed_at": null,
+      "reason": "not_requested"
+    },
+    "history": {
+      "collection": "observed",
+      "freshness": "current",
+      "observed_at": "2026-08-25T14:00:00Z",
+      "reason": "complete"
+    },
+    "issues": {
+      "collection": "observed",
+      "freshness": "current",
+      "observed_at": "2026-08-25T14:00:00Z",
+      "reason": "complete"
+    },
+    "pull_requests": {
+      "collection": "uncollected",
+      "freshness": "unknown",
+      "observed_at": null,
+      "reason": "not_requested"
+    },
+    "releases": {
+      "collection": "uncollected",
+      "freshness": "unknown",
+      "observed_at": null,
+      "reason": "not_requested"
+    },
+    "roadmap": {
+      "collection": "observed",
+      "freshness": "current",
+      "observed_at": "2026-08-25T14:00:00Z",
+      "reason": "complete"
+    }
+  },
+  "contract_version": "1.0.0-alpha.2",
+  "entities": [
+    {
+      "attributes": {
+        "number": 27
+      },
+      "canonical_url": "https://github.com/egohygiene/relay/issues/27",
+      "extensions": {
+        "egohygiene/progress": {
+          "children": [],
+          "disposition": "completed",
+          "forge_id": "I27"
+        }
+      },
+      "freshness": "current",
+      "id": "ri:egohygiene/relay:issue:27",
+      "key": "27",
+      "kind": "issue",
+      "provenance": [
+        "source:issue-27"
+      ],
+      "repository": "egohygiene/relay",
+      "state": {
+        "assertion": "authoritative",
+        "value": "closed"
+      },
+      "title": "Build the Repository Intelligence experience",
+      "visibility": "public"
+    },
+    {
+      "attributes": {
+        "default_branch": "main",
+        "lifecycle": "active"
+      },
+      "canonical_url": "https://github.com/egohygiene/relay",
+      "extensions": {},
+      "freshness": "current",
+      "id": "ri:egohygiene/relay:repository:egohygiene/relay",
+      "key": "egohygiene/relay",
+      "kind": "repository",
+      "provenance": [
+        "source:roadmap"
+      ],
+      "repository": "egohygiene/relay",
+      "state": {
+        "assertion": "authoritative",
+        "value": "active"
+      },
+      "title": "Relay",
+      "visibility": "public"
+    },
+    {
+      "attributes": {
+        "exit_criteria": [
+          {
+            "complete": true,
+            "text": "The workflow inputs and outputs are documented."
+          }
+        ],
+        "outcome": "The reusable workflow contract is versioned and reviewable."
+      },
+      "canonical_url": "https://github.com/egohygiene/relay/blob/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/ROADMAP.md#rel-rm-002",
+      "extensions": {},
+      "freshness": "current",
+      "id": "ri:egohygiene/relay:roadmap-step:REL-RM-002",
+      "key": "REL-RM-002",
+      "kind": "roadmap_step",
+      "provenance": [
+        "source:roadmap"
+      ],
+      "repository": "egohygiene/relay",
+      "state": {
+        "assertion": "authoritative",
+        "value": "complete"
+      },
+      "title": "Define the reusable workflow contract",
+      "visibility": "public"
+    }
+  ],
+  "events": [
+    {
+      "actor": null,
+      "assertion": "authoritative",
+      "changes": [
+        {
+          "field": "state.value",
+          "from": "open",
+          "to": "closed"
+        }
+      ],
+      "extensions": {
+        "egohygiene/progress": {
+          "forge_id": "I27",
+          "reason": "completed"
+        }
+      },
+      "freshness": "current",
+      "id": "event:issue-closed",
+      "occurred_at": "2026-08-07T10:11:00Z",
+      "provenance": [
+        "source:issue-27"
+      ],
+      "recorded_at": "2026-08-25T14:00:00Z",
+      "subject": "ri:egohygiene/relay:issue:27",
+      "type": "issue.closed",
+      "visibility": "public"
+    }
+  ],
+  "extensions": {
+    "egohygiene/progress": {
+      "campaigns": {
+        "foundation": {
+          "members": [
+            "I27"
+          ],
+          "pin": "sha256:ceebf4aa470cd3f61ad5cf8828dbc74e57787fa286e60a3878eebff338810ce9",
+          "version": "v1"
+        }
+      },
+      "catalog_sha256": "8626f022e4ebcc24f338ef255675d5aa8cb5916714b5d4494e1d2fc3aa040a56",
+      "ledger": [],
+      "milestones": {
+        "foundation": [
+          "ri:egohygiene/relay:roadmap-step:REL-RM-002"
+        ]
+      },
+      "repository_id": "R100",
+      "scope_version": "v1",
+      "version": "1.0.0-alpha.1",
+      "visibility": "public"
+    }
+  },
+  "generator": {
+    "contract": "egohygiene.repository-intelligence/v1",
+    "name": "egohygiene/hygiene:repository-intelligence-reference",
+    "version": "1.0.0-alpha.1"
+  },
+  "observed_at": "2026-08-25T14:00:00Z",
+  "projection_id": "egohygiene/relay@aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "redactions": [],
+  "relationships": [],
+  "repository": "egohygiene/relay",
+  "represented_commit": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "schema": "egohygiene.repository-intelligence/v1",
+  "sources": [
+    {
+      "assertion": "authoritative",
+      "freshness": "current",
+      "id": "source:issue-27",
+      "kind": "github_issue",
+      "observed_at": "2026-08-25T14:00:00Z",
+      "repository": "egohygiene/relay",
+      "revision": null,
+      "url": "https://github.com/egohygiene/relay/issues/27",
+      "visibility": "public"
+    },
+    {
+      "assertion": "authoritative",
+      "freshness": "current",
+      "id": "source:roadmap",
+      "kind": "roadmap",
+      "observed_at": "2026-08-25T14:00:00Z",
+      "repository": "egohygiene/relay",
+      "revision": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "url": "https://github.com/egohygiene/relay/blob/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/ROADMAP.md",
+      "visibility": "public"
+    }
+  ],
+  "visibility": "public"
+}

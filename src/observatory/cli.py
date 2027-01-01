@@ -63,7 +63,7 @@ def _parser() -> argparse.ArgumentParser:
         allow_abbrev=False,
     )
     query.add_argument("--snapshot", required=True, type=Path)
-    query.add_argument("--view", required=True, choices=VIEW_NAMES)
+    query.add_argument("--view", required=True, choices=(*VIEW_NAMES, "progress"))
     query.add_argument("--output", type=Path)
 
     compare = subparsers.add_parser(
