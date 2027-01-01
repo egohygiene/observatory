@@ -1,0 +1,132 @@
+{
+  "as_of": "2026-12-28T12:00:00Z",
+  "organization": "example",
+  "origin": "https://status.example.org",
+  "repositories": [
+    {
+      "components": [
+        {
+          "evidence": {
+            "adapter": "example-probe/0.1.0",
+            "availability": "available",
+            "collector": "example-export/1.2.0",
+            "generated_at": "2026-12-28T12:00:00Z",
+            "incident_coverage": "observed",
+            "incidents": [
+              {
+                "id": "sync-delay",
+                "impact": "major",
+                "kind": "incident",
+                "updates": [
+                  {
+                    "at": "2026-12-28T11:20:00Z",
+                    "authority": "human",
+                    "id": "notice",
+                    "path": "/status/updates/notice",
+                    "state": "investigating",
+                    "visibility": "public"
+                  },
+                  {
+                    "at": "2026-12-28T11:40:00Z",
+                    "authority": "human",
+                    "id": "cause",
+                    "path": "/status/updates/cause",
+                    "state": "identified",
+                    "visibility": "public"
+                  }
+                ],
+                "visibility": "public"
+              },
+              {
+                "ends_at": "2026-12-29T14:00:00Z",
+                "id": "index-rebuild",
+                "impact": "minor",
+                "kind": "maintenance",
+                "starts_at": "2026-12-29T12:00:00Z",
+                "updates": [
+                  {
+                    "at": "2026-12-28T10:30:00Z",
+                    "authority": "human",
+                    "id": "schedule",
+                    "path": "/status/updates/schedule",
+                    "state": "scheduled",
+                    "visibility": "public"
+                  }
+                ],
+                "visibility": "public"
+              }
+            ],
+            "observations": [
+              {
+                "authority": "provider",
+                "id": "prior",
+                "observed_at": "2026-12-28T10:45:00Z",
+                "path": "/status/checks/prior",
+                "revision": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+                "state": "healthy",
+                "visibility": "public"
+              },
+              {
+                "authority": "provider",
+                "id": "new",
+                "observed_at": "2026-12-28T11:45:00Z",
+                "path": "/status/checks/new",
+                "revision": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+                "state": "partial_outage",
+                "visibility": "public"
+              }
+            ],
+            "path": "/status/search/",
+            "schema": "egohygiene.observatory.service-evidence/v1-draft",
+            "stale_after_seconds": 1800,
+            "verified_at": "2026-12-28T11:59:00Z",
+            "visibility": "public"
+          },
+          "id": "search",
+          "monitoring": "monitored",
+          "name": "Search",
+          "owner": "platform",
+          "visibility": "public"
+        },
+        {
+          "evidence": {
+            "adapter": "example-probe/0.1.0",
+            "availability": "unreachable",
+            "collector": "example-export/1.2.0",
+            "generated_at": "2026-12-28T12:00:00Z",
+            "incident_coverage": "observed",
+            "incidents": [],
+            "observations": [
+              {
+                "authority": "provider",
+                "id": "last",
+                "observed_at": "2026-12-28T09:00:00Z",
+                "path": "/status/checks/last",
+                "revision": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+                "state": "healthy",
+                "visibility": "public"
+              }
+            ],
+            "path": "/status/index/",
+            "schema": "egohygiene.observatory.service-evidence/v1-draft",
+            "stale_after_seconds": 1800,
+            "verified_at": "2026-12-28T11:59:00Z",
+            "visibility": "public"
+          },
+          "id": "index",
+          "monitoring": "monitored",
+          "name": "Index",
+          "owner": "platform",
+          "visibility": "public"
+        }
+      ],
+      "path": "/status/",
+      "repository": "example/catalog",
+      "revision": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "schema": "egohygiene.observatory.service-evidence/v1-draft",
+      "surface": "catalog-status",
+      "visibility": "public"
+    }
+  ],
+  "schema": "egohygiene.observatory.service-input/v1-draft"
+}

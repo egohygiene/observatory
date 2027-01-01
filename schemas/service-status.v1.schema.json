@@ -1,0 +1,721 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://egohygiene.io/schemas/observatory/service-status.v1.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "generator",
+    "input_contract",
+    "organization",
+    "origin",
+    "audience",
+    "as_of",
+    "scope",
+    "repositories",
+    "partial",
+    "summary",
+    "snapshot_id"
+  ],
+  "properties": {
+    "schema": {
+      "const": "egohygiene.observatory.service-status/v1-draft"
+    },
+    "generator": {
+      "const": "observatory-status/0.1.0"
+    },
+    "input_contract": {
+      "const": "egohygiene.observatory.service-input/v1-draft"
+    },
+    "organization": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]{0,62}$"
+    },
+    "origin": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://"
+    },
+    "audience": {
+      "enum": [
+        "public",
+        "private-local"
+      ]
+    },
+    "as_of": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "scope": {
+      "enum": [
+        "fleet",
+        "repository"
+      ]
+    },
+    "repositories": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/repository"
+      },
+      "uniqueItems": true
+    },
+    "partial": {
+      "type": "boolean"
+    },
+    "summary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "attention",
+        "active_incidents",
+        "maintenance",
+        "recently_resolved"
+      ],
+      "properties": {
+        "attention": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/target"
+          },
+          "uniqueItems": true
+        },
+        "active_incidents": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/case"
+          },
+          "uniqueItems": true
+        },
+        "maintenance": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/case"
+          },
+          "uniqueItems": true
+        },
+        "recently_resolved": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/case"
+          },
+          "uniqueItems": true
+        }
+      }
+    },
+    "snapshot_id": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    }
+  },
+  "$defs": {
+    "observation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "visibility",
+        "state",
+        "observed_at",
+        "authority",
+        "revision",
+        "url"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]{0,62}$"
+        },
+        "visibility": {
+          "enum": [
+            "public",
+            "private"
+          ]
+        },
+        "state": {
+          "enum": [
+            "healthy",
+            "degraded",
+            "partial_outage",
+            "major_outage",
+            "maintenance",
+            "unknown"
+          ]
+        },
+        "observed_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "authority": {
+          "enum": [
+            "provider",
+            "check",
+            "human"
+          ]
+        },
+        "revision": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{40}$"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://"
+        }
+      }
+    },
+    "update": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "at",
+        "visibility",
+        "state",
+        "authority",
+        "url"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]{0,62}$"
+        },
+        "at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "visibility": {
+          "enum": [
+            "public",
+            "private"
+          ]
+        },
+        "state": {
+          "enum": [
+            "investigating",
+            "identified",
+            "monitoring",
+            "resolved",
+            "scheduled",
+            "in_progress",
+            "completed",
+            "cancelled"
+          ]
+        },
+        "authority": {
+          "enum": [
+            "human",
+            "provider"
+          ]
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://"
+        }
+      }
+    },
+    "incident": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "visibility",
+        "kind",
+        "impact",
+        "opened_at",
+        "updated_at",
+        "starts_at",
+        "ends_at",
+        "state",
+        "resolved_at",
+        "updates"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]{0,62}$"
+        },
+        "visibility": {
+          "enum": [
+            "public",
+            "private"
+          ]
+        },
+        "kind": {
+          "enum": [
+            "incident",
+            "maintenance"
+          ]
+        },
+        "impact": {
+          "enum": [
+            "none",
+            "minor",
+            "major",
+            "critical",
+            "unknown"
+          ]
+        },
+        "opened_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "starts_at": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "ends_at": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "state": {
+          "enum": [
+            "investigating",
+            "identified",
+            "monitoring",
+            "resolved",
+            "scheduled",
+            "in_progress",
+            "completed",
+            "cancelled"
+          ]
+        },
+        "resolved_at": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "updates": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/update"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        }
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "contract",
+        "visibility",
+        "collector",
+        "adapter",
+        "generated_at",
+        "verified_at",
+        "stale_after_seconds",
+        "url"
+      ],
+      "properties": {
+        "contract": {
+          "const": "egohygiene.observatory.service-evidence/v1-draft"
+        },
+        "visibility": {
+          "enum": [
+            "public",
+            "private"
+          ]
+        },
+        "collector": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9.-]{0,48}/[0-9]+\\.[0-9]+\\.[0-9]+(?:-[a-z0-9.-]+)?$"
+        },
+        "adapter": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9.-]{0,48}/[0-9]+\\.[0-9]+\\.[0-9]+(?:-[a-z0-9.-]+)?$"
+        },
+        "generated_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "verified_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "stale_after_seconds": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 31536000
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://"
+        }
+      }
+    },
+    "component": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "visibility",
+        "name",
+        "owner",
+        "monitoring",
+        "availability",
+        "freshness",
+        "current",
+        "last_known",
+        "observations",
+        "incidents",
+        "incident_coverage",
+        "provenance"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]{0,62}$"
+        },
+        "visibility": {
+          "enum": [
+            "public",
+            "private"
+          ]
+        },
+        "name": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "owner": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9-]{0,62}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "monitoring": {
+          "enum": [
+            "monitored",
+            "unmonitored",
+            "unsupported",
+            "not_applicable",
+            "unknown"
+          ]
+        },
+        "availability": {
+          "enum": [
+            "available",
+            "unavailable",
+            "unreachable",
+            "unsupported",
+            "redacted",
+            "malformed",
+            "incompatible"
+          ]
+        },
+        "freshness": {
+          "enum": [
+            "current",
+            "stale",
+            "unknown"
+          ]
+        },
+        "current": {
+          "enum": [
+            "healthy",
+            "degraded",
+            "partial_outage",
+            "major_outage",
+            "maintenance",
+            "unknown"
+          ]
+        },
+        "last_known": {
+          "anyOf": [
+            {
+              "enum": [
+                "healthy",
+                "degraded",
+                "partial_outage",
+                "major_outage",
+                "maintenance",
+                "unknown"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "observations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/observation"
+          },
+          "uniqueItems": true
+        },
+        "incidents": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/incident"
+          },
+          "uniqueItems": true
+        },
+        "incident_coverage": {
+          "enum": [
+            "observed",
+            "partial",
+            "unavailable",
+            "unknown"
+          ]
+        },
+        "provenance": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/provenance"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "repository": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "repository",
+        "visibility",
+        "revision",
+        "surface",
+        "url",
+        "availability",
+        "components"
+      ],
+      "properties": {
+        "repository": {
+          "type": "string",
+          "minLength": 1
+        },
+        "visibility": {
+          "enum": [
+            "public",
+            "private"
+          ]
+        },
+        "revision": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[a-f0-9]{40}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "surface": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9-]{0,62}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "url": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "uri",
+              "pattern": "^https://"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "availability": {
+          "enum": [
+            "available",
+            "unavailable",
+            "partial",
+            "incompatible",
+            "malformed"
+          ]
+        },
+        "components": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/component"
+          },
+          "uniqueItems": true
+        }
+      }
+    },
+    "target": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "repository",
+        "component"
+      ],
+      "properties": {
+        "repository": {
+          "type": "string",
+          "minLength": 1
+        },
+        "component": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]{0,62}$"
+        }
+      }
+    },
+    "case": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "repository",
+        "component",
+        "id",
+        "updated_at"
+      ],
+      "properties": {
+        "repository": {
+          "type": "string",
+          "minLength": 1
+        },
+        "component": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]{0,62}$"
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]{0,62}$"
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "publicComponent": {
+      "properties": {
+        "visibility": {
+          "const": "public"
+        },
+        "observations": {
+          "items": {
+            "properties": {
+              "visibility": {
+                "const": "public"
+              }
+            }
+          }
+        },
+        "provenance": {
+          "properties": {
+            "visibility": {
+              "const": "public"
+            }
+          }
+        },
+        "incidents": {
+          "items": {
+            "properties": {
+              "visibility": {
+                "const": "public"
+              },
+              "updates": {
+                "items": {
+                  "properties": {
+                    "visibility": {
+                      "const": "public"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "audience": {
+            "const": "public"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "repositories": {
+            "items": {
+              "properties": {
+                "visibility": {
+                  "const": "public"
+                },
+                "components": {
+                  "items": {
+                    "$ref": "#/$defs/publicComponent"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "scope": {
+            "const": "repository"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "repositories": {
+            "minItems": 1,
+            "maxItems": 1
+          }
+        }
+      }
+    }
+  ]
+}

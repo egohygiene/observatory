@@ -6,6 +6,10 @@ Observatory turns validated repository evidence into deterministic, provenance-a
 
 See the [benchmark comparison guide](docs/benchmarks/README.md) for paired measurements, per-run evidence and limitations.
 
+## Service status and incidents
+
+Build [offline repository and fleet snapshots](docs/service-status.md) from an approved export. Track runtime availability, evidence freshness and incident history independently.
+
 ## Organization health alpha
 
 The health slice consumes Hygiene's JSON-compatible repository catalog plus

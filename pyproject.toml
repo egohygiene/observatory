@@ -20,6 +20,7 @@ organization = ["jsonschema==4.26.0", "rfc3339-validator==0.1.4"]
 [project.scripts]
 observatory-intelligence = "observatory.cli:main"
 observatory-health = "observatory.health_cli:main"
+observatory-status = "observatory.service_status_cli:main"
 observatory-conformance = "observatory.conformance_cli:main"
 observatory-audits = "observatory.audits_cli:main"
 observatory-audit-campaigns = "observatory.audit_campaigns_cli:main"
